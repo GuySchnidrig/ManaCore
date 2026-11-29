@@ -252,7 +252,7 @@ Season-6,Guy,10,Reanimator-Flash,5,10,0.5,2,4,0.5
 Season-6,Guy,10,Splinter-Twin,7,11,0.6363636363636364,3,4,0.75
 Season-6,Ivo,18,Boros Aggro,5,9,0.5555555555555556,2,4,0.5
 Season-6,Ivo,18,Storm,7,10,0.7,3,4,0.75
-Season-6,Jan,42,Temur Aggro,2,8,0.25,1,4,0.25
+Season-6,Jan,41,Temur Aggro,2,8,0.25,1,4,0.25
 Season-6,Kaspar,36,Artifacts,3,10,0.3,1,4,0.25
 Season-6,Kaspar,36,Boros Aggro,6,11,0.5454545454545454,2,4,0.5
 Season-6,Kaspar,36,Combo Mix,4,10,0.4,1,4,0.25
@@ -261,6 +261,7 @@ Season-6,Matthias,21,Birthing Pod,4,9,0.4444444444444444,2,4,0.5
 Season-6,Matthias,21,Draw 7 Combo-Control,4,9,0.4444444444444444,2,4,0.5
 Season-6,Matthias,21,Greenbased Aggro-Combo,5,10,0.5,2,4,0.5
 Season-6,Matthias,21,Orzhov Tempo,5,8,0.625,3,4,0.75
+Season-6,Missing Player,22,Reanimator,3,8,0.375,1,4,0.25
 Season-6,Myri,15,Domain Aggro,6,10,0.6,3,4,0.75
 Season-6,Noe T.,11,Draw 7,1,9,0.1111111111111111,0,4,0.0
 Season-6,Oli,37,Gruul Aggro,6,10,0.6,2,4,0.5
@@ -278,7 +279,7 @@ Season-6,Tommy,16,Naya Midrange,5,11,0.45454545454545453,1,4,0.25
 Season-6,Tony,38,Jeskai Tempo,2,7,0.2857142857142857,1,4,0.25
 Season-6,Tony,38,Rakdos Aggro,2,9,0.2222222222222222,0,4,0.0
 Season-6,Valentin,19,Nadu Combo-Control,7,9,0.7777777777777778,3,4,0.75
-Season-6,Yanko,41,Green Aggro,3,9,0.3333333333333333,1,4,0.25
+Season-6,Yanko,40,Green Aggro,3,9,0.3333333333333333,1,4,0.25
 Season-All,Andrin,5,Artifacts,11,29,0.3793103448275862,3,12,0.25
 Season-All,Andrin,5,Boros Aggro,21,28,0.75,10,12,0.8333333333333334
 Season-All,Andrin,5,Dimir Control,5,9,0.5555555555555556,2,4,0.5
@@ -350,7 +351,7 @@ Season-All,Ivo,18,Greenbased Aggro-Combo,10,18,0.5555555555555556,4,8,0.5
 Season-All,Ivo,18,Lurrus Combo-Control,8,11,0.7272727272727273,4,4,1.0
 Season-All,Ivo,18,Red Aggro Strom,5,11,0.45454545454545453,2,4,0.5
 Season-All,Ivo,18,Storm,20,31,0.6451612903225806,8,12,0.6666666666666666
-Season-All,Jan,42,Temur Aggro,2,8,0.25,1,4,0.25
+Season-All,Jan,41,Temur Aggro,2,8,0.25,1,4,0.25
 Season-All,Joel K.,12,Artifacts,12,39,0.3076923076923077,1,16,0.0625
 Season-All,Joel K.,12,Azorius Blink,2,8,0.25,1,4,0.25
 Season-All,Joel K.,12,Azorius Tempo,1,9,0.1111111111111111,0,4,0.0
@@ -414,6 +415,7 @@ Season-All,Matthias,21,Orzhov Tempo,5,8,0.625,3,4,0.75
 Season-All,Matthias,21,Rakdos Aggro,7,10,0.7,3,4,0.75
 Season-All,Matthias,21,Reanimator,9,19,0.47368421052631576,3,8,0.375
 Season-All,Matthias,21,Sneak Attack,6,10,0.6,2,4,0.5
+Season-All,Missing Player,22,Reanimator,3,8,0.375,1,4,0.25
 Season-All,Myri,15,Azorius Blink,2,9,0.2222222222222222,0,4,0.0
 Season-All,Myri,15,Boros Aggro,6,10,0.6,2,4,0.5
 Season-All,Myri,15,Combo Lands,5,10,0.5,2,4,0.5
@@ -516,7 +518,7 @@ Season-All,Valentin,19,Nadu Combo-Control,7,9,0.7777777777777778,3,4,0.75
 Season-All,Valentin,19,Naya Aggro,7,11,0.6363636363636364,3,4,0.75
 Season-All,Valentin,19,Reanimator,8,18,0.4444444444444444,4,8,0.5
 Season-All,Valentin,19,Selesnya Midrange,7,10,0.7,3,4,0.75
-Season-All,Yanko,41,Green Aggro,3,9,0.3333333333333333,1,4,0.25
+Season-All,Yanko,40,Green Aggro,3,9,0.3333333333333333,1,4,0.25
 Season-All,Yannik,9,Azorius Blink,1,9,0.1111111111111111,0,4,0.0
 Season-All,Yannik,9,Boros Aggro,2,8,0.25,1,4,0.25
 Season-All,Yannik,9,Esper Tempo,4,9,0.4444444444444444,1,4,0.25

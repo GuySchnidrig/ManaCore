@@ -13299,8 +13299,8 @@ Andrin,5,8b1e10e8-ea14-4761-910b-4072e2a18456,Grave Researcher // Reanimate,Seas
 Andrin,5,8b1e10e8-ea14-4761-910b-4072e2a18456,Grave Researcher // Reanimate,Season-All,1,4,3,1,0,0.75,0.25,9,7,1,2,0.7777777777777778,0.1111111111111111
 Andrin,5,0027e5ca-8046-40a0-bd73-79be55f28bff,Remand,Season-6,1,4,3,1,0,0.75,0.25,9,7,1,2,0.7777777777777778,0.1111111111111111
 Andrin,5,0027e5ca-8046-40a0-bd73-79be55f28bff,Remand,Season-All,1,4,3,1,0,0.75,0.25,9,7,1,2,0.7777777777777778,0.1111111111111111
-Andrin,5,bbdc7e37-c65a-497a-92b7-a30a6e369c71,,Season-6,1,4,3,1,0,0.75,0.25,9,7,1,2,0.7777777777777778,0.1111111111111111
-Andrin,5,bbdc7e37-c65a-497a-92b7-a30a6e369c71,,Season-All,1,4,3,1,0,0.75,0.25,9,7,1,2,0.7777777777777778,0.1111111111111111
+Andrin,5,bbdc7e37-c65a-497a-92b7-a30a6e369c71,"Gollum, Riddle Master",Season-6,1,4,3,1,0,0.75,0.25,9,7,1,2,0.7777777777777778,0.1111111111111111
+Andrin,5,bbdc7e37-c65a-497a-92b7-a30a6e369c71,"Gollum, Riddle Master",Season-All,1,4,3,1,0,0.75,0.25,9,7,1,2,0.7777777777777778,0.1111111111111111
 Dimlas,1,c1bd3bc0-77bd-40fe-b4f1-835a04cb6e41,Eagles of the North,Season-6,1,4,3,1,0,0.75,0.25,10,7,1,3,0.7,0.1
 Dimlas,1,c1bd3bc0-77bd-40fe-b4f1-835a04cb6e41,Eagles of the North,Season-All,1,4,3,1,0,0.75,0.25,10,7,1,3,0.7,0.1
 Dimlas,1,63c59228-c742-4abd-b4d7-9f7880190e95,Windswept Heath,Season-6,1,4,3,1,0,0.75,0.25,10,7,1,3,0.7,0.1
@@ -13317,8 +13317,8 @@ Guy,10,ff84ea71-e477-44f7-a3f8-77fef708efeb,Thieving Skydiver,Season-6,1,4,3,0,1
 Guy,10,ff84ea71-e477-44f7-a3f8-77fef708efeb,Thieving Skydiver,Season-All,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
 Guy,10,09fd2d9c-1793-4beb-a3fb-7a869f660cd4,Bonecrusher Giant // Stomp,Season-6,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
 Guy,10,09fd2d9c-1793-4beb-a3fb-7a869f660cd4,Bonecrusher Giant // Stomp,Season-All,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
-Guy,10,960c7335-331d-488b-be68-2ad1c1c695dc,,Season-6,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
-Guy,10,960c7335-331d-488b-be68-2ad1c1c695dc,,Season-All,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
+Guy,10,960c7335-331d-488b-be68-2ad1c1c695dc,Divining Duelist,Season-6,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
+Guy,10,960c7335-331d-488b-be68-2ad1c1c695dc,Divining Duelist,Season-All,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
 Guy,10,db2a5e85-6cbc-43c1-9362-4056ad017ef0,Pyrokinesis,Season-6,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
 Guy,10,db2a5e85-6cbc-43c1-9362-4056ad017ef0,Pyrokinesis,Season-All,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
 Guy,10,e9be371c-c688-44ad-ab71-bd4c9f242d58,Force of Negation,Season-6,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
@@ -13329,58 +13329,58 @@ Guy,10,2dc16614-5cf8-444d-a5ae-cac25018af68,Burst Lightning,Season-6,1,4,3,0,1,0
 Guy,10,2dc16614-5cf8-444d-a5ae-cac25018af68,Burst Lightning,Season-All,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
 Guy,10,4ced112a-e775-4f97-97b3-74877e9dce12,Dragon's Rage Channeler,Season-6,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
 Guy,10,4ced112a-e775-4f97-97b3-74877e9dce12,Dragon's Rage Channeler,Season-All,1,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
-Jan,42,19adde22-e5eb-4815-beb6-c520b3274cc9,Lotus Cobra,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,19adde22-e5eb-4815-beb6-c520b3274cc9,Lotus Cobra,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,0055ea30-20fb-4324-a632-8fed87628f05,"Boseiju, Who Endures",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,0055ea30-20fb-4324-a632-8fed87628f05,"Boseiju, Who Endures",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,5a077de0-1893-40d0-a499-ee2e6e2258f1,Legion Extruder,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,5a077de0-1893-40d0-a499-ee2e6e2258f1,Legion Extruder,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,0c9a7cb0-5bff-48ff-b620-2838816ac9b5,Counterspell,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,0c9a7cb0-5bff-48ff-b620-2838816ac9b5,Counterspell,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,928036c9-11b8-493e-b9f2-8fbd3487cd19,"Minsc & Boo, Timeless Heroes",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,928036c9-11b8-493e-b9f2-8fbd3487cd19,"Minsc & Boo, Timeless Heroes",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,e0ef33dd-5f6d-48fa-8ef6-a8092868d50f,Figure of Fable,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,e0ef33dd-5f6d-48fa-8ef6-a8092868d50f,Figure of Fable,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,5dd72697-24be-42c7-a6d9-a837bdbd4662,Grim Lavamancer,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,5dd72697-24be-42c7-a6d9-a837bdbd4662,Grim Lavamancer,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,b3dd3c7d-4685-4579-b483-14ddaaaddf5b,Scythecat Cub,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,b3dd3c7d-4685-4579-b483-14ddaaaddf5b,Scythecat Cub,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5,"Narset, Parter of Veils",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5,"Narset, Parter of Veils",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,1571b584-9007-45ee-a3c3-6c72f227fee2,Mystical Tutor,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,1571b584-9007-45ee-a3c3-6c72f227fee2,Mystical Tutor,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,f823be95-bef4-4e86-a924-239be62394bf,Izzet Signet,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,f823be95-bef4-4e86-a924-239be62394bf,Izzet Signet,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,c1c7aa22-51b0-45ee-9a8e-5493a1820d8c,"Wolverine, Fierce Fighter",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,c1c7aa22-51b0-45ee-9a8e-5493a1820d8c,"Wolverine, Fierce Fighter",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,247939d9-87e9-4f01-b223-fb4cfa7dbbe1,Mana Leak,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,247939d9-87e9-4f01-b223-fb4cfa7dbbe1,Mana Leak,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,9c334530-0880-46b5-a358-9603eee3cecf,,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,9c334530-0880-46b5-a358-9603eee3cecf,,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,3462a3d0-5552-49fa-9eb7-100960c55891,"Oko, Thief of Crowns",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,3462a3d0-5552-49fa-9eb7-100960c55891,"Oko, Thief of Crowns",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,bbb03f2e-2b92-4aa1-afae-301ed5d151d3,,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,bbb03f2e-2b92-4aa1-afae-301ed5d151d3,,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,054f2276-2dd5-43da-bb26-c57c560861fe,Steam Vents,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,054f2276-2dd5-43da-bb26-c57c560861fe,Steam Vents,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,17260fff-b239-4af4-9306-3236ae3fa5a5,Thundering Falls,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,17260fff-b239-4af4-9306-3236ae3fa5a5,Thundering Falls,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,d7a8cc1d-aabb-4eb6-b0f1-6c93ec246f61,Court of Garenbrig,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,d7a8cc1d-aabb-4eb6-b0f1-6c93ec246f61,Court of Garenbrig,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,f1a21287-e244-4960-84fb-c4f6e5c346d9,Third Path Iconoclast,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,f1a21287-e244-4960-84fb-c4f6e5c346d9,Third Path Iconoclast,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,3ca1e1de-b916-445f-b3b2-0f4d0cc7ceeb,Stern Scolding,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,3ca1e1de-b916-445f-b3b2-0f4d0cc7ceeb,Stern Scolding,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,a3bb2881-e8fb-4fba-a9f9-d93e6ca24378,"Laelia, the Blade Reforged",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,a3bb2881-e8fb-4fba-a9f9-d93e6ca24378,"Laelia, the Blade Reforged",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,415ff6a5-61ef-4b37-ae08-e44476300d4a,Fire Magic,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
-Jan,42,415ff6a5-61ef-4b37-ae08-e44476300d4a,Fire Magic,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,19adde22-e5eb-4815-beb6-c520b3274cc9,Lotus Cobra,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,19adde22-e5eb-4815-beb6-c520b3274cc9,Lotus Cobra,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,0055ea30-20fb-4324-a632-8fed87628f05,"Boseiju, Who Endures",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,0055ea30-20fb-4324-a632-8fed87628f05,"Boseiju, Who Endures",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,5a077de0-1893-40d0-a499-ee2e6e2258f1,Legion Extruder,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,5a077de0-1893-40d0-a499-ee2e6e2258f1,Legion Extruder,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,0c9a7cb0-5bff-48ff-b620-2838816ac9b5,Counterspell,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,0c9a7cb0-5bff-48ff-b620-2838816ac9b5,Counterspell,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,928036c9-11b8-493e-b9f2-8fbd3487cd19,"Minsc & Boo, Timeless Heroes",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,928036c9-11b8-493e-b9f2-8fbd3487cd19,"Minsc & Boo, Timeless Heroes",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,e0ef33dd-5f6d-48fa-8ef6-a8092868d50f,Figure of Fable,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,e0ef33dd-5f6d-48fa-8ef6-a8092868d50f,Figure of Fable,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,5dd72697-24be-42c7-a6d9-a837bdbd4662,Grim Lavamancer,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,5dd72697-24be-42c7-a6d9-a837bdbd4662,Grim Lavamancer,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,b3dd3c7d-4685-4579-b483-14ddaaaddf5b,Scythecat Cub,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,b3dd3c7d-4685-4579-b483-14ddaaaddf5b,Scythecat Cub,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5,"Narset, Parter of Veils",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5,"Narset, Parter of Veils",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,1571b584-9007-45ee-a3c3-6c72f227fee2,Mystical Tutor,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,1571b584-9007-45ee-a3c3-6c72f227fee2,Mystical Tutor,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,f823be95-bef4-4e86-a924-239be62394bf,Izzet Signet,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,f823be95-bef4-4e86-a924-239be62394bf,Izzet Signet,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,c1c7aa22-51b0-45ee-9a8e-5493a1820d8c,"Wolverine, Fierce Fighter",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,c1c7aa22-51b0-45ee-9a8e-5493a1820d8c,"Wolverine, Fierce Fighter",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,247939d9-87e9-4f01-b223-fb4cfa7dbbe1,Mana Leak,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,247939d9-87e9-4f01-b223-fb4cfa7dbbe1,Mana Leak,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,9c334530-0880-46b5-a358-9603eee3cecf,Geist of Saint Thalia,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,9c334530-0880-46b5-a358-9603eee3cecf,Geist of Saint Thalia,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,3462a3d0-5552-49fa-9eb7-100960c55891,"Oko, Thief of Crowns",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,3462a3d0-5552-49fa-9eb7-100960c55891,"Oko, Thief of Crowns",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,bbb03f2e-2b92-4aa1-afae-301ed5d151d3,Lightning Strike,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,bbb03f2e-2b92-4aa1-afae-301ed5d151d3,Lightning Strike,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,054f2276-2dd5-43da-bb26-c57c560861fe,Steam Vents,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,054f2276-2dd5-43da-bb26-c57c560861fe,Steam Vents,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,17260fff-b239-4af4-9306-3236ae3fa5a5,Thundering Falls,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,17260fff-b239-4af4-9306-3236ae3fa5a5,Thundering Falls,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,d7a8cc1d-aabb-4eb6-b0f1-6c93ec246f61,Court of Garenbrig,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,d7a8cc1d-aabb-4eb6-b0f1-6c93ec246f61,Court of Garenbrig,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,f1a21287-e244-4960-84fb-c4f6e5c346d9,Third Path Iconoclast,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,f1a21287-e244-4960-84fb-c4f6e5c346d9,Third Path Iconoclast,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,3ca1e1de-b916-445f-b3b2-0f4d0cc7ceeb,Stern Scolding,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,3ca1e1de-b916-445f-b3b2-0f4d0cc7ceeb,Stern Scolding,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,a3bb2881-e8fb-4fba-a9f9-d93e6ca24378,"Laelia, the Blade Reforged",Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,a3bb2881-e8fb-4fba-a9f9-d93e6ca24378,"Laelia, the Blade Reforged",Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,415ff6a5-61ef-4b37-ae08-e44476300d4a,Fire Magic,Season-6,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
+Jan,41,415ff6a5-61ef-4b37-ae08-e44476300d4a,Fire Magic,Season-All,1,4,1,0,3,0.25,0.0,8,2,0,6,0.25,0.0
 Kaspar,36,bd8fa327-dd41-4737-8f19-2cf5eb1f7cdd,Black Lotus,Season-6,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
 Kaspar,36,bd8fa327-dd41-4737-8f19-2cf5eb1f7cdd,Black Lotus,Season-All,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
 Kaspar,36,05cf51d8-9f91-42ff-99e9-4397f2251c20,Dark Confidant,Season-6,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
@@ -13429,12 +13429,70 @@ Kaspar,36,c86b8a75-9e31-4a44-95b8-c83b9a49646f,Ocelot Pride,Season-6,1,4,2,0,2,0
 Kaspar,36,c86b8a75-9e31-4a44-95b8-c83b9a49646f,Ocelot Pride,Season-All,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
 Kaspar,36,f3537373-ef54-4578-9d05-6216420ee349,Esper Sentinel,Season-6,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
 Kaspar,36,f3537373-ef54-4578-9d05-6216420ee349,Esper Sentinel,Season-All,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
-Kaspar,36,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,,Season-6,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
-Kaspar,36,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,,Season-All,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
+Kaspar,36,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,"Bard, Heir of Girion",Season-6,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
+Kaspar,36,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,"Bard, Heir of Girion",Season-All,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
 Kaspar,36,76c3cad2-1e25-4abe-878d-9194de6fcc27,Guide of Souls,Season-6,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
 Kaspar,36,76c3cad2-1e25-4abe-878d-9194de6fcc27,Guide of Souls,Season-All,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
 Kaspar,36,bc9b2a76-3cce-4fd0-a4ef-932747cb11b2,"Spider-Woman, Stunning Savior",Season-6,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
 Kaspar,36,bc9b2a76-3cce-4fd0-a4ef-932747cb11b2,"Spider-Woman, Stunning Savior",Season-All,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
+Missing Player,22,659be746-bd31-4a70-8cec-7798da78b0b5,"Sin, Spira's Punishment",Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,659be746-bd31-4a70-8cec-7798da78b0b5,"Sin, Spira's Punishment",Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,69c68c95-b788-43b1-9f22-1b22c5a00b25,Deep-Cavern Bat,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,69c68c95-b788-43b1-9f22-1b22c5a00b25,Deep-Cavern Bat,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,416d2d51-8f29-4e95-b037-e8c32b081e6c,Mana Drain,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,416d2d51-8f29-4e95-b037-e8c32b081e6c,Mana Drain,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,cea3b218-0e6e-443a-84f7-380f1021e8e1,Barrowgoyf,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,cea3b218-0e6e-443a-84f7-380f1021e8e1,Barrowgoyf,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,fc7d1912-7e27-49ef-bd98-375d975a42b0,Starting Town,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,fc7d1912-7e27-49ef-bd98-375d975a42b0,Starting Town,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,1453f92e-df2d-4789-aa1b-a5b5c51567d4,Preordain,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,1453f92e-df2d-4789-aa1b-a5b5c51567d4,Preordain,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,4c732dc7-dd6b-4cc1-bbe0-ff3b1d2c7419,Animate Dead,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,4c732dc7-dd6b-4cc1-bbe0-ff3b1d2c7419,Animate Dead,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,0783b426-a527-42c1-9271-be28b229e1c6,"Torsten, Founder of Benalia",Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,0783b426-a527-42c1-9271-be28b229e1c6,"Torsten, Founder of Benalia",Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,02d6d693-f1f3-4317-bcc0-c21fa8490d38,"Jace, Vryn's Prodigy // Jace, Telepath Unbound",Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,02d6d693-f1f3-4317-bcc0-c21fa8490d38,"Jace, Vryn's Prodigy // Jace, Telepath Unbound",Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,df9d9075-2d1e-4848-b661-816d539e05eb,Emperor of Bones,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,df9d9075-2d1e-4848-b661-816d539e05eb,Emperor of Bones,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,a16a6555-2e3a-4587-aacd-0307d696b26c,Consult the Star Charts,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,a16a6555-2e3a-4587-aacd-0307d696b26c,Consult the Star Charts,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,2b5801fb-2026-4f25-98bc-ebb2f99684b9,Undercity Sewers,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,2b5801fb-2026-4f25-98bc-ebb2f99684b9,Undercity Sewers,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,1ee98955-4c47-4d45-9377-608dfa755337,Bone Shards,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,1ee98955-4c47-4d45-9377-608dfa755337,Bone Shards,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,53d4fd57-74b6-42c7-88b1-110e5a8dfc3c,Spell Pierce,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,53d4fd57-74b6-42c7-88b1-110e5a8dfc3c,Spell Pierce,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,2b5315a4-6a78-456f-8d5a-fea9d62f3f0e,Strip Mine,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,2b5315a4-6a78-456f-8d5a-fea9d62f3f0e,Strip Mine,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,cf3eb762-6c3f-4b11-a4f9-968f79370217,Mystic Confluence,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,cf3eb762-6c3f-4b11-a4f9-968f79370217,Mystic Confluence,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,7c024bae-5631-4e20-ac69-df392ac9e109,Orcish Bowmasters,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,7c024bae-5631-4e20-ac69-df392ac9e109,Orcish Bowmasters,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,e6d7fba8-a157-4d81-9d6b-bd210a96b248,Gleemox,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,e6d7fba8-a157-4d81-9d6b-bd210a96b248,Gleemox,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,06c0c35d-a26e-473a-9206-8fbda7191700,Entomb,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,06c0c35d-a26e-473a-9206-8fbda7191700,Entomb,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,22c26e44-e129-4c4d-b552-3cc8774ce1a4,Mox Poison,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,22c26e44-e129-4c4d-b552-3cc8774ce1a4,Mox Poison,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,f62fd592-4910-417d-a500-e7029f3d119f,Kitesail Freebooter,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,f62fd592-4910-417d-a500-e7029f3d119f,Kitesail Freebooter,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,612b2e6e-fe8d-49ad-b845-6fa7fa59ffd1,Concealing Curtains // Revealing Eye,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,612b2e6e-fe8d-49ad-b845-6fa7fa59ffd1,Concealing Curtains // Revealing Eye,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,d67be074-cdd4-41d9-ac89-0a0456c4e4b2,"Sheoldred, the Apocalypse",Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,d67be074-cdd4-41d9-ac89-0a0456c4e4b2,"Sheoldred, the Apocalypse",Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,95c14c4d-6c16-4826-8d93-d89ad04aee09,"Etali, Primal Conqueror // Etali, Primal Sickness",Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,95c14c4d-6c16-4826-8d93-d89ad04aee09,"Etali, Primal Conqueror // Etali, Primal Sickness",Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,e4e6794a-feeb-4fc8-a2ee-38c75c18aaae,Heartless Act,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,e4e6794a-feeb-4fc8-a2ee-38c75c18aaae,Heartless Act,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,18f23daa-bc59-456a-8a28-3823e51bc74b,Night's Whisper,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,18f23daa-bc59-456a-8a28-3823e51bc74b,Night's Whisper,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,f1e5cafb-b0e6-4ee5-8c58-6f8e5ef2b9da,Virtue of Persistence // Locthwain Scorn,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,f1e5cafb-b0e6-4ee5-8c58-6f8e5ef2b9da,Virtue of Persistence // Locthwain Scorn,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,311a6257-dd77-4bb6-81cb-c8e7862350f3,Necromancy,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,311a6257-dd77-4bb6-81cb-c8e7862350f3,Necromancy,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,04fc99dc-bfbe-4567-b791-6b1db96471ec,Reanimate,Season-6,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
+Missing Player,22,04fc99dc-bfbe-4567-b791-6b1db96471ec,Reanimate,Season-All,1,4,1,1,2,0.25,0.25,8,3,1,5,0.375,0.125
 Oli,37,a1176dcf-40ee-4342-aa74-791b8352e99a,Scrawling Crawler,Season-6,1,4,2,0,2,0.5,0.0,10,5,0,5,0.5,0.0
 Oli,37,a1176dcf-40ee-4342-aa74-791b8352e99a,Scrawling Crawler,Season-All,1,4,2,0,2,0.5,0.0,10,5,0,5,0.5,0.0
 Oli,37,4acaef84-55d1-43dc-b10a-696182e6709b,Repeal,Season-6,1,4,2,0,2,0.5,0.0,10,5,0,5,0.5,0.0
@@ -13499,8 +13557,8 @@ Sili,6,9c769202-178c-442a-a9e2-aa08b5ae5c9a,"Agent Bishop, Man in Black",Season-
 Sili,6,9c769202-178c-442a-a9e2-aa08b5ae5c9a,"Agent Bishop, Man in Black",Season-All,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
 Sili,6,1daf4348-05c5-4c55-bcf2-c7bec7988bfc,Plateau,Season-6,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
 Sili,6,1daf4348-05c5-4c55-bcf2-c7bec7988bfc,Plateau,Season-All,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
-Sili,6,657a2a24-22d1-4bc2-9f22-ed361ae487e3,,Season-6,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
-Sili,6,657a2a24-22d1-4bc2-9f22-ed361ae487e3,,Season-All,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
+Sili,6,657a2a24-22d1-4bc2-9f22-ed361ae487e3,Boulder Dash,Season-6,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
+Sili,6,657a2a24-22d1-4bc2-9f22-ed361ae487e3,Boulder Dash,Season-All,1,4,2,0,2,0.5,0.0,11,6,0,5,0.5454545454545454,0.0
 Tony,38,1be9d9a4-d7ee-4854-abc2-85cabf993ec9,Archon of Cruelty,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,1be9d9a4-d7ee-4854-abc2-85cabf993ec9,Archon of Cruelty,Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,cc4bb871-cde9-43a9-8089-5987fa0dd4ef,Mutated Cultist,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
@@ -13525,16 +13583,16 @@ Tony,38,3faa8c5e-9e1b-4cee-b322-a033bf33dcbc,Hymn to Tourach,Season-6,1,4,0,1,3,
 Tony,38,3faa8c5e-9e1b-4cee-b322-a033bf33dcbc,Hymn to Tourach,Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,493a5ca7-5f90-4af4-b6db-43ae09a2f2c9,Dark Ritual,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,493a5ca7-5f90-4af4-b6db-43ae09a2f2c9,Dark Ritual,Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
-Tony,38,78faba81-01a3-489f-927e-1adaa8fe4436,,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
-Tony,38,78faba81-01a3-489f-927e-1adaa8fe4436,,Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
+Tony,38,78faba81-01a3-489f-927e-1adaa8fe4436,Salt Vampire,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
+Tony,38,78faba81-01a3-489f-927e-1adaa8fe4436,Salt Vampire,Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,c3896705-bbd2-4ffb-a590-ee78e0eabdc5,Long Goodbye,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,c3896705-bbd2-4ffb-a590-ee78e0eabdc5,Long Goodbye,Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,b3da28c7-6e92-439d-a163-91682d4f11dc,Shattered Landscape,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,b3da28c7-6e92-439d-a163-91682d4f11dc,Shattered Landscape,Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,00cb17a0-5a13-4d02-b7fb-f99531bc8ca5,Dark Depths,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,00cb17a0-5a13-4d02-b7fb-f99531bc8ca5,Dark Depths,Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
-Tony,38,32ddd5ac-57ed-4e78-8932-a65980191f6e,,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
-Tony,38,32ddd5ac-57ed-4e78-8932-a65980191f6e,,Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
+Tony,38,32ddd5ac-57ed-4e78-8932-a65980191f6e,"Ultron, Artificial Malevolence",Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
+Tony,38,32ddd5ac-57ed-4e78-8932-a65980191f6e,"Ultron, Artificial Malevolence",Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,18bd50f2-c3ba-4217-a2d5-bb771e199706,Vampiric Tutor,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,18bd50f2-c3ba-4217-a2d5-bb771e199706,Vampiric Tutor,Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,1c0f2873-5849-4cab-855a-2fbbc41dbb6c,Chaos Defiler,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
@@ -13555,53 +13613,53 @@ Tony,38,c7bbb911-9de2-455d-9677-e1004db65dbd,"Chandra, Torch of Defiance",Season
 Tony,38,c7bbb911-9de2-455d-9677-e1004db65dbd,"Chandra, Torch of Defiance",Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,d2124603-d20e-40eb-97f0-a66323397ac2,Bolas's Citadel,Season-6,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
 Tony,38,d2124603-d20e-40eb-97f0-a66323397ac2,Bolas's Citadel,Season-All,1,4,0,1,3,0.0,0.25,9,2,1,7,0.2222222222222222,0.1111111111111111
-Yanko,41,28667c8b-d02c-4e57-a050-1549207b65d1,Thragtusk,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,28667c8b-d02c-4e57-a050-1549207b65d1,Thragtusk,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,13c5a1ce-932a-4b3d-8b86-ed920e646afc,Satyr Wayfinder,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,13c5a1ce-932a-4b3d-8b86-ed920e646afc,Satyr Wayfinder,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,a178cfe8-f9fa-4255-88d0-54a0bed079f5,Malevolent Rumble,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,a178cfe8-f9fa-4255-88d0-54a0bed079f5,Malevolent Rumble,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,265522eb-4f6a-40e7-b374-3833fa63c80b,Formidable Speaker,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,265522eb-4f6a-40e7-b374-3833fa63c80b,Formidable Speaker,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,4720b4f2-e6af-4223-9250-a0ed21ed5693,Pest Infestation,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,4720b4f2-e6af-4223-9250-a0ed21ed5693,Pest Infestation,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,71384418-173a-4f77-adab-56e52fa23692,Delighted Halfling,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,71384418-173a-4f77-adab-56e52fa23692,Delighted Halfling,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,60d0e6a6-629a-45a7-bfcb-25ba7156788b,Elvish Mystic,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,60d0e6a6-629a-45a7-bfcb-25ba7156788b,Elvish Mystic,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,b5aaaee0-9a61-45df-821e-cce516f8de6a,Old One Eye,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,b5aaaee0-9a61-45df-821e-cce516f8de6a,Old One Eye,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,ee8e9928-d9b2-4570-adb8-44b34115decd,Tireless Tracker,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,ee8e9928-d9b2-4570-adb8-44b34115decd,Tireless Tracker,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,73cc6df4-3564-4ace-bf8a-eac3e62d725a,Ursine Monstrosity,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,73cc6df4-3564-4ace-bf8a-eac3e62d725a,Ursine Monstrosity,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,96c5607b-55fe-43c2-93fe-0084d84499d9,Deep Forest Hermit,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,96c5607b-55fe-43c2-93fe-0084d84499d9,Deep Forest Hermit,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,01794178-cf41-454c-ac37-1d8b18e42db2,Green Sun's Zenith,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,01794178-cf41-454c-ac37-1d8b18e42db2,Green Sun's Zenith,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,41e108a5-4e2f-42cf-9ea1-87bf3c0a2b7f,"Nissa, Who Shakes the World",Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,41e108a5-4e2f-42cf-9ea1-87bf3c0a2b7f,"Nissa, Who Shakes the World",Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,7c725702-8696-4e5a-8318-62f5e2616d52,,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,7c725702-8696-4e5a-8318-62f5e2616d52,,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,Fanatic of Rhonas,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,Fanatic of Rhonas,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,62b3f560-262b-4bc3-9aef-535fd7082c28,Vaultborn Tyrant,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,62b3f560-262b-4bc3-9aef-535fd7082c28,Vaultborn Tyrant,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,89f5cc05-5d9d-4709-b3c5-a6249c294acc,Hexdrinker,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,89f5cc05-5d9d-4709-b3c5-a6249c294acc,Hexdrinker,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,a87606cc-fbf0-4e2c-9798-f1c935d0573d,Esika's Chariot,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,a87606cc-fbf0-4e2c-9798-f1c935d0573d,Esika's Chariot,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,2462df62-fc35-47ed-9571-40452074dc6d,Traveling Chocobo,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,2462df62-fc35-47ed-9571-40452074dc6d,Traveling Chocobo,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,367d5f8b-77ee-47f7-bc71-972d62c280a9,,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
-Yanko,41,367d5f8b-77ee-47f7-bc71-972d62c280a9,,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,28667c8b-d02c-4e57-a050-1549207b65d1,Thragtusk,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,28667c8b-d02c-4e57-a050-1549207b65d1,Thragtusk,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,13c5a1ce-932a-4b3d-8b86-ed920e646afc,Satyr Wayfinder,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,13c5a1ce-932a-4b3d-8b86-ed920e646afc,Satyr Wayfinder,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,a178cfe8-f9fa-4255-88d0-54a0bed079f5,Malevolent Rumble,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,a178cfe8-f9fa-4255-88d0-54a0bed079f5,Malevolent Rumble,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,265522eb-4f6a-40e7-b374-3833fa63c80b,Formidable Speaker,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,265522eb-4f6a-40e7-b374-3833fa63c80b,Formidable Speaker,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,4720b4f2-e6af-4223-9250-a0ed21ed5693,Pest Infestation,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,4720b4f2-e6af-4223-9250-a0ed21ed5693,Pest Infestation,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,71384418-173a-4f77-adab-56e52fa23692,Delighted Halfling,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,71384418-173a-4f77-adab-56e52fa23692,Delighted Halfling,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,60d0e6a6-629a-45a7-bfcb-25ba7156788b,Elvish Mystic,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,60d0e6a6-629a-45a7-bfcb-25ba7156788b,Elvish Mystic,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,b5aaaee0-9a61-45df-821e-cce516f8de6a,Old One Eye,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,b5aaaee0-9a61-45df-821e-cce516f8de6a,Old One Eye,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,ee8e9928-d9b2-4570-adb8-44b34115decd,Tireless Tracker,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,ee8e9928-d9b2-4570-adb8-44b34115decd,Tireless Tracker,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,73cc6df4-3564-4ace-bf8a-eac3e62d725a,Ursine Monstrosity,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,73cc6df4-3564-4ace-bf8a-eac3e62d725a,Ursine Monstrosity,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,96c5607b-55fe-43c2-93fe-0084d84499d9,Deep Forest Hermit,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,96c5607b-55fe-43c2-93fe-0084d84499d9,Deep Forest Hermit,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,01794178-cf41-454c-ac37-1d8b18e42db2,Green Sun's Zenith,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,01794178-cf41-454c-ac37-1d8b18e42db2,Green Sun's Zenith,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,41e108a5-4e2f-42cf-9ea1-87bf3c0a2b7f,"Nissa, Who Shakes the World",Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,41e108a5-4e2f-42cf-9ea1-87bf3c0a2b7f,"Nissa, Who Shakes the World",Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,7c725702-8696-4e5a-8318-62f5e2616d52,Simulacrum Shaper,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,7c725702-8696-4e5a-8318-62f5e2616d52,Simulacrum Shaper,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,Fanatic of Rhonas,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,Fanatic of Rhonas,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,62b3f560-262b-4bc3-9aef-535fd7082c28,Vaultborn Tyrant,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,62b3f560-262b-4bc3-9aef-535fd7082c28,Vaultborn Tyrant,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,89f5cc05-5d9d-4709-b3c5-a6249c294acc,Hexdrinker,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,89f5cc05-5d9d-4709-b3c5-a6249c294acc,Hexdrinker,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,a87606cc-fbf0-4e2c-9798-f1c935d0573d,Esika's Chariot,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,a87606cc-fbf0-4e2c-9798-f1c935d0573d,Esika's Chariot,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,2462df62-fc35-47ed-9571-40452074dc6d,Traveling Chocobo,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,2462df62-fc35-47ed-9571-40452074dc6d,Traveling Chocobo,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,367d5f8b-77ee-47f7-bc71-972d62c280a9,Beorn the Fierce,Season-6,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0
+Yanko,40,367d5f8b-77ee-47f7-bc71-972d62c280a9,Beorn the Fierce,Season-All,1,4,1,0,3,0.25,0.0,9,3,0,6,0.3333333333333333,0.0

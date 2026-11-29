@@ -8827,7 +8827,7 @@ Season-6,20261128,306,Andrin,5,Control,Show and Tell,8b1e10e8-ea14-4761-910b-407
 Season-6,20261128,306,Andrin,5,Control,Show and Tell,19d6834d-afa3-4747-a62d-0654f4d9729f,"Malcolm, Alluring Scoundrel",['Blue'],"['Black', 'Blue']",UB
 Season-6,20261128,306,Andrin,5,Control,Show and Tell,29632951-3c3d-478c-8c5a-9a34f30a5c28,Dauthi Voidwalker,['Black'],"['Black', 'Blue']",UB
 Season-6,20261128,306,Andrin,5,Control,Show and Tell,0027e5ca-8046-40a0-bd73-79be55f28bff,Remand,['Blue'],"['Black', 'Blue']",UB
-Season-6,20261128,306,Andrin,5,Control,Show and Tell,bbdc7e37-c65a-497a-92b7-a30a6e369c71,,['Black'],"['Black', 'Blue']",UB
+Season-6,20261128,306,Andrin,5,Control,Show and Tell,bbdc7e37-c65a-497a-92b7-a30a6e369c71,"Gollum, Riddle Master",['Black'],"['Black', 'Blue']",UB
 Season-6,20261128,306,Andrin,5,Control,Show and Tell,16448d95-ee21-4def-b880-26f6f159c213,Metamorphosis Fanatic,['Black'],"['Black', 'Blue']",UB
 Season-6,20261128,306,Andrin,5,Control,Show and Tell,310a1c46-8331-4a09-9fcb-d942f8102364,Thoughtseize,['Black'],"['Black', 'Blue']",UB
 Season-6,20261128,306,Andrin,5,Control,Show and Tell,2424f2c4-366b-42cf-bf4b-a8a5bfdd2c4b,Life // Death,['Black'],"['Black', 'Blue']",UB
@@ -8873,7 +8873,7 @@ Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,09fd2d9c-1793-4beb-a3fb
 Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,e5145f31-a4ac-44ef-8f85-e4d95f2c9ff5,Library of Alexandria,['Lands'],"['Red', 'Blue']",UR
 Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,05bd329b-5707-42fc-af1c-084cc604e805,Imperial Recruiter,['Red'],"['Red', 'Blue']",UR
 Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,ce35e6fb-ff54-44c4-a216-7ddd37f46882,Screaming Nemesis,['Red'],"['Red', 'Blue']",UR
-Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,960c7335-331d-488b-be68-2ad1c1c695dc,,['Blue'],"['Red', 'Blue']",UR
+Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,960c7335-331d-488b-be68-2ad1c1c695dc,Divining Duelist,['Blue'],"['Red', 'Blue']",UR
 Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,2f8f22fb-7291-4517-9b15-e98501f2856b,Splinter Twin,['Red'],"['Red', 'Blue']",UR
 Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,187b6719-e5ed-4615-a00b-3313ceca055b,Currency Converter,['Colorless'],"['Red', 'Blue']",UR
 Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,819a513c-3be6-4bdc-8ba6-1f7326a8f3ea,Fiery Confluence,['Red'],"['Red', 'Blue']",UR
@@ -8898,32 +8898,32 @@ Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,4cbdacc1-7a1b-4633-85f5
 Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,995486ce-58bb-4753-a812-0ca73ef1a235,Gitaxian Probe,['Colorless'],"['Red', 'Blue']",UR
 Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,fadb218d-29e2-42d1-a7a1-1066741d63ad,Mox Diamond,['Colorless'],"['Red', 'Blue']",UR
 Season-6,20261128,308,Guy,10,Combo-Control,Splinter-Twin,2bf2da97-3331-4614-b4ff-f03d061500a7,Fire Covenant,"['Black', 'Red']","['Red', 'Blue']",UR
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,19adde22-e5eb-4815-beb6-c520b3274cc9,Lotus Cobra,['Green'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,0055ea30-20fb-4324-a632-8fed87628f05,"Boseiju, Who Endures",['Green'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,5a077de0-1893-40d0-a499-ee2e6e2258f1,Legion Extruder,['Red'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,['Colorless'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,0c9a7cb0-5bff-48ff-b620-2838816ac9b5,Counterspell,['Blue'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,928036c9-11b8-493e-b9f2-8fbd3487cd19,"Minsc & Boo, Timeless Heroes","['Green', 'Red']","['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,e0ef33dd-5f6d-48fa-8ef6-a8092868d50f,Figure of Fable,"['Green', 'White']","['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,['Red'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,5dd72697-24be-42c7-a6d9-a837bdbd4662,Grim Lavamancer,['Red'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,b3dd3c7d-4685-4579-b483-14ddaaaddf5b,Scythecat Cub,['Green'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5,"Narset, Parter of Veils",['Blue'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,1571b584-9007-45ee-a3c3-6c72f227fee2,Mystical Tutor,['Blue'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,f823be95-bef4-4e86-a924-239be62394bf,Izzet Signet,['Colorless'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,c1c7aa22-51b0-45ee-9a8e-5493a1820d8c,"Wolverine, Fierce Fighter","['Green', 'Red']","['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,['Lands'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,247939d9-87e9-4f01-b223-fb4cfa7dbbe1,Mana Leak,['Blue'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,9c334530-0880-46b5-a358-9603eee3cecf,,['Blue'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,3462a3d0-5552-49fa-9eb7-100960c55891,"Oko, Thief of Crowns","['Green', 'Blue']","['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,bbb03f2e-2b92-4aa1-afae-301ed5d151d3,,['Red'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,054f2276-2dd5-43da-bb26-c57c560861fe,Steam Vents,['Lands'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,17260fff-b239-4af4-9306-3236ae3fa5a5,Thundering Falls,['Lands'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,d7a8cc1d-aabb-4eb6-b0f1-6c93ec246f61,Court of Garenbrig,['Green'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,f1a21287-e244-4960-84fb-c4f6e5c346d9,Third Path Iconoclast,"['Red', 'Blue']","['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,3ca1e1de-b916-445f-b3b2-0f4d0cc7ceeb,Stern Scolding,['Blue'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,a3bb2881-e8fb-4fba-a9f9-d93e6ca24378,"Laelia, the Blade Reforged",['Red'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261128,309,Jan,42,Aggro,Temur Aggro,415ff6a5-61ef-4b37-ae08-e44476300d4a,Fire Magic,['Red'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,19adde22-e5eb-4815-beb6-c520b3274cc9,Lotus Cobra,['Green'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,0055ea30-20fb-4324-a632-8fed87628f05,"Boseiju, Who Endures",['Green'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,5a077de0-1893-40d0-a499-ee2e6e2258f1,Legion Extruder,['Red'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,['Colorless'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,0c9a7cb0-5bff-48ff-b620-2838816ac9b5,Counterspell,['Blue'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,928036c9-11b8-493e-b9f2-8fbd3487cd19,"Minsc & Boo, Timeless Heroes","['Green', 'Red']","['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,e0ef33dd-5f6d-48fa-8ef6-a8092868d50f,Figure of Fable,"['Green', 'White']","['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,['Red'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,5dd72697-24be-42c7-a6d9-a837bdbd4662,Grim Lavamancer,['Red'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,b3dd3c7d-4685-4579-b483-14ddaaaddf5b,Scythecat Cub,['Green'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5,"Narset, Parter of Veils",['Blue'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,1571b584-9007-45ee-a3c3-6c72f227fee2,Mystical Tutor,['Blue'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,f823be95-bef4-4e86-a924-239be62394bf,Izzet Signet,['Colorless'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,c1c7aa22-51b0-45ee-9a8e-5493a1820d8c,"Wolverine, Fierce Fighter","['Green', 'Red']","['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,['Lands'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,247939d9-87e9-4f01-b223-fb4cfa7dbbe1,Mana Leak,['Blue'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,9c334530-0880-46b5-a358-9603eee3cecf,Geist of Saint Thalia,['Blue'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,3462a3d0-5552-49fa-9eb7-100960c55891,"Oko, Thief of Crowns","['Green', 'Blue']","['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,bbb03f2e-2b92-4aa1-afae-301ed5d151d3,Lightning Strike,['Red'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,054f2276-2dd5-43da-bb26-c57c560861fe,Steam Vents,['Lands'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,17260fff-b239-4af4-9306-3236ae3fa5a5,Thundering Falls,['Lands'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,d7a8cc1d-aabb-4eb6-b0f1-6c93ec246f61,Court of Garenbrig,['Green'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,f1a21287-e244-4960-84fb-c4f6e5c346d9,Third Path Iconoclast,"['Red', 'Blue']","['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,3ca1e1de-b916-445f-b3b2-0f4d0cc7ceeb,Stern Scolding,['Blue'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,a3bb2881-e8fb-4fba-a9f9-d93e6ca24378,"Laelia, the Blade Reforged",['Red'],"['Green', 'Red', 'Blue']",URG
+Season-6,20261128,309,Jan,41,Aggro,Temur Aggro,415ff6a5-61ef-4b37-ae08-e44476300d4a,Fire Magic,['Red'],"['Green', 'Red', 'Blue']",URG
 Season-6,20261128,310,Kaspar,36,Aggro,Boros Aggro,bd8fa327-dd41-4737-8f19-2cf5eb1f7cdd,Black Lotus,['Colorless'],['White'],W
 Season-6,20261128,310,Kaspar,36,Aggro,Boros Aggro,05cf51d8-9f91-42ff-99e9-4397f2251c20,Dark Confidant,['Black'],['White'],W
 Season-6,20261128,310,Kaspar,36,Aggro,Boros Aggro,ce295f1e-fb31-4275-a5d3-8c6f29afff40,Serra Paragon,['White'],['White'],W
@@ -8951,10 +8951,10 @@ Season-6,20261128,310,Kaspar,36,Aggro,Boros Aggro,2be39749-ad6f-4160-99eb-c677ee
 Season-6,20261128,310,Kaspar,36,Aggro,Boros Aggro,fe30c0ff-f74b-456a-a61e-3720d84d713f,Parallax Wave,['White'],['White'],W
 Season-6,20261128,310,Kaspar,36,Aggro,Boros Aggro,c86b8a75-9e31-4a44-95b8-c83b9a49646f,Ocelot Pride,['White'],['White'],W
 Season-6,20261128,310,Kaspar,36,Aggro,Boros Aggro,f3537373-ef54-4578-9d05-6216420ee349,Esper Sentinel,['White'],['White'],W
-Season-6,20261128,310,Kaspar,36,Aggro,Boros Aggro,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,,[],['White'],W
+Season-6,20261128,310,Kaspar,36,Aggro,Boros Aggro,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,"Bard, Heir of Girion","['Blue', 'White']",['White'],W
 Season-6,20261128,310,Kaspar,36,Aggro,Boros Aggro,76c3cad2-1e25-4abe-878d-9194de6fcc27,Guide of Souls,['White'],['White'],W
 Season-6,20261128,310,Kaspar,36,Aggro,Boros Aggro,bc9b2a76-3cce-4fd0-a4ef-932747cb11b2,"Spider-Woman, Stunning Savior","['Blue', 'White']",['White'],W
-Season-6,20261128,311,Missing Player,22,Combo,Reanimator,659be746-bd31-4a70-8cec-7798da78b0b5,,[],"['Black', 'Blue']",UB
+Season-6,20261128,311,Missing Player,22,Combo,Reanimator,659be746-bd31-4a70-8cec-7798da78b0b5,"Sin, Spira's Punishment","['Black', 'Green', 'Blue']","['Black', 'Blue']",UB
 Season-6,20261128,311,Missing Player,22,Combo,Reanimator,69c68c95-b788-43b1-9f22-1b22c5a00b25,Deep-Cavern Bat,['Black'],"['Black', 'Blue']",UB
 Season-6,20261128,311,Missing Player,22,Combo,Reanimator,416d2d51-8f29-4e95-b037-e8c32b081e6c,Mana Drain,['Blue'],"['Black', 'Blue']",UB
 Season-6,20261128,311,Missing Player,22,Combo,Reanimator,cea3b218-0e6e-443a-84f7-380f1021e8e1,Barrowgoyf,['Black'],"['Black', 'Blue']",UB
@@ -9031,7 +9031,7 @@ Season-6,20261128,313,Sili,6,Aggro,Boros Aggro,1af92296-455a-425e-9397-a96d09937
 Season-6,20261128,313,Sili,6,Aggro,Boros Aggro,f5fb426a-5618-4dd4-9c51-0cc847be8c1d,Multiversal Passage,['Lands'],"['White', 'Red']",WR
 Season-6,20261128,313,Sili,6,Aggro,Boros Aggro,24c0d87b-0049-4beb-b9cb-6f813b7aa7dc,Fable of the Mirror-Breaker // Reflection of Kiki-Jiki,['Red'],"['White', 'Red']",WR
 Season-6,20261128,313,Sili,6,Aggro,Boros Aggro,99ff731b-8399-40c8-b539-ba6ba5783771,Wasteland,['Lands'],"['White', 'Red']",WR
-Season-6,20261128,313,Sili,6,Aggro,Boros Aggro,657a2a24-22d1-4bc2-9f22-ed361ae487e3,,['Red'],"['White', 'Red']",WR
+Season-6,20261128,313,Sili,6,Aggro,Boros Aggro,657a2a24-22d1-4bc2-9f22-ed361ae487e3,Boulder Dash,['Red'],"['White', 'Red']",WR
 Season-6,20261128,313,Sili,6,Aggro,Boros Aggro,fa87bf1e-2062-4983-b1c4-98bffea69a4c,Pyrogoyf,['Red'],"['White', 'Red']",WR
 Season-6,20261128,313,Sili,6,Aggro,Boros Aggro,a7a8b6b8-b95f-4014-b17a-a6d44d965995,City of Traitors,['Lands'],"['White', 'Red']",WR
 Season-6,20261128,313,Sili,6,Aggro,Boros Aggro,345a4aee-5846-4ae9-9af1-4c8fe8d692ec,Winds of Abandon,['White'],"['White', 'Red']",WR
@@ -9049,11 +9049,11 @@ Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,26c68473-70ca-40ba-b5c6-71ec30f
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,89af0f45-c11c-4f13-9950-b1489440ee5b,Chain Lightning,['Red'],"['Black', 'Red']",BR
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,3faa8c5e-9e1b-4cee-b322-a033bf33dcbc,Hymn to Tourach,['Black'],"['Black', 'Red']",BR
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,493a5ca7-5f90-4af4-b6db-43ae09a2f2c9,Dark Ritual,['Black'],"['Black', 'Red']",BR
-Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,78faba81-01a3-489f-927e-1adaa8fe4436,,['Black'],"['Black', 'Red']",BR
+Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,78faba81-01a3-489f-927e-1adaa8fe4436,Salt Vampire,['Black'],"['Black', 'Red']",BR
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,c3896705-bbd2-4ffb-a590-ee78e0eabdc5,Long Goodbye,['Black'],"['Black', 'Red']",BR
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,b3da28c7-6e92-439d-a163-91682d4f11dc,Shattered Landscape,['Lands'],"['Black', 'Red']",BR
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,00cb17a0-5a13-4d02-b7fb-f99531bc8ca5,Dark Depths,['Lands'],"['Black', 'Red']",BR
-Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,32ddd5ac-57ed-4e78-8932-a65980191f6e,,['Colorless'],"['Black', 'Red']",BR
+Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,32ddd5ac-57ed-4e78-8932-a65980191f6e,"Ultron, Artificial Malevolence",['Colorless'],"['Black', 'Red']",BR
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,18bd50f2-c3ba-4217-a2d5-bb771e199706,Vampiric Tutor,['Black'],"['Black', 'Red']",BR
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,1c0f2873-5849-4cab-855a-2fbbc41dbb6c,Chaos Defiler,"['Black', 'Red']","['Black', 'Red']",BR
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,63ce0909-7d7d-410d-ab6c-c87fa3e23877,"Black Widow, Super Spy",['Black'],"['Black', 'Red']",BR
@@ -9064,28 +9064,28 @@ Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,aced2c55-7543-4076-bcdd-36c4d64
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,56995b84-2307-4955-9c7c-dc4f04acdc07,Inquisition of Kozilek,['Black'],"['Black', 'Red']",BR
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,c7bbb911-9de2-455d-9677-e1004db65dbd,"Chandra, Torch of Defiance",['Red'],"['Black', 'Red']",BR
 Season-6,20261128,314,Tony,38,Aggro,Rakdos Aggro,d2124603-d20e-40eb-97f0-a66323397ac2,Bolas's Citadel,['Black'],"['Black', 'Red']",BR
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,28667c8b-d02c-4e57-a050-1549207b65d1,Thragtusk,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,13c5a1ce-932a-4b3d-8b86-ed920e646afc,Satyr Wayfinder,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,a178cfe8-f9fa-4255-88d0-54a0bed079f5,Malevolent Rumble,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,265522eb-4f6a-40e7-b374-3833fa63c80b,Formidable Speaker,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,4720b4f2-e6af-4223-9250-a0ed21ed5693,Pest Infestation,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,71384418-173a-4f77-adab-56e52fa23692,Delighted Halfling,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,60d0e6a6-629a-45a7-bfcb-25ba7156788b,Elvish Mystic,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,b5aaaee0-9a61-45df-821e-cce516f8de6a,Old One Eye,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,ee8e9928-d9b2-4570-adb8-44b34115decd,Tireless Tracker,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,73cc6df4-3564-4ace-bf8a-eac3e62d725a,Ursine Monstrosity,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,96c5607b-55fe-43c2-93fe-0084d84499d9,Deep Forest Hermit,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,01794178-cf41-454c-ac37-1d8b18e42db2,Green Sun's Zenith,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,41e108a5-4e2f-42cf-9ea1-87bf3c0a2b7f,"Nissa, Who Shakes the World",['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,7c725702-8696-4e5a-8318-62f5e2616d52,,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,Fanatic of Rhonas,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,62b3f560-262b-4bc3-9aef-535fd7082c28,Vaultborn Tyrant,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,89f5cc05-5d9d-4709-b3c5-a6249c294acc,Hexdrinker,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,['Colorless'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,a87606cc-fbf0-4e2c-9798-f1c935d0573d,Esika's Chariot,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,2462df62-fc35-47ed-9571-40452074dc6d,Traveling Chocobo,['Green'],['Green'],G
-Season-6,20261128,315,Yanko,41,Aggro,Green Aggro,367d5f8b-77ee-47f7-bc71-972d62c280a9,,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,28667c8b-d02c-4e57-a050-1549207b65d1,Thragtusk,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,13c5a1ce-932a-4b3d-8b86-ed920e646afc,Satyr Wayfinder,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,a178cfe8-f9fa-4255-88d0-54a0bed079f5,Malevolent Rumble,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,265522eb-4f6a-40e7-b374-3833fa63c80b,Formidable Speaker,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,4720b4f2-e6af-4223-9250-a0ed21ed5693,Pest Infestation,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,71384418-173a-4f77-adab-56e52fa23692,Delighted Halfling,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,60d0e6a6-629a-45a7-bfcb-25ba7156788b,Elvish Mystic,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,b5aaaee0-9a61-45df-821e-cce516f8de6a,Old One Eye,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,ee8e9928-d9b2-4570-adb8-44b34115decd,Tireless Tracker,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,73cc6df4-3564-4ace-bf8a-eac3e62d725a,Ursine Monstrosity,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,96c5607b-55fe-43c2-93fe-0084d84499d9,Deep Forest Hermit,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,01794178-cf41-454c-ac37-1d8b18e42db2,Green Sun's Zenith,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,41e108a5-4e2f-42cf-9ea1-87bf3c0a2b7f,"Nissa, Who Shakes the World",['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,7c725702-8696-4e5a-8318-62f5e2616d52,Simulacrum Shaper,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,Fanatic of Rhonas,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,62b3f560-262b-4bc3-9aef-535fd7082c28,Vaultborn Tyrant,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,89f5cc05-5d9d-4709-b3c5-a6249c294acc,Hexdrinker,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,['Colorless'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,a87606cc-fbf0-4e2c-9798-f1c935d0573d,Esika's Chariot,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,2462df62-fc35-47ed-9571-40452074dc6d,Traveling Chocobo,['Green'],['Green'],G
+Season-6,20261128,315,Yanko,40,Aggro,Green Aggro,367d5f8b-77ee-47f7-bc71-972d62c280a9,Beorn the Fierce,['Green'],['Green'],G

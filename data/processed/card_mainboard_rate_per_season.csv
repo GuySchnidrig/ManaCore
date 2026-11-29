@@ -990,7 +990,7 @@ Season-5,80fca8c0-ae3e-439e-b202-228b9f360e9a,Portable Hole,0,12,0.0
 Season-5,819a513c-3be6-4bdc-8ba6-1f7326a8f3ea,Fiery Confluence,12,12,1.0
 Season-5,825969b9-3c70-4fca-8cab-696e9ca7cdb2,Prismatic Ending,7,12,0.5833333333333334
 Season-5,85a89077-b384-4fca-9d26-7297962c1541,Kappa Cannoneer,6,12,0.5
-Season-5,8616629e-08f9-41ad-bfec-f86c8096f1cb,Enduring Curiosity,0,12,0.0
+Season-5,8616629e-08f9-41ad-bfec-f86c8096f1cb,,0,12,0.0
 Season-5,866b7fd4-86e3-4b42-b1ea-33bad0db1f9f,Prismari Command,11,12,0.9166666666666666
 Season-5,8683a978-1bef-4b01-9361-56b1fc157d26,Courser of Kruphix,6,12,0.5
 Season-5,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,3,12,0.25
@@ -1261,7 +1261,7 @@ Season-6,0a786855-6eb4-42c0-a528-4842db46809d,Stock Up,4,5,0.8
 Season-6,0ad38866-fc5f-4f62-89c1-afc0f50765aa,Novice Inspector,3,5,0.6
 Season-6,0ad4c472-b8ce-4ae0-a6f0-726ea74722c5,Dread Fugue,1,5,0.2
 Season-6,0adcd4e5-d542-4293-8774-ace2305ef820,Walk-In Closet // Forgotten Cellar,0,5,0.0
-Season-6,0bda1b62-47fc-42c2-a841-ccad8ea0db48,,0,5,0.0
+Season-6,0bda1b62-47fc-42c2-a841-ccad8ea0db48,The Eagles Are Coming!,0,5,0.0
 Season-6,0c0e7131-db26-448d-afda-f48337a026f0,Pyroclasm,1,5,0.2
 Season-6,0c3bc412-689f-4385-807b-ed60d6276d76,Grim Monolith,2,5,0.4
 Season-6,0c9a7cb0-5bff-48ff-b620-2838816ac9b5,Counterspell,3,5,0.6
@@ -1301,7 +1301,7 @@ Season-6,17db2b6a-eaa8-4a08-9e86-370bbd058574,Bayou,3,5,0.6
 Season-6,17f28b16-da65-41a8-ba4f-f1c5e104aad6,Council's Judgment,0,5,0.0
 Season-6,18092f68-b96e-4084-9eba-b240d2195d81,"Adeline, Resplendent Cathar",4,5,0.8
 Season-6,1834ac92-8b4e-4442-a834-acd580e1ef99,Jack-in-the-Mox,4,5,0.8
-Season-6,186fd917-8d65-4de5-8546-a32a5f6d3bab,,0,5,0.0
+Season-6,186fd917-8d65-4de5-8546-a32a5f6d3bab,Winds of Change,0,5,0.0
 Season-6,187b6719-e5ed-4615-a00b-3313ceca055b,Currency Converter,4,5,0.8
 Season-6,18a3cca1-e50e-49b6-9e1a-f86640e3b177,Snuff Out,2,5,0.4
 Season-6,18bd50f2-c3ba-4217-a2d5-bb771e199706,Vampiric Tutor,5,5,1.0
@@ -1314,7 +1314,7 @@ Season-6,19d6834d-afa3-4747-a62d-0654f4d9729f,"Malcolm, Alluring Scoundrel",4,5,
 Season-6,1ac01fff-4de6-4783-9489-4127e25bc641,Prismatic Vista,3,5,0.6
 Season-6,1af92296-455a-425e-9397-a96d09937767,Incinerate,2,5,0.4
 Season-6,1b406cc5-75c9-430a-83a2-de0f2a8aeae6,"Mole Man, Moloid Master",3,5,0.6
-Season-6,1b832fda-d7c4-4566-884c-2a8b6da15488,,0,5,0.0
+Season-6,1b832fda-d7c4-4566-884c-2a8b6da15488,Flashback,0,5,0.0
 Season-6,1bd3fa8a-6c50-4f7f-9ae3-0810eec5e3db,Reprieve,3,5,0.6
 Season-6,1be9d9a4-d7ee-4854-abc2-85cabf993ec9,Archon of Cruelty,3,5,0.6
 Season-6,1c0f2873-5849-4cab-855a-2fbbc41dbb6c,Chaos Defiler,3,5,0.6
@@ -1333,7 +1333,7 @@ Season-6,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,Fanatic of Rhonas,3,5,0.6
 Season-6,1fc6d14a-1328-4032-ad9e-cd85cd365bd3,Endurance,2,5,0.4
 Season-6,207d5f12-fbc6-4c75-9d84-fd2f0023fbd0,Sneak Attack,3,5,0.6
 Season-6,209c591a-4ab2-4e89-9523-a7b766cf4e51,Ouroboroid,4,5,0.8
-Season-6,20bb8c55-4b0b-425f-8201-b54fa2fdde86,,0,5,0.0
+Season-6,20bb8c55-4b0b-425f-8201-b54fa2fdde86,"The Theorist, Jace Beleren",0,5,0.0
 Season-6,21c950d7-b4f6-4902-8c9a-98f2933f9fa5,Adanto Vanguard,3,5,0.6
 Season-6,224d904a-5972-4152-878a-9a922e7a55b6,"Titania, Protector of Argoth",2,5,0.4
 Season-6,229a0d4a-3777-451d-a2fb-f1a2fdf8019f,Spara's Headquarters,1,5,0.2
@@ -1353,7 +1353,7 @@ Season-6,265522eb-4f6a-40e7-b374-3833fa63c80b,Formidable Speaker,4,5,0.8
 Season-6,269ddd84-fdc4-4c94-b183-32ecec56967c,Sanguine Evangelist,5,5,1.0
 Season-6,26c68473-70ca-40ba-b5c6-71ec30f88a2c,Damnation,2,5,0.4
 Season-6,26d40e03-6de4-4373-9fbf-04c1dd79e995,Jetmir's Garden,2,5,0.4
-Season-6,2835c9aa-0904-44db-8da2-e8c4e04201aa,,0,5,0.0
+Season-6,2835c9aa-0904-44db-8da2-e8c4e04201aa,Theorix Charm,0,5,0.0
 Season-6,28667c8b-d02c-4e57-a050-1549207b65d1,Thragtusk,1,5,0.2
 Season-6,29632951-3c3d-478c-8c5a-9a34f30a5c28,Dauthi Voidwalker,2,5,0.4
 Season-6,2970683e-e69c-42cb-a067-34abd56fb42b,Elite Interceptor // Rejoinder,2,5,0.4
@@ -1369,7 +1369,7 @@ Season-6,2be39749-ad6f-4160-99eb-c677eee7f1b2,Thraben Inspector,3,5,0.6
 Season-6,2bf2da97-3331-4614-b4ff-f03d061500a7,Fire Covenant,3,5,0.6
 Season-6,2c695df6-6bf2-4e6b-8500-e3116137ca27,Jacked Rabbit,4,5,0.8
 Season-6,2c723fc9-d5c9-4126-a9a6-f80c247a4b6b,Baloth Prime,1,5,0.2
-Season-6,2d8e8e5f-3bf5-490d-aa9c-9df2b26f1460,,0,5,0.0
+Season-6,2d8e8e5f-3bf5-490d-aa9c-9df2b26f1460,Stingcaster Mage,0,5,0.0
 Season-6,2d9b12cc-f616-4b52-91eb-a430e70f9251,Wrath of God,0,5,0.0
 Season-6,2da5f3f8-5eef-498f-ba2c-2f3fbc3745aa,Ephemerate,1,5,0.2
 Season-6,2dc16614-5cf8-444d-a5ae-cac25018af68,Burst Lightning,2,5,0.4
@@ -1385,7 +1385,7 @@ Season-6,327cf118-cc92-4073-85d0-94d2a0a6989a,Scalding Tarn,3,5,0.6
 Season-6,329a8738-3e17-403a-857a-0ba529ce8cd1,Walking Ballista,5,5,1.0
 Season-6,32a180dd-9641-4546-8940-9b21084f0c71,Lightning Bolt,3,5,0.6
 Season-6,32aa6e33-221f-414c-9b51-850d97a7e051,Galvanic Discharge,3,5,0.6
-Season-6,32ddd5ac-57ed-4e78-8932-a65980191f6e,,1,5,0.2
+Season-6,32ddd5ac-57ed-4e78-8932-a65980191f6e,"Ultron, Artificial Malevolence",1,5,0.2
 Season-6,32e670da-7563-4f6a-a7db-4c126a440eb8,Erode,4,5,0.8
 Season-6,333bf101-14e8-4753-99bc-9174f42c4122,Kinscaer Sentry,4,5,0.8
 Season-6,33672990-4860-4aa6-ac1b-f9da66f5da59,Wurmcoil Engine,2,5,0.4
@@ -1395,7 +1395,7 @@ Season-6,345a1c80-41d6-43b1-83ab-1aa56dd06b1b,Bitter Reunion,2,5,0.4
 Season-6,345a4aee-5846-4ae9-9af1-4c8fe8d692ec,Winds of Abandon,3,5,0.6
 Season-6,3462a3d0-5552-49fa-9eb7-100960c55891,"Oko, Thief of Crowns",3,5,0.6
 Season-6,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,3,5,0.6
-Season-6,367d5f8b-77ee-47f7-bc71-972d62c280a9,,1,5,0.2
+Season-6,367d5f8b-77ee-47f7-bc71-972d62c280a9,Beorn the Fierce,1,5,0.2
 Season-6,37478625-dd07-476d-bd9b-b2e0d71ac0d1,Abundant Countryside,1,5,0.2
 Season-6,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,3,5,0.6
 Season-6,37cb5599-7d2c-48e9-978b-902a01a74bde,Sinkhole Surveyor,3,5,0.6
@@ -1435,7 +1435,7 @@ Season-6,4720b4f2-e6af-4223-9250-a0ed21ed5693,Pest Infestation,2,5,0.4
 Season-6,47a6234f-309f-4e03-9263-66da48b57153,Solitude,4,5,0.8
 Season-6,47d6093b-b1b6-4956-8bfd-02cce899f832,Flow State,2,5,0.4
 Season-6,4820d223-4ea1-4850-931c-3d2ab5eb003b,Birthing Ritual,0,5,0.0
-Season-6,484c7f83-8339-4ae1-8350-68ce1f7d05a3,,0,5,0.0
+Season-6,484c7f83-8339-4ae1-8350-68ce1f7d05a3,"Bilbo, Thief in the Night",0,5,0.0
 Season-6,490eb213-9ae2-4b45-abec-6f1dfc83792a,Cori-Steel Cutter,3,5,0.6
 Season-6,492b368b-de32-45c1-8459-238aae54f9fc,Unmarked Grave,1,5,0.2
 Season-6,493a5ca7-5f90-4af4-b6db-43ae09a2f2c9,Dark Ritual,2,5,0.4
@@ -1501,14 +1501,14 @@ Season-6,63ce0909-7d7d-410d-ab6c-c87fa3e23877,"Black Widow, Super Spy",2,5,0.4
 Season-6,641b21e1-9188-4bc3-96e8-cda2acbc5ed5,Time Spiral,1,5,0.2
 Season-6,64a5d494-efa1-446b-bebe-2ad36e154376,"Ugin, Eye of the Storms",2,5,0.4
 Season-6,652236c2-84ef-45e4-b5fc-ed6170bc3d6c,Meticulous Archive,5,5,1.0
-Season-6,657a2a24-22d1-4bc2-9f22-ed361ae487e3,,1,5,0.2
-Season-6,659be746-bd31-4a70-8cec-7798da78b0b5,,1,5,0.2
-Season-6,66024e69-ad60-4c9a-a0ca-da138d33ad80,,0,5,0.0
+Season-6,657a2a24-22d1-4bc2-9f22-ed361ae487e3,Boulder Dash,1,5,0.2
+Season-6,659be746-bd31-4a70-8cec-7798da78b0b5,"Sin, Spira's Punishment",1,5,0.2
+Season-6,66024e69-ad60-4c9a-a0ca-da138d33ad80,Mox Amber,0,5,0.0
 Season-6,661fc907-7003-45c6-820c-9616e9a71c30,Seething Landscape,4,5,0.8
 Season-6,66d80dd1-b944-4cb2-8578-b4dbcabbbc1e,Ophiomancer,3,5,0.6
 Season-6,671c008a-8ff8-42d7-9e03-6d8a9ddace67,Faithless Looting,0,5,0.0
 Season-6,672b9b16-daef-44e6-9a3a-cfd9f3c78bc7,Pentad Prism,2,5,0.4
-Season-6,686f3a25-305d-4f02-8972-eba7b8e9635f,,0,5,0.0
+Season-6,686f3a25-305d-4f02-8972-eba7b8e9635f,Flickering Hound,0,5,0.0
 Season-6,68841ca8-a043-4f30-9a17-e983ed960bc2,Demonic Tutor,4,5,0.8
 Season-6,68924203-c3d9-41ce-8ca8-c6dd491eb3ca,Psychic Frog,4,5,0.8
 Season-6,68c72226-6f52-4322-8b14-18737293dfa0,Bloodstained Mire,3,5,0.6
@@ -1546,17 +1546,17 @@ Season-6,777fcc21-2856-4181-8ecd-c272f9769e36,"Wan Shi Tong, All-Knowing",1,5,0.
 Season-6,7832abb5-5107-4603-904e-491b221bd3e3,Smuggler's Copter,3,5,0.6
 Season-6,784287c2-43c5-4210-93ae-cdd33b9acb1b,Commune with Beavers,3,5,0.6
 Season-6,78cef262-c753-4658-b3ec-fec8db47f944,Palace Jailer,3,5,0.6
-Season-6,78faba81-01a3-489f-927e-1adaa8fe4436,,1,5,0.2
-Season-6,79dd5c54-5ea5-47b5-8f9b-50ed57a5ea45,,0,5,0.0
+Season-6,78faba81-01a3-489f-927e-1adaa8fe4436,Salt Vampire,1,5,0.2
+Season-6,79dd5c54-5ea5-47b5-8f9b-50ed57a5ea45,Carnivorous Cultivator // Enroot,0,5,0.0
 Season-6,7c024bae-5631-4e20-ac69-df392ac9e109,Orcish Bowmasters,3,5,0.6
-Season-6,7c725702-8696-4e5a-8318-62f5e2616d52,,1,5,0.2
+Season-6,7c725702-8696-4e5a-8318-62f5e2616d52,Simulacrum Shaper,1,5,0.2
 Season-6,7c884e1e-fecb-4330-b3de-5fc2a60f7173,Kolaghan's Command,1,5,0.2
 Season-6,7d48d622-f397-4f31-b1a5-0c23f60aa71c,Mana Tithe,4,5,0.8
 Season-6,7f7e780e-fbc5-4dc0-b5c7-efcb8645c7c6,Ertai Resurrected,0,5,0.0
 Season-6,7fb99a26-beeb-4aca-bb02-b2d2ce0595f9,Mana Flare,0,5,0.0
 Season-6,80c72839-0fa6-4b5f-83b7-6553ebf09bef,"Otharri, Suns' Glory",2,5,0.4
 Season-6,80fca8c0-ae3e-439e-b202-228b9f360e9a,Portable Hole,3,5,0.6
-Season-6,81733ff7-e611-43ee-bf38-6bb700676017,,0,5,0.0
+Season-6,81733ff7-e611-43ee-bf38-6bb700676017,Stingerquill Charm,0,5,0.0
 Season-6,819a513c-3be6-4bdc-8ba6-1f7326a8f3ea,Fiery Confluence,4,5,0.8
 Season-6,825969b9-3c70-4fca-8cab-696e9ca7cdb2,Prismatic Ending,2,5,0.4
 Season-6,85a89077-b384-4fca-9d26-7297962c1541,Kappa Cannoneer,3,5,0.6
@@ -1578,14 +1578,14 @@ Season-6,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,4,5,0.8
 Season-6,906b6e99-128f-4c11-8daf-16099d35b0d4,Assassin's Trophy,0,5,0.0
 Season-6,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,3,5,0.6
 Season-6,928036c9-11b8-493e-b9f2-8fbd3487cd19,"Minsc & Boo, Timeless Heroes",3,5,0.6
-Season-6,92d8f67e-4f2f-4a1f-b190-7c3f39e477e4,,0,5,0.0
+Season-6,92d8f67e-4f2f-4a1f-b190-7c3f39e477e4,Neoform,0,5,0.0
 Season-6,93f99e67-901f-4c8d-8a09-e443b7eb928f,Archangel Elspeth,2,5,0.4
 Season-6,9417f14c-a853-42c6-a992-29139484260a,Ignoble Hierarch,3,5,0.6
 Season-6,94b67489-5eb0-4406-9bf3-27e50dc632eb,"Nadu, Winged Wisdom",2,5,0.4
 Season-6,94c6fdd8-21e7-48ae-aa05-a3666b928c1a,Timetwister,4,5,0.8
 Season-6,95be2701-af7c-483e-8165-e8bd4b2774ed,Opposition,0,5,0.0
 Season-6,95c14c4d-6c16-4826-8d93-d89ad04aee09,"Etali, Primal Conqueror // Etali, Primal Sickness",4,5,0.8
-Season-6,960c7335-331d-488b-be68-2ad1c1c695dc,,1,5,0.2
+Season-6,960c7335-331d-488b-be68-2ad1c1c695dc,Divining Duelist,1,5,0.2
 Season-6,96b6b2e1-c3e6-464c-8a13-b15deb34e862,Aetherflux Reservoir,3,5,0.6
 Season-6,96c5607b-55fe-43c2-93fe-0084d84499d9,Deep Forest Hermit,2,5,0.4
 Season-6,9721f8da-39ed-4ada-a571-61e08a86032b,Broadside Bombardiers,5,5,1.0
@@ -1594,10 +1594,10 @@ Season-6,985453e7-997e-4d77-a338-cc0290791ebe,Finale of Devastation,1,5,0.2
 Season-6,991037a2-fea2-49f5-8ace-ebbf9f678cff,Talisman of Dominance,0,5,0.0
 Season-6,995486ce-58bb-4753-a812-0ca73ef1a235,Gitaxian Probe,5,5,1.0
 Season-6,99ff731b-8399-40c8-b539-ba6ba5783771,Wasteland,3,5,0.6
-Season-6,9b0d29a1-7da9-4fb3-8536-8ff8d8acae0b,,0,5,0.0
+Season-6,9b0d29a1-7da9-4fb3-8536-8ff8d8acae0b,"Gandalf, Goblins' Bane // Flameshape",0,5,0.0
 Season-6,9b911653-7b96-4cf3-a907-13c5c53a14f7,Overlord of the Balemurk,5,5,1.0
 Season-6,9c0433f9-8f1e-4a19-a83f-a41925f1b1a9,Abandoned Air Temple,2,5,0.4
-Season-6,9c334530-0880-46b5-a358-9603eee3cecf,,1,5,0.2
+Season-6,9c334530-0880-46b5-a358-9603eee3cecf,Geist of Saint Thalia,1,5,0.2
 Season-6,9c769202-178c-442a-a9e2-aa08b5ae5c9a,"Agent Bishop, Man in Black",4,5,0.8
 Season-6,9d3a7998-ccac-45ad-a4e9-3a2cb057f63b,Elite Spellbinder,4,5,0.8
 Season-6,9d48aaff-46ab-411b-9456-171d4709f951,Fear of Missing Out,4,5,0.8
@@ -1612,7 +1612,7 @@ Season-6,a24e8dba-5c86-4e32-8a52-61402f7fe9f0,Containment Priest,2,5,0.4
 Season-6,a2c56479-4bee-4edb-80d7-4af010b7c793,Raffine's Tower,1,5,0.2
 Season-6,a3bb2881-e8fb-4fba-a9f9-d93e6ca24378,"Laelia, the Blade Reforged",3,5,0.6
 Season-6,a50d79fe-6d37-42f3-b7b0-0c3018282fa2,End-Raze Forerunners,2,5,0.4
-Season-6,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,,1,5,0.2
+Season-6,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,"Bard, Heir of Girion",1,5,0.2
 Season-6,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,2,5,0.4
 Season-6,a7072412-4aa2-40ef-a267-bd717551a42b,"Rhys, the Evermore",2,5,0.4
 Season-6,a7a8b6b8-b95f-4014-b17a-a6d44d965995,City of Traitors,2,5,0.4
@@ -1646,8 +1646,8 @@ Season-6,b90331d4-74f0-43bf-8ed2-f8616d782859,Basalt Monolith,2,5,0.4
 Season-6,ba934866-efd0-4126-b1ff-9c7e82b73bd6,Summon: Kujata,3,5,0.6
 Season-6,bb41ff5c-9617-4033-a4fa-99323640b9c3,Duress,1,5,0.2
 Season-6,bb9ad57f-cca2-4717-a951-cbe3c7782efe,Recruiter of the Guard,3,5,0.6
-Season-6,bbb03f2e-2b92-4aa1-afae-301ed5d151d3,,1,5,0.2
-Season-6,bbdc7e37-c65a-497a-92b7-a30a6e369c71,,1,5,0.2
+Season-6,bbb03f2e-2b92-4aa1-afae-301ed5d151d3,Lightning Strike,1,5,0.2
+Season-6,bbdc7e37-c65a-497a-92b7-a30a6e369c71,"Gollum, Riddle Master",1,5,0.2
 Season-6,bbec97ff-bb84-4496-9e09-d4fc1570c516,Mawloc,3,5,0.6
 Season-6,bc9b2a76-3cce-4fd0-a4ef-932747cb11b2,"Spider-Woman, Stunning Savior",1,5,0.2
 Season-6,bd3d4b4b-cf31-4f89-8140-9650edb03c7b,Ancient Tomb,3,5,0.6
@@ -1700,7 +1700,7 @@ Season-6,e0ef33dd-5f6d-48fa-8ef6-a8092868d50f,Figure of Fable,3,5,0.6
 Season-6,e16ab44e-4257-4c0c-b705-8ac1e9c1d835,Touch the Spirit Realm,2,5,0.4
 Season-6,e20da6b5-1057-4a28-9e85-07de714e262f,"Wan Shi Tong, Librarian",3,5,0.6
 Season-6,e2312c49-1627-47ad-8113-78a999a97d8d,Contaminated Landscape,4,5,0.8
-Season-6,e3afedb1-bf9d-4e31-9700-433514cc29b1,,0,5,0.0
+Season-6,e3afedb1-bf9d-4e31-9700-433514cc29b1,Variable Chaser // Arc of Fortune,0,5,0.0
 Season-6,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,3,5,0.6
 Season-6,e4e6794a-feeb-4fc8-a2ee-38c75c18aaae,Heartless Act,3,5,0.6
 Season-6,e5145f31-a4ac-44ef-8f85-e4d95f2c9ff5,Library of Alexandria,4,5,0.8
@@ -1720,7 +1720,7 @@ Season-6,ed0216a0-c5c9-4a99-b869-53e4d0256326,Mox Pearl,5,5,1.0
 Season-6,ed0beb69-8441-4104-9990-81bd82f81f9a,The Fantasticar,2,5,0.4
 Season-6,ee8e9928-d9b2-4570-adb8-44b34115decd,Tireless Tracker,3,5,0.6
 Season-6,eeeffc0b-dc92-458e-ad58-86ff6077a508,Sentinel of the Nameless City,3,5,0.6
-Season-6,efcb00e5-2caa-45c8-ad19-05d45c683d16,,0,5,0.0
+Season-6,efcb00e5-2caa-45c8-ad19-05d45c683d16,Eldritch Evolution,0,5,0.0
 Season-6,efda91fa-03b2-4fb4-ae07-b45f6c6d3eab,Yawgmoth's Will,1,5,0.2
 Season-6,f0192cf7-3391-4720-b9c8-72dec5dde01e,Bloodtithe Harvester,1,5,0.2
 Season-6,f05e9a3e-8a35-4687-85cb-e31b3927a5e2,Daze,4,5,0.8
@@ -1748,12 +1748,12 @@ Season-6,fa87bf1e-2062-4983-b1c4-98bffea69a4c,Pyrogoyf,3,5,0.6
 Season-6,fadb218d-29e2-42d1-a7a1-1066741d63ad,Mox Diamond,5,5,1.0
 Season-6,fc310a26-b6a0-4e42-98ab-bdfd7b06cb63,"Beza, the Bounding Spring",2,5,0.4
 Season-6,fc7d1912-7e27-49ef-bd98-375d975a42b0,Starting Town,4,5,0.8
-Season-6,fd1442b4-da59-4042-835f-143c8dcaa73b,,0,5,0.0
+Season-6,fd1442b4-da59-4042-835f-143c8dcaa73b,"""Name Sticker"" Goblin",0,5,0.0
 Season-6,fd97b3cf-924e-4f77-bb82-0bf19592389f,Dreadhorde Arcanist,0,5,0.0
 Season-6,fd99bce1-ce39-464b-8e61-2631eb3ed6f6,Tolarian Academy,4,5,0.8
 Season-6,fe30c0ff-f74b-456a-a61e-3720d84d713f,Parallax Wave,4,5,0.8
 Season-6,fe964e7e-e2c5-4263-889d-0a531eb51442,Luminarch Aspirant,4,5,0.8
-Season-6,ff0bc30f-9d20-458e-808f-bdc2825905a5,,0,5,0.0
+Season-6,ff0bc30f-9d20-458e-808f-bdc2825905a5,"Pia, Aether Ascetic",0,5,0.0
 Season-6,ff590af2-2d6c-4f16-a9b8-1a6dab6e9ad5,Echo of Eons,2,5,0.4
 Season-6,ff84ea71-e477-44f7-a3f8-77fef708efeb,Thieving Skydiver,2,5,0.4
 Season-All,0020c31b-002a-4121-bc61-2c2c16e9afc8,Ornery Tumblewagg,4,29,0.13793103448275862
@@ -1823,7 +1823,7 @@ Season-All,0ab6bfbd-d2e1-4c4c-9f91-6f69c5b8e3bb,Waterlogged Grove,0,29,0.0
 Season-All,0ad38866-fc5f-4f62-89c1-afc0f50765aa,Novice Inspector,20,29,0.6896551724137931
 Season-All,0ad4c472-b8ce-4ae0-a6f0-726ea74722c5,Dread Fugue,1,29,0.034482758620689655
 Season-All,0adcd4e5-d542-4293-8774-ace2305ef820,Walk-In Closet // Forgotten Cellar,11,29,0.3793103448275862
-Season-All,0bda1b62-47fc-42c2-a841-ccad8ea0db48,,0,29,0.0
+Season-All,0bda1b62-47fc-42c2-a841-ccad8ea0db48,The Eagles Are Coming!,0,29,0.0
 Season-All,0c0e7131-db26-448d-afda-f48337a026f0,Pyroclasm,4,29,0.13793103448275862
 Season-All,0c3bc412-689f-4385-807b-ed60d6276d76,Grim Monolith,16,29,0.5517241379310345
 Season-All,0c3d7e2c-a104-4757-9984-fb31088f92c4,Cryptic Coat,10,29,0.3448275862068966
@@ -1884,7 +1884,7 @@ Season-All,17db2b6a-eaa8-4a08-9e86-370bbd058574,Bayou,19,29,0.6551724137931034
 Season-All,17f28b16-da65-41a8-ba4f-f1c5e104aad6,Council's Judgment,17,29,0.5862068965517241
 Season-All,18092f68-b96e-4084-9eba-b240d2195d81,"Adeline, Resplendent Cathar",18,29,0.6206896551724138
 Season-All,1834ac92-8b4e-4442-a834-acd580e1ef99,Jack-in-the-Mox,16,29,0.5517241379310345
-Season-All,186fd917-8d65-4de5-8546-a32a5f6d3bab,,0,29,0.0
+Season-All,186fd917-8d65-4de5-8546-a32a5f6d3bab,Winds of Change,0,29,0.0
 Season-All,187b6719-e5ed-4615-a00b-3313ceca055b,Currency Converter,19,29,0.6551724137931034
 Season-All,187e887c-c39d-4d25-a506-cdc95fc70316,"Gideon, Ally of Zendikar",13,29,0.4482758620689655
 Season-All,18a3cca1-e50e-49b6-9e1a-f86640e3b177,Snuff Out,22,29,0.7586206896551724
@@ -1906,7 +1906,7 @@ Season-All,1af92296-455a-425e-9397-a96d09937767,Incinerate,16,29,0.5517241379310
 Season-All,1b2ecf55-c1cc-4b28-b7ce-e1b25305155e,Lightning Helix,0,29,0.0
 Season-All,1b406cc5-75c9-430a-83a2-de0f2a8aeae6,"Mole Man, Moloid Master",3,29,0.10344827586206896
 Season-All,1b6ef5f5-4058-4f89-a573-9e2da87a9f2e,Steel Seraph,5,29,0.1724137931034483
-Season-All,1b832fda-d7c4-4566-884c-2a8b6da15488,,0,29,0.0
+Season-All,1b832fda-d7c4-4566-884c-2a8b6da15488,Flashback,0,29,0.0
 Season-All,1bd3fa8a-6c50-4f7f-9ae3-0810eec5e3db,Reprieve,22,29,0.7586206896551724
 Season-All,1be9d9a4-d7ee-4854-abc2-85cabf993ec9,Archon of Cruelty,18,29,0.6206896551724138
 Season-All,1c0f2873-5849-4cab-855a-2fbbc41dbb6c,Chaos Defiler,20,29,0.6896551724137931
@@ -1931,7 +1931,7 @@ Season-All,1fdcc0c3-4029-4fc3-a486-5d7f45c910bd,Everflowing Chalice,12,29,0.4137
 Season-All,205df311-a72d-40f1-b2ea-9b30274bc9bd,Knight of the Reliquary,5,29,0.1724137931034483
 Season-All,207d5f12-fbc6-4c75-9d84-fd2f0023fbd0,Sneak Attack,19,29,0.6551724137931034
 Season-All,209c591a-4ab2-4e89-9523-a7b766cf4e51,Ouroboroid,8,29,0.27586206896551724
-Season-All,20bb8c55-4b0b-425f-8201-b54fa2fdde86,,0,29,0.0
+Season-All,20bb8c55-4b0b-425f-8201-b54fa2fdde86,"The Theorist, Jace Beleren",0,29,0.0
 Season-All,20c4aae1-7665-4df7-bd51-a1d95bf8a17d,Murktide Regent,6,29,0.20689655172413793
 Season-All,216a8e4e-ea7b-41c7-a982-b5751025ff25,Scrapheap Scrounger,4,29,0.13793103448275862
 Season-All,21c950d7-b4f6-4902-8c9a-98f2933f9fa5,Adanto Vanguard,21,29,0.7241379310344828
@@ -1962,7 +1962,7 @@ Season-All,26d40e03-6de4-4373-9fbf-04c1dd79e995,Jetmir's Garden,17,29,0.58620689
 Season-All,2744ac83-a79f-4042-8720-688b5adda382,Nurturing Peatland,0,29,0.0
 Season-All,275471e3-ded1-40ac-91ef-369dce5764d9,Inventors' Fair,0,29,0.0
 Season-All,277bc4e5-f43a-4f1e-a7e9-11796e78fcdf,Blade Splicer,0,29,0.0
-Season-All,2835c9aa-0904-44db-8da2-e8c4e04201aa,,0,29,0.0
+Season-All,2835c9aa-0904-44db-8da2-e8c4e04201aa,Theorix Charm,0,29,0.0
 Season-All,28667c8b-d02c-4e57-a050-1549207b65d1,Thragtusk,8,29,0.27586206896551724
 Season-All,28bb8ec0-9729-4aa1-8ce4-a3a5598b0d70,Soul Partition,0,29,0.0
 Season-All,28f1d784-f286-418d-a712-bc07ad10d4a2,Copperline Gorge,0,29,0.0
@@ -1987,7 +1987,7 @@ Season-All,2be39749-ad6f-4160-99eb-c677eee7f1b2,Thraben Inspector,22,29,0.758620
 Season-All,2bf2da97-3331-4614-b4ff-f03d061500a7,Fire Covenant,21,29,0.7241379310344828
 Season-All,2c695df6-6bf2-4e6b-8500-e3116137ca27,Jacked Rabbit,22,29,0.7586206896551724
 Season-All,2c723fc9-d5c9-4126-a9a6-f80c247a4b6b,Baloth Prime,8,29,0.27586206896551724
-Season-All,2d8e8e5f-3bf5-490d-aa9c-9df2b26f1460,,0,29,0.0
+Season-All,2d8e8e5f-3bf5-490d-aa9c-9df2b26f1460,Stingcaster Mage,0,29,0.0
 Season-All,2d9b12cc-f616-4b52-91eb-a430e70f9251,Wrath of God,7,29,0.2413793103448276
 Season-All,2da5f3f8-5eef-498f-ba2c-2f3fbc3745aa,Ephemerate,11,29,0.3793103448275862
 Season-All,2dc16614-5cf8-444d-a5ae-cac25018af68,Burst Lightning,20,29,0.6896551724137931
@@ -2012,7 +2012,7 @@ Season-All,329a8738-3e17-403a-857a-0ba529ce8cd1,Walking Ballista,20,29,0.6896551
 Season-All,329f3aca-6db7-41d3-95b2-c479d14b7fa3,"Trostani, Three Whispers",0,29,0.0
 Season-All,32a180dd-9641-4546-8940-9b21084f0c71,Lightning Bolt,23,29,0.7931034482758621
 Season-All,32aa6e33-221f-414c-9b51-850d97a7e051,Galvanic Discharge,19,29,0.6551724137931034
-Season-All,32ddd5ac-57ed-4e78-8932-a65980191f6e,,1,29,0.034482758620689655
+Season-All,32ddd5ac-57ed-4e78-8932-a65980191f6e,"Ultron, Artificial Malevolence",1,29,0.034482758620689655
 Season-All,32e29c7d-ed4b-4eff-b3c2-d99e5b63ef8d,Sunfall,4,29,0.13793103448275862
 Season-All,32e670da-7563-4f6a-a7db-4c126a440eb8,Erode,4,29,0.13793103448275862
 Season-All,333bf101-14e8-4753-99bc-9174f42c4122,Kinscaer Sentry,4,29,0.13793103448275862
@@ -2027,7 +2027,7 @@ Season-All,345e053a-3178-485c-8602-1624bbf2f064,Razorverge Thicket,0,29,0.0
 Season-All,345fd005-5052-4500-a260-3649500e21f4,Mulldrifter,2,29,0.06896551724137931
 Season-All,3462a3d0-5552-49fa-9eb7-100960c55891,"Oko, Thief of Crowns",20,29,0.6896551724137931
 Season-All,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,19,29,0.6551724137931034
-Season-All,367d5f8b-77ee-47f7-bc71-972d62c280a9,,1,29,0.034482758620689655
+Season-All,367d5f8b-77ee-47f7-bc71-972d62c280a9,Beorn the Fierce,1,29,0.034482758620689655
 Season-All,37478625-dd07-476d-bd9b-b2e0d71ac0d1,Abundant Countryside,1,29,0.034482758620689655
 Season-All,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,24,29,0.8275862068965517
 Season-All,37cb5599-7d2c-48e9-978b-902a01a74bde,Sinkhole Surveyor,3,29,0.10344827586206896
@@ -2081,7 +2081,7 @@ Season-All,47a6234f-309f-4e03-9263-66da48b57153,Solitude,23,29,0.793103448275862
 Season-All,47c8e6c4-450b-4f8b-b897-5808fe935a90,Vampire Hexmage,4,29,0.13793103448275862
 Season-All,47d6093b-b1b6-4956-8bfd-02cce899f832,Flow State,2,29,0.06896551724137931
 Season-All,4820d223-4ea1-4850-931c-3d2ab5eb003b,Birthing Ritual,8,29,0.27586206896551724
-Season-All,484c7f83-8339-4ae1-8350-68ce1f7d05a3,,0,29,0.0
+Season-All,484c7f83-8339-4ae1-8350-68ce1f7d05a3,"Bilbo, Thief in the Night",0,29,0.0
 Season-All,486d7edc-d983-41f0-8b78-c99aecd72996,"Otawara, Soaring City",14,29,0.4827586206896552
 Season-All,487116ab-b885-406b-aa54-56cb67eb3ca5,Scavenging Ooze,11,29,0.3793103448275862
 Season-All,490eb213-9ae2-4b45-abec-6f1dfc83792a,Cori-Steel Cutter,12,29,0.41379310344827586
@@ -2177,16 +2177,16 @@ Season-All,641b21e1-9188-4bc3-96e8-cda2acbc5ed5,Time Spiral,16,29,0.551724137931
 Season-All,64a5d494-efa1-446b-bebe-2ad36e154376,"Ugin, Eye of the Storms",11,29,0.3793103448275862
 Season-All,64bc9b1d-5818-4d9e-b771-e49af4ff9a5c,The Tabernacle at Pendrell Vale,4,29,0.13793103448275862
 Season-All,652236c2-84ef-45e4-b5fc-ed6170bc3d6c,Meticulous Archive,18,29,0.6206896551724138
-Season-All,657a2a24-22d1-4bc2-9f22-ed361ae487e3,,1,29,0.034482758620689655
+Season-All,657a2a24-22d1-4bc2-9f22-ed361ae487e3,Boulder Dash,1,29,0.034482758620689655
 Season-All,658cfcb7-81b7-48c6-9dd2-1663d06108cf,Fountainport,1,29,0.034482758620689655
-Season-All,659be746-bd31-4a70-8cec-7798da78b0b5,,1,29,0.034482758620689655
-Season-All,66024e69-ad60-4c9a-a0ca-da138d33ad80,,0,29,0.0
+Season-All,659be746-bd31-4a70-8cec-7798da78b0b5,"Sin, Spira's Punishment",1,29,0.034482758620689655
+Season-All,66024e69-ad60-4c9a-a0ca-da138d33ad80,Mox Amber,0,29,0.0
 Season-All,661fc907-7003-45c6-820c-9616e9a71c30,Seething Landscape,13,29,0.4482758620689655
 Season-All,66386fe8-9d3c-47f7-9cd3-4cd30051535f,Restless Spire,0,29,0.0
 Season-All,66d80dd1-b944-4cb2-8578-b4dbcabbbc1e,Ophiomancer,9,29,0.3103448275862069
 Season-All,671c008a-8ff8-42d7-9e03-6d8a9ddace67,Faithless Looting,12,29,0.41379310344827586
 Season-All,672b9b16-daef-44e6-9a3a-cfd9f3c78bc7,Pentad Prism,17,29,0.5862068965517241
-Season-All,686f3a25-305d-4f02-8972-eba7b8e9635f,,0,29,0.0
+Season-All,686f3a25-305d-4f02-8972-eba7b8e9635f,Flickering Hound,0,29,0.0
 Season-All,68841ca8-a043-4f30-9a17-e983ed960bc2,Demonic Tutor,25,29,0.8620689655172413
 Season-All,68924203-c3d9-41ce-8ca8-c6dd491eb3ca,Psychic Frog,24,29,0.8275862068965517
 Season-All,68c72226-6f52-4322-8b14-18737293dfa0,Bloodstained Mire,22,29,0.7586206896551724
@@ -2240,8 +2240,8 @@ Season-All,777fcc21-2856-4181-8ecd-c272f9769e36,"Wan Shi Tong, All-Knowing",5,29
 Season-All,7832abb5-5107-4603-904e-491b221bd3e3,Smuggler's Copter,21,29,0.7241379310344828
 Season-All,784287c2-43c5-4210-93ae-cdd33b9acb1b,Commune with Beavers,9,29,0.3103448275862069
 Season-All,78cef262-c753-4658-b3ec-fec8db47f944,Palace Jailer,25,29,0.8620689655172413
-Season-All,78faba81-01a3-489f-927e-1adaa8fe4436,,1,29,0.034482758620689655
-Season-All,79dd5c54-5ea5-47b5-8f9b-50ed57a5ea45,,0,29,0.0
+Season-All,78faba81-01a3-489f-927e-1adaa8fe4436,Salt Vampire,1,29,0.034482758620689655
+Season-All,79dd5c54-5ea5-47b5-8f9b-50ed57a5ea45,Carnivorous Cultivator // Enroot,0,29,0.0
 Season-All,79e6b8fc-6627-47ab-bfd1-7300e13debec,Raging Ravine,0,29,0.0
 Season-All,7a4e1580-dd26-4f4b-ac98-3e6fa7b879d5,Patchwork Automaton,2,29,0.06896551724137931
 Season-All,7aa37f85-5336-4372-97a2-9c8b00798c7a,Tough Cookie,4,29,0.13793103448275862
@@ -2249,7 +2249,7 @@ Season-All,7b54447f-1daf-4352-b5c3-3c0ec8b8f4d0,Unwanted Remake,10,29,0.34482758
 Season-All,7c024bae-5631-4e20-ac69-df392ac9e109,Orcish Bowmasters,23,29,0.7931034482758621
 Season-All,7c353e83-4b63-4bc6-b029-273d2eca1f75,Upheaval,9,29,0.3103448275862069
 Season-All,7c59e0cd-10a8-4a32-9c0a-a2c6ef1ed9a6,Unable to Scream,5,29,0.1724137931034483
-Season-All,7c725702-8696-4e5a-8318-62f5e2616d52,,1,29,0.034482758620689655
+Season-All,7c725702-8696-4e5a-8318-62f5e2616d52,Simulacrum Shaper,1,29,0.034482758620689655
 Season-All,7c884e1e-fecb-4330-b3de-5fc2a60f7173,Kolaghan's Command,19,29,0.6551724137931034
 Season-All,7d48d622-f397-4f31-b1a5-0c23f60aa71c,Mana Tithe,22,29,0.7586206896551724
 Season-All,7ea4b5bc-18a4-45db-a56a-ab3f8bd2fb0d,Ledger Shredder,7,29,0.2413793103448276
@@ -2259,14 +2259,14 @@ Season-All,7fb99a26-beeb-4aca-bb02-b2d2ce0595f9,Mana Flare,0,29,0.0
 Season-All,7fbdba12-1369-41ae-b0e9-c405c0f0a2e5,"Syr Ginger, the Meal Ender",1,29,0.034482758620689655
 Season-All,80c72839-0fa6-4b5f-83b7-6553ebf09bef,"Otharri, Suns' Glory",19,29,0.6551724137931034
 Season-All,80fca8c0-ae3e-439e-b202-228b9f360e9a,Portable Hole,12,29,0.41379310344827586
-Season-All,81733ff7-e611-43ee-bf38-6bb700676017,,0,29,0.0
+Season-All,81733ff7-e611-43ee-bf38-6bb700676017,Stingerquill Charm,0,29,0.0
 Season-All,819a513c-3be6-4bdc-8ba6-1f7326a8f3ea,Fiery Confluence,23,29,0.7931034482758621
 Season-All,82512813-8618-483b-a7f0-e6a611d9d487,,0,29,0.0
 Season-All,825969b9-3c70-4fca-8cab-696e9ca7cdb2,Prismatic Ending,17,29,0.5862068965517241
 Season-All,847a175e-ead1-4596-baf3-5f7f57859e0b,,0,29,0.0
 Season-All,85a89077-b384-4fca-9d26-7297962c1541,Kappa Cannoneer,16,29,0.5517241379310345
 Season-All,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,4,29,0.13793103448275862
-Season-All,8616629e-08f9-41ad-bfec-f86c8096f1cb,Enduring Curiosity,0,29,0.0
+Season-All,8616629e-08f9-41ad-bfec-f86c8096f1cb,,0,29,0.0
 Season-All,866b7fd4-86e3-4b42-b1ea-33bad0db1f9f,Prismari Command,19,29,0.6551724137931034
 Season-All,8683a978-1bef-4b01-9361-56b1fc157d26,Courser of Kruphix,16,29,0.5517241379310345
 Season-All,86ecaedc-08f1-4de7-aae8-056df57940e0,Goblin Cratermaker,6,29,0.20689655172413793
@@ -2297,7 +2297,7 @@ Season-All,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,3,29,0.10344827
 Season-All,924a24e7-91b8-4ceb-a136-7a765d98c994,Mystic Forge,4,29,0.13793103448275862
 Season-All,926916ed-2f22-4ba9-9427-194886ad6c1e,Urza's Cave,5,29,0.1724137931034483
 Season-All,928036c9-11b8-493e-b9f2-8fbd3487cd19,"Minsc & Boo, Timeless Heroes",22,29,0.7586206896551724
-Season-All,92d8f67e-4f2f-4a1f-b190-7c3f39e477e4,,0,29,0.0
+Season-All,92d8f67e-4f2f-4a1f-b190-7c3f39e477e4,Neoform,0,29,0.0
 Season-All,939c6e19-4b27-4023-bb9c-ae440f91e21c,Shadowspear,6,29,0.20689655172413793
 Season-All,93f99e67-901f-4c8d-8a09-e443b7eb928f,Archangel Elspeth,18,29,0.6206896551724138
 Season-All,9417f14c-a853-42c6-a992-29139484260a,Ignoble Hierarch,20,29,0.6896551724137931
@@ -2308,7 +2308,7 @@ Season-All,9503a1e6-f0bf-44d0-a28b-56fbfcff1ff2,Guardian of Ghirapur,7,29,0.2413
 Season-All,952ba126-0915-47f0-9b6a-a0a6dcd22c6f,Moat,2,29,0.06896551724137931
 Season-All,95be2701-af7c-483e-8165-e8bd4b2774ed,Opposition,5,29,0.1724137931034483
 Season-All,95c14c4d-6c16-4826-8d93-d89ad04aee09,"Etali, Primal Conqueror // Etali, Primal Sickness",22,29,0.7586206896551724
-Season-All,960c7335-331d-488b-be68-2ad1c1c695dc,,1,29,0.034482758620689655
+Season-All,960c7335-331d-488b-be68-2ad1c1c695dc,Divining Duelist,1,29,0.034482758620689655
 Season-All,96b6b2e1-c3e6-464c-8a13-b15deb34e862,Aetherflux Reservoir,8,29,0.27586206896551724
 Season-All,96c5607b-55fe-43c2-93fe-0084d84499d9,Deep Forest Hermit,10,29,0.3448275862068966
 Season-All,9721f8da-39ed-4ada-a571-61e08a86032b,Broadside Bombardiers,26,29,0.896551724137931
@@ -2326,13 +2326,13 @@ Season-All,99939b90-e88c-4c2f-ba78-56d455611703,Seachrome Coast,0,29,0.0
 Season-All,99ff731b-8399-40c8-b539-ba6ba5783771,Wasteland,17,29,0.5862068965517241
 Season-All,9a71531f-d4b6-4cc7-8193-b2f5bce33b21,Night Scythe,9,29,0.3103448275862069
 Season-All,9a9a1df5-a4e8-49a4-aebe-ca93894ccfcf,Dimir Signet,6,29,0.20689655172413793
-Season-All,9b0d29a1-7da9-4fb3-8536-8ff8d8acae0b,,0,29,0.0
+Season-All,9b0d29a1-7da9-4fb3-8536-8ff8d8acae0b,"Gandalf, Goblins' Bane // Flameshape",0,29,0.0
 Season-All,9b32531e-c759-4603-abd0-1724e8df70db,Tribal Flames,3,29,0.10344827586206896
 Season-All,9b76bcd4-580a-4435-afe9-290940b1837f,Spell Queller,3,29,0.10344827586206896
 Season-All,9b911653-7b96-4cf3-a907-13c5c53a14f7,Overlord of the Balemurk,10,29,0.3448275862068966
 Season-All,9bb0ee6a-852a-4f1e-8f03-40b6d505bc82,,0,29,0.0
 Season-All,9c0433f9-8f1e-4a19-a83f-a41925f1b1a9,Abandoned Air Temple,2,29,0.06896551724137931
-Season-All,9c334530-0880-46b5-a358-9603eee3cecf,,1,29,0.034482758620689655
+Season-All,9c334530-0880-46b5-a358-9603eee3cecf,Geist of Saint Thalia,1,29,0.034482758620689655
 Season-All,9c769202-178c-442a-a9e2-aa08b5ae5c9a,"Agent Bishop, Man in Black",4,29,0.13793103448275862
 Season-All,9cbb7b4e-bd32-44a0-9396-16738c5e4381,The Last Ride,3,29,0.10344827586206896
 Season-All,9d3a7998-ccac-45ad-a4e9-3a2cb057f63b,Elite Spellbinder,25,29,0.8620689655172413
@@ -2355,7 +2355,7 @@ Season-All,a3b1b58d-b7f1-404f-aec6-b19cef4bebbd,Unruly Krasis,7,29,0.24137931034
 Season-All,a3bb2881-e8fb-4fba-a9f9-d93e6ca24378,"Laelia, the Blade Reforged",25,29,0.8620689655172413
 Season-All,a50d79fe-6d37-42f3-b7b0-0c3018282fa2,End-Raze Forerunners,13,29,0.4482758620689655
 Season-All,a55c4d47-5252-40af-961d-c08bc688028a,Goblin Engineer,4,29,0.13793103448275862
-Season-All,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,,1,29,0.034482758620689655
+Season-All,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,"Bard, Heir of Girion",1,29,0.034482758620689655
 Season-All,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,24,29,0.8275862068965517
 Season-All,a6a62aa3-8edb-4000-8ebd-15ec4b00eed7,,0,29,0.0
 Season-All,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Scarlet Spider, Ben Reilly",3,29,0.10344827586206896
@@ -2411,8 +2411,8 @@ Season-All,bb142d99-b210-47c8-897c-be62f90d2192,Mishra's Research Desk,3,29,0.10
 Season-All,bb41ff5c-9617-4033-a4fa-99323640b9c3,Duress,22,29,0.7586206896551724
 Season-All,bb9ad57f-cca2-4717-a951-cbe3c7782efe,Recruiter of the Guard,14,29,0.4827586206896552
 Season-All,bbac6d75-59ab-4d7d-87ae-46875abf8cc7,Zurgo Bellstriker,0,29,0.0
-Season-All,bbb03f2e-2b92-4aa1-afae-301ed5d151d3,,1,29,0.034482758620689655
-Season-All,bbdc7e37-c65a-497a-92b7-a30a6e369c71,,1,29,0.034482758620689655
+Season-All,bbb03f2e-2b92-4aa1-afae-301ed5d151d3,Lightning Strike,1,29,0.034482758620689655
+Season-All,bbdc7e37-c65a-497a-92b7-a30a6e369c71,"Gollum, Riddle Master",1,29,0.034482758620689655
 Season-All,bbec97ff-bb84-4496-9e09-d4fc1570c516,Mawloc,19,29,0.6551724137931034
 Season-All,bc9b2a76-3cce-4fd0-a4ef-932747cb11b2,"Spider-Woman, Stunning Savior",1,29,0.034482758620689655
 Season-All,bce84a87-093a-42de-9696-8c3250e0f33b,Goblin Rabblemaster,6,29,0.20689655172413793
@@ -2494,7 +2494,7 @@ Season-All,e0ef33dd-5f6d-48fa-8ef6-a8092868d50f,Figure of Fable,3,29,0.103448275
 Season-All,e16ab44e-4257-4c0c-b705-8ac1e9c1d835,Touch the Spirit Realm,9,29,0.3103448275862069
 Season-All,e20da6b5-1057-4a28-9e85-07de714e262f,"Wan Shi Tong, Librarian",7,29,0.2413793103448276
 Season-All,e2312c49-1627-47ad-8113-78a999a97d8d,Contaminated Landscape,13,29,0.4482758620689655
-Season-All,e3afedb1-bf9d-4e31-9700-433514cc29b1,,0,29,0.0
+Season-All,e3afedb1-bf9d-4e31-9700-433514cc29b1,Variable Chaser // Arc of Fortune,0,29,0.0
 Season-All,e419cd0b-2449-4cc5-9ead-b9e45e271700,"Phlage, Titan of Fire's Fury",7,29,0.2413793103448276
 Season-All,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,23,29,0.7931034482758621
 Season-All,e4775a26-0b66-40e9-8f64-41d9308ca032,"Surrak, Elusive Hunter",10,29,0.3448275862068966
@@ -2524,7 +2524,7 @@ Season-All,ed0beb69-8441-4104-9990-81bd82f81f9a,The Fantasticar,2,29,0.068965517
 Season-All,ed557e51-32bd-476f-99f8-d7b1738495c5,Bloodthirsty Adversary,0,29,0.0
 Season-All,ee8e9928-d9b2-4570-adb8-44b34115decd,Tireless Tracker,21,29,0.7241379310344828
 Season-All,eeeffc0b-dc92-458e-ad58-86ff6077a508,Sentinel of the Nameless City,19,29,0.6551724137931034
-Season-All,efcb00e5-2caa-45c8-ad19-05d45c683d16,,0,29,0.0
+Season-All,efcb00e5-2caa-45c8-ad19-05d45c683d16,Eldritch Evolution,0,29,0.0
 Season-All,efda91fa-03b2-4fb4-ae07-b45f6c6d3eab,Yawgmoth's Will,7,29,0.2413793103448276
 Season-All,f0192cf7-3391-4720-b9c8-72dec5dde01e,Bloodtithe Harvester,10,29,0.3448275862068966
 Season-All,f05e9a3e-8a35-4687-85cb-e31b3927a5e2,Daze,25,29,0.8620689655172413
@@ -2564,7 +2564,7 @@ Season-All,fa87bf1e-2062-4983-b1c4-98bffea69a4c,Pyrogoyf,24,29,0.827586206896551
 Season-All,fadb218d-29e2-42d1-a7a1-1066741d63ad,Mox Diamond,24,29,0.8275862068965517
 Season-All,fc310a26-b6a0-4e42-98ab-bdfd7b06cb63,"Beza, the Bounding Spring",16,29,0.5517241379310345
 Season-All,fc7d1912-7e27-49ef-bd98-375d975a42b0,Starting Town,15,29,0.5172413793103449
-Season-All,fd1442b4-da59-4042-835f-143c8dcaa73b,,0,29,0.0
+Season-All,fd1442b4-da59-4042-835f-143c8dcaa73b,"""Name Sticker"" Goblin",0,29,0.0
 Season-All,fd52688a-39fd-430f-b950-cb56e0004396,Talisman of Curiosity,5,29,0.1724137931034483
 Season-All,fd6ddbca-b943-49d6-b341-509bb72dd5a6,Primeval Titan,4,29,0.13793103448275862
 Season-All,fd97b3cf-924e-4f77-bb82-0bf19592389f,Dreadhorde Arcanist,9,29,0.3103448275862069
@@ -2572,6 +2572,6 @@ Season-All,fd99bce1-ce39-464b-8e61-2631eb3ed6f6,Tolarian Academy,19,29,0.6551724
 Season-All,fe30c0ff-f74b-456a-a61e-3720d84d713f,Parallax Wave,26,29,0.896551724137931
 Season-All,fe964e7e-e2c5-4263-889d-0a531eb51442,Luminarch Aspirant,24,29,0.8275862068965517
 Season-All,febaaeae-5c0d-45fa-8169-b27b4996f18e,Chrome Host Seedshark,8,29,0.27586206896551724
-Season-All,ff0bc30f-9d20-458e-808f-bdc2825905a5,,0,29,0.0
+Season-All,ff0bc30f-9d20-458e-808f-bdc2825905a5,"Pia, Aether Ascetic",0,29,0.0
 Season-All,ff590af2-2d6c-4f16-a9b8-1a6dab6e9ad5,Echo of Eons,10,29,0.3448275862068966
 Season-All,ff84ea71-e477-44f7-a3f8-77fef708efeb,Thieving Skydiver,18,29,0.6206896551724138

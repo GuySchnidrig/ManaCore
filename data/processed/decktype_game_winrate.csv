@@ -121,7 +121,7 @@ Season-6,Nadu Combo-Control,7.0,9.0,0.7777777777777778
 Season-6,Naya Midrange,5.0,11.0,0.45454545454545453
 Season-6,Orzhov Tempo,5.0,8.0,0.625
 Season-6,Rakdos Aggro,2.0,9.0,0.2222222222222222
-Season-6,Reanimator,7.0,10.0,0.7
+Season-6,Reanimator,10.0,18.0,0.5555555555555556
 Season-6,Reanimator-Flash,10.0,21.0,0.47619047619047616
 Season-6,Selesnya Aggro,5.0,10.0,0.5
 Season-6,Show and Tell,7.0,9.0,0.7777777777777778
@@ -185,7 +185,7 @@ Season-All,Orzhov Tempo,10.0,17.0,0.5882352941176471
 Season-All,Orzhov Tokens,2.0,8.0,0.25
 Season-All,Rakdos Aggro,36.0,84.0,0.42857142857142855
 Season-All,Rakdos Aggro-Combo,7.0,8.0,0.875
-Season-All,Reanimator,88.0,188.0,0.46808510638297873
+Season-All,Reanimator,91.0,196.0,0.4642857142857143
 Season-All,Reanimator Combo-Control,5.0,11.0,0.45454545454545453
 Season-All,Reanimator-Flash,20.0,39.0,0.5128205128205128
 Season-All,Reanimator-Sneak,22.0,37.0,0.5945945945945946

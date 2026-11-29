@@ -174,7 +174,7 @@ Season-6,Guy,10,Combo-Control,7,11,0.6363636363636364,3,4,0.75
 Season-6,Guy,10,Control,6,8,0.75,2,4,0.5
 Season-6,Ivo,18,Aggro,5,9,0.5555555555555556,2,4,0.5
 Season-6,Ivo,18,Combo,7,10,0.7,3,4,0.75
-Season-6,Jan,42,Aggro,2,8,0.25,1,4,0.25
+Season-6,Jan,41,Aggro,2,8,0.25,1,4,0.25
 Season-6,Kaspar,36,Aggro,6,11,0.5454545454545454,2,4,0.5
 Season-6,Kaspar,36,Combo,4,10,0.4,1,4,0.25
 Season-6,Kaspar,36,Control,3,10,0.3,1,4,0.25
@@ -183,6 +183,7 @@ Season-6,Matthias,21,Aggro-Combo,5,10,0.5,2,4,0.5
 Season-6,Matthias,21,Aggro-Control (Tempo),5,8,0.625,3,4,0.75
 Season-6,Matthias,21,Combo-Control,4,9,0.4444444444444444,2,4,0.5
 Season-6,Matthias,21,Control,4,9,0.4444444444444444,2,4,0.5
+Season-6,Missing Player,22,Combo,3,8,0.375,1,4,0.25
 Season-6,Myri,15,Aggro,6,10,0.6,3,4,0.75
 Season-6,Noe T.,11,Combo,1,9,0.1111111111111111,0,4,0.0
 Season-6,Oli,37,Aggro,6,10,0.6,2,4,0.5
@@ -200,7 +201,7 @@ Season-6,Tommy,16,Control-Aggro (Midrange),5,11,0.45454545454545453,1,4,0.25
 Season-6,Tony,38,Aggro,2,9,0.2222222222222222,0,4,0.0
 Season-6,Tony,38,Aggro-Control (Tempo),2,7,0.2857142857142857,1,4,0.25
 Season-6,Valentin,19,Combo-Control,7,9,0.7777777777777778,3,4,0.75
-Season-6,Yanko,41,Aggro,3,9,0.3333333333333333,1,4,0.25
+Season-6,Yanko,40,Aggro,3,9,0.3333333333333333,1,4,0.25
 Season-All,Andrin,5,Aggro,51,86,0.5930232558139535,22,36,0.6111111111111112
 Season-All,Andrin,5,Aggro-Combo,7,8,0.875,3,4,0.75
 Season-All,Andrin,5,Aggro-Control (Tempo),16,30,0.5333333333333333,6,12,0.5
@@ -232,7 +233,7 @@ Season-All,Ivo,18,Aggro,14,29,0.4827586206896552,5,12,0.4166666666666667
 Season-All,Ivo,18,Aggro-Combo,15,29,0.5172413793103449,6,12,0.5
 Season-All,Ivo,18,Combo,25,40,0.625,10,16,0.625
 Season-All,Ivo,18,Combo-Control,19,32,0.59375,8,12,0.6666666666666666
-Season-All,Jan,42,Aggro,2,8,0.25,1,4,0.25
+Season-All,Jan,41,Aggro,2,8,0.25,1,4,0.25
 Season-All,Joel K.,12,Aggro,12,27,0.4444444444444444,5,12,0.4166666666666667
 Season-All,Joel K.,12,Aggro-Combo,5,10,0.5,2,4,0.5
 Season-All,Joel K.,12,Aggro-Control (Tempo),1,9,0.1111111111111111,0,4,0.0
@@ -267,6 +268,7 @@ Season-All,Matthias,21,Combo,15,29,0.5172413793103449,5,12,0.4166666666666667
 Season-All,Matthias,21,Combo-Control,4,9,0.4444444444444444,2,4,0.5
 Season-All,Matthias,21,Control,16,37,0.43243243243243246,5,16,0.3125
 Season-All,Matthias,21,Control-Aggro (Midrange),10,22,0.45454545454545453,3,8,0.375
+Season-All,Missing Player,22,Combo,3,8,0.375,1,4,0.25
 Season-All,Myri,15,Aggro,25,48,0.5208333333333334,9,20,0.45
 Season-All,Myri,15,Aggro-Combo,6,16,0.375,2,8,0.25
 Season-All,Myri,15,Aggro-Control (Tempo),2,8,0.25,1,4,0.25
@@ -320,7 +322,7 @@ Season-All,Valentin,19,Combo,12,27,0.4444444444444444,6,12,0.5
 Season-All,Valentin,19,Combo-Control,7,9,0.7777777777777778,3,4,0.75
 Season-All,Valentin,19,Control,12,27,0.4444444444444444,5,12,0.4166666666666667
 Season-All,Valentin,19,Control-Aggro (Midrange),7,10,0.7,3,4,0.75
-Season-All,Yanko,41,Aggro,3,9,0.3333333333333333,1,4,0.25
+Season-All,Yanko,40,Aggro,3,9,0.3333333333333333,1,4,0.25
 Season-All,Yannik,9,Aggro,5,16,0.3125,2,8,0.25
 Season-All,Yannik,9,Aggro-Combo,4,9,0.4444444444444444,1,4,0.25
 Season-All,Yannik,9,Aggro-Control (Tempo),4,9,0.4444444444444444,1,4,0.25
