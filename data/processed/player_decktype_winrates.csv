@@ -236,12 +236,15 @@ Season-5,Zoel,24,Domain Control,7,10,0.7,3,4,0.75
 Season-5,Zoel,24,Sneak and Show,7,7,1.0,4,4,1.0
 Season-6,Andrin,5,Boros Aggro,8,10,0.8,4,4,1.0
 Season-6,Andrin,5,Gruul Aggro,6,9,0.6666666666666666,2,4,0.5
+Season-6,Andrin,5,Reanimator,7,10,0.7,3,4,0.75
 Season-6,Andrin,5,Reanimator-Flash,5,11,0.45454545454545453,2,4,0.5
 Season-6,Andrin,5,Selesnya Aggro,5,10,0.5,1,4,0.25
 Season-6,Andrin,5,Show and Tell,7,9,0.7777777777777778,3,4,0.75
 Season-6,Beni,35,Artifacts,6,10,0.6,3,4,0.75
 Season-6,Beni,35,Azorius Combo Control,6,11,0.5454545454545454,2,4,0.5
+Season-6,Beni,35,Naya Aggro,5,10,0.5,2,4,0.5
 Season-6,Dimlas,1,Artifacts,8,11,0.7272727272727273,4,4,1.0
+Season-6,Dimlas,1,Birthing Pod Combo-Control,7,12,0.5833333333333334,3,4,0.75
 Season-6,Dimlas,1,Boros Aggro,6,10,0.6,3,4,0.75
 Season-6,Dimlas,1,Domain Control,7,10,0.7,3,4,0.75
 Season-6,Dimlas,1,Esper Control,6,11,0.5454545454545454,2,4,0.5
@@ -256,6 +259,8 @@ Season-6,Jan,41,Temur Aggro,2,8,0.25,1,4,0.25
 Season-6,Kaspar,36,Artifacts,3,10,0.3,1,4,0.25
 Season-6,Kaspar,36,Boros Aggro,6,11,0.5454545454545454,2,4,0.5
 Season-6,Kaspar,36,Combo Mix,4,10,0.4,1,4,0.25
+Season-6,Kaspar,36,Landfall,4,10,0.4,1,4,0.25
+Season-6,Lüca,39,Artifacts,6,10,0.6,3,4,0.75
 Season-6,Lüca,39,Dimir Control,0,8,0.0,0,4,0.0
 Season-6,Matthias,21,Birthing Pod,4,9,0.4444444444444444,2,4,0.5
 Season-6,Matthias,21,Draw 7 Combo-Control,4,9,0.4444444444444444,2,4,0.5
@@ -263,6 +268,8 @@ Season-6,Matthias,21,Greenbased Aggro-Combo,5,10,0.5,2,4,0.5
 Season-6,Matthias,21,Orzhov Tempo,5,8,0.625,3,4,0.75
 Season-6,Missing Player,22,Reanimator,3,8,0.375,1,4,0.25
 Season-6,Myri,15,Domain Aggro,6,10,0.6,3,4,0.75
+Season-6,Myri,15,Reanimator,6,12,0.5,2,4,0.5
+Season-6,Noe T.,11,Boros Aggro,5,10,0.5,2,4,0.5
 Season-6,Noe T.,11,Draw 7,1,9,0.1111111111111111,0,4,0.0
 Season-6,Oli,37,Gruul Aggro,6,10,0.6,2,4,0.5
 Season-6,Oli,37,Storm,5,10,0.5,2,4,0.5
@@ -270,16 +277,18 @@ Season-6,Sili,6,Boros Aggro,6,11,0.5454545454545454,2,4,0.5
 Season-6,Sili,6,Gruul Midrange,3,9,0.3333333333333333,1,4,0.25
 Season-6,Sili,6,Lurrus Control,4,9,0.4444444444444444,2,4,0.5
 Season-6,Sili,6,Sneak Attack,8,8,1.0,4,4,1.0
-Season-6,Thomas,26,Esper Control,3,8,0.375,1,4,0.25
+Season-6,Thomas,26,Esper Control,10,18,0.5555555555555556,4,8,0.5
 Season-6,Thomas,26,Reanimator,7,10,0.7,3,4,0.75
 Season-6,Thomas,26,Sneak and Flash,5,9,0.5555555555555556,2,4,0.5
 Season-6,Tinu,4,Storm,2,10,0.2,0,4,0.0
 Season-6,Tobi,13,Combo Lands,2,8,0.25,1,4,0.25
 Season-6,Tommy,16,Naya Midrange,5,11,0.45454545454545453,1,4,0.25
+Season-6,Tony,38,Combo Mix,0,8,0.0,0,4,0.0
 Season-6,Tony,38,Jeskai Tempo,2,7,0.2857142857142857,1,4,0.25
 Season-6,Tony,38,Rakdos Aggro,2,9,0.2222222222222222,0,4,0.0
 Season-6,Valentin,19,Nadu Combo-Control,7,9,0.7777777777777778,3,4,0.75
 Season-6,Yanko,40,Green Aggro,3,9,0.3333333333333333,1,4,0.25
+Season-6,Yannik,9,Selesnya Aggro,4,10,0.4,1,4,0.25
 Season-All,Andrin,5,Artifacts,11,29,0.3793103448275862,3,12,0.25
 Season-All,Andrin,5,Boros Aggro,21,28,0.75,10,12,0.8333333333333334
 Season-All,Andrin,5,Dimir Control,5,9,0.5555555555555556,2,4,0.5
@@ -291,7 +300,7 @@ Season-All,Andrin,5,Izzet Tempo,7,12,0.5833333333333334,3,4,0.75
 Season-All,Andrin,5,Orzhov Control,6,9,0.6666666666666666,3,4,0.75
 Season-All,Andrin,5,Rakdos Aggro,4,10,0.4,2,4,0.5
 Season-All,Andrin,5,Rakdos Aggro-Combo,7,8,0.875,3,4,0.75
-Season-All,Andrin,5,Reanimator,21,38,0.5526315789473685,9,16,0.5625
+Season-All,Andrin,5,Reanimator,28,48,0.5833333333333334,12,20,0.6
 Season-All,Andrin,5,Reanimator-Flash,5,11,0.45454545454545453,2,4,0.5
 Season-All,Andrin,5,Selesnya Aggro,13,28,0.4642857142857143,5,12,0.4166666666666667
 Season-All,Andrin,5,Show and Tell,7,9,0.7777777777777778,3,4,0.75
@@ -300,10 +309,12 @@ Season-All,Beni,35,Artifacts,6,10,0.6,3,4,0.75
 Season-All,Beni,35,Azorius Blink,3,10,0.3,0,4,0.0
 Season-All,Beni,35,Azorius Combo Control,6,11,0.5454545454545454,2,4,0.5
 Season-All,Beni,35,Grixis Control,4,11,0.36363636363636365,1,4,0.25
+Season-All,Beni,35,Naya Aggro,5,10,0.5,2,4,0.5
 Season-All,Beni,35,Naya Midrange,4,9,0.4444444444444444,2,4,0.5
 Season-All,Beni,35,Reanimator,5,9,0.5555555555555556,2,4,0.5
 Season-All,Dimlas,1,Artifacts,15,22,0.6818181818181818,7,8,0.875
 Season-All,Dimlas,1,Birthing Pod,21,31,0.6774193548387096,10,12,0.8333333333333334
+Season-All,Dimlas,1,Birthing Pod Combo-Control,7,12,0.5833333333333334,3,4,0.75
 Season-All,Dimlas,1,Boros Aggro,33,51,0.6470588235294118,15,20,0.75
 Season-All,Dimlas,1,Combo Lands,7,10,0.7,3,4,0.75
 Season-All,Dimlas,1,Domain Control,18,30,0.6,8,12,0.6666666666666666
@@ -374,6 +385,7 @@ Season-All,Kas,30,Storm,3,8,0.375,1,4,0.25
 Season-All,Kaspar,36,Artifacts,3,10,0.3,1,4,0.25
 Season-All,Kaspar,36,Boros Aggro,6,11,0.5454545454545454,2,4,0.5
 Season-All,Kaspar,36,Combo Mix,4,10,0.4,1,4,0.25
+Season-All,Kaspar,36,Landfall,4,10,0.4,1,4,0.25
 Season-All,Kaspar,36,Storm,3,9,0.3333333333333333,1,4,0.25
 Season-All,Luca,20,Combo Mix,6,10,0.6,3,4,0.75
 Season-All,Luca,20,Draw 7,5,10,0.5,2,4,0.5
@@ -392,6 +404,7 @@ Season-All,Lukas Stalder,2,Reanimator-Sneak,5,9,0.5555555555555556,2,4,0.5
 Season-All,Lukas Stalder,2,Sneak and Flash,6,10,0.6,2,4,0.5
 Season-All,Lukas Stalder,2,White Aggro,5,8,0.625,2,4,0.5
 Season-All,Lukas Wyss,29,Nadu Midrange,1,9,0.1111111111111111,0,4,0.0
+Season-All,Lüca,39,Artifacts,6,10,0.6,3,4,0.75
 Season-All,Lüca,39,Dimir Control,0,8,0.0,0,4,0.0
 Season-All,Manuel,8,Artifacts,4,18,0.2222222222222222,1,8,0.125
 Season-All,Manuel,8,Azorius Blink,2,8,0.25,1,4,0.25
@@ -426,9 +439,11 @@ Season-All,Myri,15,Gruul Aggro Combo,3,8,0.375,1,4,0.25
 Season-All,Myri,15,Lands,3,8,0.375,1,4,0.25
 Season-All,Myri,15,Orzhov Blink,4,7,0.5714285714285714,2,4,0.5
 Season-All,Myri,15,Rakdos Aggro,8,20,0.4,2,8,0.25
+Season-All,Myri,15,Reanimator,6,12,0.5,2,4,0.5
 Season-All,Myri,15,Simic Tempo,2,8,0.25,1,4,0.25
 Season-All,Mäxu,34,Greenbased Aggro-Combo,0,8,0.0,0,4,0.0
 Season-All,Nici,31,Artifacts,0,8,0.0,0,4,0.0
+Season-All,Noe T.,11,Boros Aggro,5,10,0.5,2,4,0.5
 Season-All,Noe T.,11,Combo Lands,1,9,0.1111111111111111,0,4,0.0
 Season-All,Noe T.,11,Combo Mix,5,10,0.5,2,4,0.5
 Season-All,Noe T.,11,Combo-Control Lands,5,11,0.45454545454545453,2,4,0.5
@@ -469,7 +484,7 @@ Season-All,Sili,6,Selesnya Midrange,6,8,0.75,2,4,0.5
 Season-All,Sili,6,Sneak Attack,8,8,1.0,4,4,1.0
 Season-All,Thomas,26,Artifacts,7,9,0.7777777777777778,3,4,0.75
 Season-All,Thomas,26,Azorius Combo Control,5,10,0.5,2,4,0.5
-Season-All,Thomas,26,Esper Control,3,8,0.375,1,4,0.25
+Season-All,Thomas,26,Esper Control,10,18,0.5555555555555556,4,8,0.5
 Season-All,Thomas,26,Grixis Control,14,19,0.7368421052631579,6,8,0.75
 Season-All,Thomas,26,Orzhov Control,7,11,0.6363636363636364,3,4,0.75
 Season-All,Thomas,26,Reanimator,7,10,0.7,3,4,0.75
@@ -507,6 +522,7 @@ Season-All,Tommy,16,Nadu Combo-Control,6,9,0.6666666666666666,2,4,0.5
 Season-All,Tommy,16,Naya Midrange,5,11,0.45454545454545453,1,4,0.25
 Season-All,Tommy,16,Reanimator-Sneak,5,10,0.5,2,4,0.5
 Season-All,Tommy,16,Storm,13,19,0.6842105263157895,5,8,0.625
+Season-All,Tony,38,Combo Mix,0,8,0.0,0,4,0.0
 Season-All,Tony,38,Jeskai Tempo,2,7,0.2857142857142857,1,4,0.25
 Season-All,Tony,38,Rakdos Aggro,2,9,0.2222222222222222,0,4,0.0
 Season-All,Valentin,19,Artifacts,10,19,0.5263157894736842,5,8,0.625
@@ -526,6 +542,7 @@ Season-All,Yannik,9,Golgari Midrange,2,9,0.2222222222222222,0,4,0.0
 Season-All,Yannik,9,Greenbased Aggro-Combo,4,9,0.4444444444444444,1,4,0.25
 Season-All,Yannik,9,Reanimator,0,8,0.0,0,4,0.0
 Season-All,Yannik,9,Red Aggro,3,8,0.375,1,4,0.25
+Season-All,Yannik,9,Selesnya Aggro,4,10,0.4,1,4,0.25
 Season-All,Yannik,9,Selesnya Midrange,4,18,0.2222222222222222,1,8,0.125
 Season-All,Zoel,24,Azorius Control,5,9,0.5555555555555556,2,4,0.5
 Season-All,Zoel,24,Domain Control,7,10,0.7,3,4,0.75

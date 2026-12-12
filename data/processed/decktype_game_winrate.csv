@@ -96,18 +96,19 @@ Season-5,Sneak and Show,7.0,7.0,1.0
 Season-5,Storm,24.0,47.0,0.5106382978723404
 Season-5,Sultai Control,4.0,10.0,0.4
 Season-5,White Aggro,3.0,10.0,0.3
-Season-6,Artifacts,17.0,31.0,0.5483870967741935
+Season-6,Artifacts,23.0,41.0,0.5609756097560976
 Season-6,Azorius Combo Control,6.0,11.0,0.5454545454545454
 Season-6,Birthing Pod,4.0,9.0,0.4444444444444444
-Season-6,Boros Aggro,31.0,51.0,0.6078431372549019
+Season-6,Birthing Pod Combo-Control,7.0,12.0,0.5833333333333334
+Season-6,Boros Aggro,36.0,61.0,0.5901639344262295
 Season-6,Combo Lands,2.0,8.0,0.25
-Season-6,Combo Mix,4.0,10.0,0.4
+Season-6,Combo Mix,4.0,18.0,0.2222222222222222
 Season-6,Dimir Control,0.0,8.0,0.0
 Season-6,Domain Aggro,6.0,10.0,0.6
 Season-6,Domain Control,7.0,10.0,0.7
 Season-6,Draw 7,1.0,9.0,0.1111111111111111
 Season-6,Draw 7 Combo-Control,4.0,9.0,0.4444444444444444
-Season-6,Esper Control,9.0,19.0,0.47368421052631576
+Season-6,Esper Control,16.0,29.0,0.5517241379310345
 Season-6,Golgari Midrange,3.0,11.0,0.2727272727272727
 Season-6,Green Aggro,3.0,9.0,0.3333333333333333
 Season-6,Greenbased Aggro-Combo,5.0,10.0,0.5
@@ -116,14 +117,16 @@ Season-6,Gruul Midrange,3.0,9.0,0.3333333333333333
 Season-6,High Tide,2.0,8.0,0.25
 Season-6,Jeskai Control,6.0,8.0,0.75
 Season-6,Jeskai Tempo,2.0,7.0,0.2857142857142857
+Season-6,Landfall,4.0,10.0,0.4
 Season-6,Lurrus Control,4.0,9.0,0.4444444444444444
 Season-6,Nadu Combo-Control,7.0,9.0,0.7777777777777778
+Season-6,Naya Aggro,5.0,10.0,0.5
 Season-6,Naya Midrange,5.0,11.0,0.45454545454545453
 Season-6,Orzhov Tempo,5.0,8.0,0.625
 Season-6,Rakdos Aggro,2.0,9.0,0.2222222222222222
-Season-6,Reanimator,10.0,18.0,0.5555555555555556
+Season-6,Reanimator,23.0,40.0,0.575
 Season-6,Reanimator-Flash,10.0,21.0,0.47619047619047616
-Season-6,Selesnya Aggro,5.0,10.0,0.5
+Season-6,Selesnya Aggro,9.0,20.0,0.45
 Season-6,Show and Tell,7.0,9.0,0.7777777777777778
 Season-6,Sneak Attack,8.0,8.0,1.0
 Season-6,Sneak and Flash,5.0,9.0,0.5555555555555556
@@ -131,17 +134,17 @@ Season-6,Splinter-Twin,7.0,11.0,0.6363636363636364
 Season-6,Storm,14.0,30.0,0.4666666666666667
 Season-6,Temur Aggro,2.0,8.0,0.25
 Season-All,Aggro-Combo Lands,3.0,7.0,0.42857142857142855
-Season-All,Artifacts,79.0,190.0,0.41578947368421054
+Season-All,Artifacts,85.0,200.0,0.425
 Season-All,Artifacts Control,11.0,26.0,0.4230769230769231
 Season-All,Azorius Blink,28.0,74.0,0.3783783783783784
 Season-All,Azorius Combo Control,16.0,33.0,0.48484848484848486
 Season-All,Azorius Control,25.0,51.0,0.49019607843137253
 Season-All,Azorius Tempo,6.0,18.0,0.3333333333333333
 Season-All,Birthing Pod,32.0,61.0,0.5245901639344263
-Season-All,Birthing Pod Combo-Control,5.0,11.0,0.45454545454545453
-Season-All,Boros Aggro,169.0,297.0,0.569023569023569
+Season-All,Birthing Pod Combo-Control,12.0,23.0,0.5217391304347826
+Season-All,Boros Aggro,174.0,307.0,0.5667752442996743
 Season-All,Combo Lands,26.0,58.0,0.4482758620689655
-Season-All,Combo Mix,29.0,60.0,0.48333333333333334
+Season-All,Combo Mix,29.0,68.0,0.4264705882352941
 Season-All,Combo-Control Lands,19.0,41.0,0.4634146341463415
 Season-All,Dimir Control,16.0,34.0,0.47058823529411764
 Season-All,Dimir Tempo,12.0,19.0,0.631578947368421
@@ -149,7 +152,7 @@ Season-All,Domain Aggro,6.0,10.0,0.6
 Season-All,Domain Control,52.0,97.0,0.5360824742268041
 Season-All,Draw 7,29.0,65.0,0.4461538461538462
 Season-All,Draw 7 Combo-Control,21.0,45.0,0.4666666666666667
-Season-All,Esper Control,11.0,27.0,0.4074074074074074
+Season-All,Esper Control,18.0,37.0,0.4864864864864865
 Season-All,Esper Tempo,4.0,9.0,0.4444444444444444
 Season-All,Flash,6.0,11.0,0.5454545454545454
 Season-All,Golgari Midrange,16.0,47.0,0.3404255319148936
@@ -167,7 +170,7 @@ Season-All,Jeskai Control,10.0,16.0,0.625
 Season-All,Jeskai Tempo,2.0,7.0,0.2857142857142857
 Season-All,Jund Aggro,6.0,11.0,0.5454545454545454
 Season-All,Jund Midrange,12.0,21.0,0.5714285714285714
-Season-All,Landfall,17.0,31.0,0.5483870967741935
+Season-All,Landfall,21.0,41.0,0.5121951219512195
 Season-All,Lands,3.0,8.0,0.375
 Season-All,Lifeloss Control,5.0,17.0,0.29411764705882354
 Season-All,Lurrus Combo-Control,14.0,20.0,0.7
@@ -176,7 +179,7 @@ Season-All,Mardu Aggro,17.0,30.0,0.5666666666666667
 Season-All,Mardu Midrange,6.0,10.0,0.6
 Season-All,Nadu Combo-Control,13.0,18.0,0.7222222222222222
 Season-All,Nadu Midrange,17.0,45.0,0.37777777777777777
-Season-All,Naya Aggro,7.0,11.0,0.6363636363636364
+Season-All,Naya Aggro,12.0,21.0,0.5714285714285714
 Season-All,Naya Midrange,9.0,20.0,0.45
 Season-All,Opposition,14.0,36.0,0.3888888888888889
 Season-All,Orzhov Blink,9.0,16.0,0.5625
@@ -185,13 +188,13 @@ Season-All,Orzhov Tempo,10.0,17.0,0.5882352941176471
 Season-All,Orzhov Tokens,2.0,8.0,0.25
 Season-All,Rakdos Aggro,36.0,84.0,0.42857142857142855
 Season-All,Rakdos Aggro-Combo,7.0,8.0,0.875
-Season-All,Reanimator,91.0,196.0,0.4642857142857143
+Season-All,Reanimator,104.0,218.0,0.47706422018348627
 Season-All,Reanimator Combo-Control,5.0,11.0,0.45454545454545453
 Season-All,Reanimator-Flash,20.0,39.0,0.5128205128205128
 Season-All,Reanimator-Sneak,22.0,37.0,0.5945945945945946
 Season-All,Red Aggro,10.0,17.0,0.5882352941176471
 Season-All,Red Aggro Strom,5.0,11.0,0.45454545454545453
-Season-All,Selesnya Aggro,19.0,46.0,0.41304347826086957
+Season-All,Selesnya Aggro,23.0,56.0,0.4107142857142857
 Season-All,Selesnya Midrange,18.0,44.0,0.4090909090909091
 Season-All,Show and Tell,7.0,9.0,0.7777777777777778
 Season-All,Simic Midrange,24.0,39.0,0.6153846153846154

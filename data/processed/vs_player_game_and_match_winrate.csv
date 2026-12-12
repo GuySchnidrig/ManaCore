@@ -634,14 +634,16 @@ Season-5,Zoel,24,Tinu,1,1,1.0,1,1,1.0
 Season-5,Zoel,24,Tommy,3,2,0.6666666666666666,1,1,1.0
 Season-5,Zoel,24,Valentin,3,1,0.3333333333333333,1,0,0.0
 Season-6,Andrin,5,Beni,2,0,0.0,1,0,0.0
-Season-6,Andrin,5,Dimlas,8,3,0.375,3,0,0.0
+Season-6,Andrin,5,Dimlas,11,4,0.36363636363636365,4,0,0.0
 Season-6,Andrin,5,Filipe,3,2,0.6666666666666666,1,1,1.0
 Season-6,Andrin,5,Guy,8,5,0.625,3,2,0.6666666666666666
 Season-6,Andrin,5,Ivo,3,1,0.3333333333333333,1,0,0.0
+Season-6,Andrin,5,Kaspar,2,2,1.0,1,1,1.0
 Season-6,Andrin,5,Lüca,2,2,1.0,1,1,1.0
 Season-6,Andrin,5,Matthias,5,3,0.6,2,1,0.5
 Season-6,Andrin,5,Missing Player,2,2,1.0,1,1,1.0
-Season-6,Andrin,5,Noe T.,2,2,1.0,1,1,1.0
+Season-6,Andrin,5,Myri,3,2,0.6666666666666666,1,1,1.0
+Season-6,Andrin,5,Noe T.,4,4,1.0,2,2,1.0
 Season-6,Andrin,5,Oli,5,4,0.8,2,2,1.0
 Season-6,Andrin,5,Sili,2,2,1.0,1,1,1.0
 Season-6,Andrin,5,Tobi,2,2,1.0,1,1,1.0
@@ -650,22 +652,27 @@ Season-6,Andrin,5,Valentin,2,1,0.5,1,0,0.0
 Season-6,Beni,35,Andrin,2,2,1.0,1,1,1.0
 Season-6,Beni,35,Dimlas,6,3,0.5,2,1,0.5
 Season-6,Beni,35,Ivo,2,0,0.0,1,0,0.0
+Season-6,Beni,35,Lüca,2,0,0.0,1,0,0.0
 Season-6,Beni,35,Matthias,2,2,1.0,1,1,1.0
-Season-6,Beni,35,Myri,3,1,0.3333333333333333,1,0,0.0
+Season-6,Beni,35,Myri,6,3,0.5,2,1,0.5
 Season-6,Beni,35,Sili,3,2,0.6666666666666666,1,1,1.0
+Season-6,Beni,35,Thomas,3,1,0.3333333333333333,1,0,0.0
 Season-6,Beni,35,Tommy,3,2,0.6666666666666666,1,1,1.0
-Season-6,Dimlas,1,Andrin,8,5,0.625,3,2,0.6666666666666666
+Season-6,Beni,35,Yannik,2,2,1.0,1,1,1.0
+Season-6,Dimlas,1,Andrin,11,7,0.6363636363636364,4,3,0.75
 Season-6,Dimlas,1,Beni,6,3,0.5,2,1,0.5
 Season-6,Dimlas,1,Filipe,2,2,1.0,1,1,1.0
 Season-6,Dimlas,1,Guy,2,0,0.0,1,0,0.0
 Season-6,Dimlas,1,Ivo,3,1,0.3333333333333333,1,0,0.0
 Season-6,Dimlas,1,Kaspar,9,6,0.6666666666666666,3,3,1.0
+Season-6,Dimlas,1,Lüca,3,1,0.3333333333333333,1,0,0.0
 Season-6,Dimlas,1,Oli,2,0,0.0,1,0,0.0
 Season-6,Dimlas,1,Sili,7,4,0.5714285714285714,3,2,0.6666666666666666
-Season-6,Dimlas,1,Thomas,5,2,0.4,2,1,0.5
+Season-6,Dimlas,1,Thomas,8,4,0.5,3,2,0.6666666666666666
 Season-6,Dimlas,1,Tinu,2,2,1.0,1,1,1.0
 Season-6,Dimlas,1,Tony,2,2,1.0,1,1,1.0
 Season-6,Dimlas,1,Yanko,2,2,1.0,1,1,1.0
+Season-6,Dimlas,1,Yannik,3,2,0.6666666666666666,1,1,1.0
 Season-6,Filipe,23,Andrin,3,1,0.3333333333333333,1,0,0.0
 Season-6,Filipe,23,Dimlas,2,0,0.0,1,0,0.0
 Season-6,Filipe,23,Kaspar,3,1,0.3333333333333333,1,0,0.0
@@ -691,19 +698,25 @@ Season-6,Jan,41,Missing Player,2,0,0.0,1,0,0.0
 Season-6,Jan,41,Sili,2,0,0.0,1,0,0.0
 Season-6,Jan,41,Tony,2,2,1.0,1,1,1.0
 Season-6,Jan,41,Yanko,2,0,0.0,1,0,0.0
+Season-6,Kaspar,36,Andrin,2,0,0.0,1,0,0.0
 Season-6,Kaspar,36,Dimlas,9,3,0.3333333333333333,3,0,0.0
 Season-6,Kaspar,36,Filipe,3,2,0.6666666666666666,1,1,1.0
 Season-6,Kaspar,36,Guy,3,1,0.3333333333333333,1,0,0.0
-Season-6,Kaspar,36,Lüca,2,2,1.0,1,1,1.0
+Season-6,Kaspar,36,Lüca,5,3,0.6,2,1,0.5
 Season-6,Kaspar,36,Matthias,2,0,0.0,1,0,0.0
 Season-6,Kaspar,36,Missing Player,2,2,1.0,1,1,1.0
+Season-6,Kaspar,36,Myri,3,1,0.3333333333333333,1,0,0.0
 Season-6,Kaspar,36,Thomas,2,0,0.0,1,0,0.0
 Season-6,Kaspar,36,Tommy,2,0,0.0,1,0,0.0
+Season-6,Kaspar,36,Tony,2,2,1.0,1,1,1.0
 Season-6,Kaspar,36,Valentin,3,1,0.3333333333333333,1,0,0.0
 Season-6,Kaspar,36,Yanko,3,2,0.6666666666666666,1,1,1.0
 Season-6,Lüca,39,Andrin,2,0,0.0,1,0,0.0
+Season-6,Lüca,39,Beni,2,2,1.0,1,1,1.0
+Season-6,Lüca,39,Dimlas,3,2,0.6666666666666666,1,1,1.0
 Season-6,Lüca,39,Ivo,2,0,0.0,1,0,0.0
-Season-6,Lüca,39,Kaspar,2,0,0.0,1,0,0.0
+Season-6,Lüca,39,Kaspar,5,2,0.4,2,1,0.5
+Season-6,Lüca,39,Thomas,2,0,0.0,1,0,0.0
 Season-6,Lüca,39,Tony,2,0,0.0,1,0,0.0
 Season-6,Matthias,21,Andrin,5,2,0.4,2,1,0.5
 Season-6,Matthias,21,Beni,2,0,0.0,1,0,0.0
@@ -721,14 +734,20 @@ Season-6,Missing Player,22,Andrin,2,0,0.0,1,0,0.0
 Season-6,Missing Player,22,Jan,2,2,1.0,1,1,1.0
 Season-6,Missing Player,22,Kaspar,2,0,0.0,1,0,0.0
 Season-6,Missing Player,22,Tony,2,1,0.5,1,0,0.0
-Season-6,Myri,15,Beni,3,2,0.6666666666666666,1,1,1.0
+Season-6,Myri,15,Andrin,3,1,0.3333333333333333,1,0,0.0
+Season-6,Myri,15,Beni,6,3,0.5,2,1,0.5
 Season-6,Myri,15,Filipe,3,2,0.6666666666666666,1,1,1.0
+Season-6,Myri,15,Kaspar,3,2,0.6666666666666666,1,1,1.0
+Season-6,Myri,15,Noe T.,3,2,0.6666666666666666,1,1,1.0
 Season-6,Myri,15,Sili,2,0,0.0,1,0,0.0
 Season-6,Myri,15,Thomas,2,2,1.0,1,1,1.0
-Season-6,Noe T.,11,Andrin,2,0,0.0,1,0,0.0
+Season-6,Noe T.,11,Andrin,4,0,0.0,2,0,0.0
 Season-6,Noe T.,11,Guy,2,0,0.0,1,0,0.0
 Season-6,Noe T.,11,Matthias,3,1,0.3333333333333333,1,0,0.0
+Season-6,Noe T.,11,Myri,3,1,0.3333333333333333,1,0,0.0
 Season-6,Noe T.,11,Sili,2,0,0.0,1,0,0.0
+Season-6,Noe T.,11,Tony,2,2,1.0,1,1,1.0
+Season-6,Noe T.,11,Yannik,3,2,0.6666666666666666,1,1,1.0
 Season-6,Oli,37,Andrin,5,1,0.2,2,0,0.0
 Season-6,Oli,37,Dimlas,2,2,1.0,1,1,1.0
 Season-6,Oli,37,Sili,3,1,0.3333333333333333,1,0,0.0
@@ -746,14 +765,16 @@ Season-6,Sili,6,Myri,2,2,1.0,1,1,1.0
 Season-6,Sili,6,Noe T.,2,2,1.0,1,1,1.0
 Season-6,Sili,6,Oli,3,2,0.6666666666666666,1,1,1.0
 Season-6,Sili,6,Thomas,5,4,0.8,2,2,1.0
-Season-6,Thomas,26,Dimlas,5,3,0.6,2,1,0.5
+Season-6,Thomas,26,Beni,3,2,0.6666666666666666,1,1,1.0
+Season-6,Thomas,26,Dimlas,8,4,0.5,3,1,0.3333333333333333
 Season-6,Thomas,26,Kaspar,2,2,1.0,1,1,1.0
+Season-6,Thomas,26,Lüca,2,2,1.0,1,1,1.0
 Season-6,Thomas,26,Matthias,4,3,0.75,2,1,0.5
 Season-6,Thomas,26,Myri,2,0,0.0,1,0,0.0
 Season-6,Thomas,26,Oli,3,2,0.6666666666666666,1,1,1.0
 Season-6,Thomas,26,Sili,5,1,0.2,2,0,0.0
 Season-6,Thomas,26,Tobi,2,2,1.0,1,1,1.0
-Season-6,Thomas,26,Tony,2,2,1.0,1,1,1.0
+Season-6,Thomas,26,Tony,4,4,1.0,2,2,1.0
 Season-6,Thomas,26,Valentin,2,0,0.0,1,0,0.0
 Season-6,Tinu,4,Dimlas,2,0,0.0,1,0,0.0
 Season-6,Tinu,4,Guy,3,1,0.3333333333333333,1,0,0.0
@@ -770,11 +791,14 @@ Season-6,Tommy,16,Matthias,3,1,0.3333333333333333,1,0,0.0
 Season-6,Tony,38,Dimlas,2,0,0.0,1,0,0.0
 Season-6,Tony,38,Guy,2,0,0.0,1,0,0.0
 Season-6,Tony,38,Jan,2,0,0.0,1,0,0.0
+Season-6,Tony,38,Kaspar,2,0,0.0,1,0,0.0
 Season-6,Tony,38,Lüca,2,2,1.0,1,1,1.0
 Season-6,Tony,38,Matthias,1,0,0.0,1,0,0.0
 Season-6,Tony,38,Missing Player,2,1,0.5,1,0,0.0
+Season-6,Tony,38,Noe T.,2,0,0.0,1,0,0.0
 Season-6,Tony,38,Oli,3,1,0.3333333333333333,1,0,0.0
-Season-6,Tony,38,Thomas,2,0,0.0,1,0,0.0
+Season-6,Tony,38,Thomas,4,0,0.0,2,0,0.0
+Season-6,Tony,38,Yannik,2,0,0.0,1,0,0.0
 Season-6,Valentin,19,Andrin,2,1,0.5,1,0,0.0
 Season-6,Valentin,19,Ivo,2,2,1.0,1,1,1.0
 Season-6,Valentin,19,Kaspar,3,2,0.6666666666666666,1,1,1.0
@@ -783,13 +807,18 @@ Season-6,Yanko,40,Dimlas,2,0,0.0,1,0,0.0
 Season-6,Yanko,40,Jan,2,2,1.0,1,1,1.0
 Season-6,Yanko,40,Kaspar,3,1,0.3333333333333333,1,0,0.0
 Season-6,Yanko,40,Oli,2,0,0.0,1,0,0.0
+Season-6,Yannik,9,Beni,2,0,0.0,1,0,0.0
+Season-6,Yannik,9,Dimlas,3,1,0.3333333333333333,1,0,0.0
+Season-6,Yannik,9,Noe T.,3,1,0.3333333333333333,1,0,0.0
+Season-6,Yannik,9,Tony,2,2,1.0,1,1,1.0
 Season-All,Andrin,5,Beni,5,2,0.4,2,1,0.5
-Season-All,Andrin,5,Dimlas,29,10,0.3448275862068966,12,3,0.25
+Season-All,Andrin,5,Dimlas,32,11,0.34375,13,3,0.23076923076923078
 Season-All,Andrin,5,Filipe,3,2,0.6666666666666666,1,1,1.0
 Season-All,Andrin,5,Guy,20,13,0.65,8,5,0.625
 Season-All,Andrin,5,Ivo,16,9,0.5625,6,3,0.5
 Season-All,Andrin,5,Joel K.,5,4,0.8,2,2,1.0
 Season-All,Andrin,5,Kas,2,2,1.0,1,1,1.0
+Season-All,Andrin,5,Kaspar,2,2,1.0,1,1,1.0
 Season-All,Andrin,5,Luca,9,4,0.4444444444444444,3,1,0.3333333333333333
 Season-All,Andrin,5,Lukas Stalder,14,7,0.5,7,3,0.42857142857142855
 Season-All,Andrin,5,Lukas Wyss,2,2,1.0,1,1,1.0
@@ -797,9 +826,9 @@ Season-All,Andrin,5,Lüca,2,2,1.0,1,1,1.0
 Season-All,Andrin,5,Manuel,16,11,0.6875,7,5,0.7142857142857143
 Season-All,Andrin,5,Matthias,13,7,0.5384615384615384,5,3,0.6
 Season-All,Andrin,5,Missing Player,2,2,1.0,1,1,1.0
-Season-All,Andrin,5,Myri,6,4,0.6666666666666666,2,2,1.0
+Season-All,Andrin,5,Myri,9,6,0.6666666666666666,3,3,1.0
 Season-All,Andrin,5,Nici,2,2,1.0,1,1,1.0
-Season-All,Andrin,5,Noe T.,12,9,0.75,5,4,0.8
+Season-All,Andrin,5,Noe T.,14,11,0.7857142857142857,6,5,0.8333333333333334
 Season-All,Andrin,5,Oli,5,4,0.8,2,2,1.0
 Season-All,Andrin,5,Pali,3,2,0.6666666666666666,1,1,1.0
 Season-All,Andrin,5,Sili,14,9,0.6428571428571429,6,4,0.6666666666666666
@@ -815,14 +844,16 @@ Season-All,Beni,35,Dimlas,11,6,0.5454545454545454,4,2,0.5
 Season-All,Beni,35,Ivo,8,2,0.25,3,0,0.0
 Season-All,Beni,35,Joel K.,2,1,0.5,1,0,0.0
 Season-All,Beni,35,Kaspar,2,2,1.0,1,1,1.0
+Season-All,Beni,35,Lüca,2,0,0.0,1,0,0.0
 Season-All,Beni,35,Matthias,4,2,0.5,2,1,0.5
-Season-All,Beni,35,Myri,6,3,0.5,2,1,0.5
+Season-All,Beni,35,Myri,9,5,0.5555555555555556,3,2,0.6666666666666666
 Season-All,Beni,35,Noe T.,3,2,0.6666666666666666,1,1,1.0
 Season-All,Beni,35,Sili,12,5,0.4166666666666667,5,2,0.4
-Season-All,Beni,35,Thomas,2,0,0.0,1,0,0.0
+Season-All,Beni,35,Thomas,5,1,0.2,2,0,0.0
 Season-All,Beni,35,Tobi,2,0,0.0,1,0,0.0
 Season-All,Beni,35,Tommy,3,2,0.6666666666666666,1,1,1.0
-Season-All,Dimlas,1,Andrin,29,19,0.6551724137931034,12,8,0.6666666666666666
+Season-All,Beni,35,Yannik,2,2,1.0,1,1,1.0
+Season-All,Dimlas,1,Andrin,32,21,0.65625,13,9,0.6923076923076923
 Season-All,Dimlas,1,Beni,11,5,0.45454545454545453,4,2,0.5
 Season-All,Dimlas,1,Filipe,7,6,0.8571428571428571,3,3,1.0
 Season-All,Dimlas,1,Fubu,3,2,0.6666666666666666,1,1,1.0
@@ -837,6 +868,7 @@ Season-All,Dimlas,1,Kas,3,1,0.3333333333333333,1,0,0.0
 Season-All,Dimlas,1,Kaspar,9,6,0.6666666666666666,3,3,1.0
 Season-All,Dimlas,1,Luca,6,2,0.3333333333333333,2,0,0.0
 Season-All,Dimlas,1,Lukas Stalder,18,11,0.6111111111111112,7,5,0.7142857142857143
+Season-All,Dimlas,1,Lüca,3,1,0.3333333333333333,1,0,0.0
 Season-All,Dimlas,1,Manuel,15,12,0.8,6,6,1.0
 Season-All,Dimlas,1,Matthias,12,8,0.6666666666666666,5,4,0.8
 Season-All,Dimlas,1,Myri,7,6,0.8571428571428571,3,3,1.0
@@ -845,13 +877,13 @@ Season-All,Dimlas,1,Noe T.,8,4,0.5,3,1,0.3333333333333333
 Season-All,Dimlas,1,Oli,2,0,0.0,1,0,0.0
 Season-All,Dimlas,1,Pali,4,2,0.5,2,1,0.5
 Season-All,Dimlas,1,Sili,29,17,0.5862068965517241,12,7,0.5833333333333334
-Season-All,Dimlas,1,Thomas,12,3,0.25,5,1,0.2
+Season-All,Dimlas,1,Thomas,15,5,0.3333333333333333,6,2,0.3333333333333333
 Season-All,Dimlas,1,Tinu,19,15,0.7894736842105263,8,7,0.875
 Season-All,Dimlas,1,Tommy,15,12,0.8,6,6,1.0
 Season-All,Dimlas,1,Tony,2,2,1.0,1,1,1.0
 Season-All,Dimlas,1,Valentin,11,7,0.6363636363636364,4,3,0.75
 Season-All,Dimlas,1,Yanko,2,2,1.0,1,1,1.0
-Season-All,Dimlas,1,Yannik,6,6,1.0,3,3,1.0
+Season-All,Dimlas,1,Yannik,9,8,0.8888888888888888,4,4,1.0
 Season-All,Elie,17,Joel K.,2,2,1.0,1,1,1.0
 Season-All,Elie,17,Myri,2,0,0.0,1,0,0.0
 Season-All,Elie,17,Pali,3,1,0.3333333333333333,1,0,0.0
@@ -985,16 +1017,19 @@ Season-All,Kas,30,Noe T.,2,2,1.0,1,1,1.0
 Season-All,Kas,30,Tinu,2,2,1.0,1,1,1.0
 Season-All,Kas,30,Tommy,2,1,0.5,1,0,0.0
 Season-All,Kas,30,Valentin,2,1,0.5,1,0,0.0
+Season-All,Kaspar,36,Andrin,2,0,0.0,1,0,0.0
 Season-All,Kaspar,36,Beni,2,0,0.0,1,0,0.0
 Season-All,Kaspar,36,Dimlas,9,3,0.3333333333333333,3,0,0.0
 Season-All,Kaspar,36,Filipe,5,4,0.8,2,2,1.0
 Season-All,Kaspar,36,Fubu,3,1,0.3333333333333333,1,0,0.0
 Season-All,Kaspar,36,Guy,3,1,0.3333333333333333,1,0,0.0
-Season-All,Kaspar,36,Lüca,2,2,1.0,1,1,1.0
+Season-All,Kaspar,36,Lüca,5,3,0.6,2,1,0.5
 Season-All,Kaspar,36,Matthias,2,0,0.0,1,0,0.0
 Season-All,Kaspar,36,Missing Player,2,2,1.0,1,1,1.0
+Season-All,Kaspar,36,Myri,3,1,0.3333333333333333,1,0,0.0
 Season-All,Kaspar,36,Thomas,4,0,0.0,2,0,0.0
 Season-All,Kaspar,36,Tommy,2,0,0.0,1,0,0.0
+Season-All,Kaspar,36,Tony,2,2,1.0,1,1,1.0
 Season-All,Kaspar,36,Valentin,3,1,0.3333333333333333,1,0,0.0
 Season-All,Kaspar,36,Yanko,3,2,0.6666666666666666,1,1,1.0
 Season-All,Luca,20,Andrin,9,5,0.5555555555555556,3,2,0.6666666666666666
@@ -1034,8 +1069,11 @@ Season-All,Lukas Wyss,29,Noe T.,3,1,0.3333333333333333,1,0,0.0
 Season-All,Lukas Wyss,29,Pali,2,0,0.0,1,0,0.0
 Season-All,Lukas Wyss,29,Tinu,2,0,0.0,1,0,0.0
 Season-All,Lüca,39,Andrin,2,0,0.0,1,0,0.0
+Season-All,Lüca,39,Beni,2,2,1.0,1,1,1.0
+Season-All,Lüca,39,Dimlas,3,2,0.6666666666666666,1,1,1.0
 Season-All,Lüca,39,Ivo,2,0,0.0,1,0,0.0
-Season-All,Lüca,39,Kaspar,2,0,0.0,1,0,0.0
+Season-All,Lüca,39,Kaspar,5,2,0.4,2,1,0.5
+Season-All,Lüca,39,Thomas,2,0,0.0,1,0,0.0
 Season-All,Lüca,39,Tony,2,0,0.0,1,0,0.0
 Season-All,Manuel,8,Andrin,16,5,0.3125,7,1,0.14285714285714285
 Season-All,Manuel,8,Dimlas,15,3,0.2,6,0,0.0
@@ -1090,8 +1128,8 @@ Season-All,Missing Player,22,Matthias,2,0,0.0,1,0,0.0
 Season-All,Missing Player,22,Myri,2,0,0.0,1,0,0.0
 Season-All,Missing Player,22,Tommy,2,0,0.0,1,0,0.0
 Season-All,Missing Player,22,Tony,2,1,0.5,1,0,0.0
-Season-All,Myri,15,Andrin,6,2,0.3333333333333333,2,0,0.0
-Season-All,Myri,15,Beni,6,3,0.5,2,1,0.5
+Season-All,Myri,15,Andrin,9,3,0.3333333333333333,3,0,0.0
+Season-All,Myri,15,Beni,9,4,0.4444444444444444,3,1,0.3333333333333333
 Season-All,Myri,15,Dimlas,7,1,0.14285714285714285,3,0,0.0
 Season-All,Myri,15,Elie,2,2,1.0,1,1,1.0
 Season-All,Myri,15,Filipe,3,2,0.6666666666666666,1,1,1.0
@@ -1102,12 +1140,13 @@ Season-All,Myri,15,Joel K.,7,4,0.5714285714285714,3,1,0.3333333333333333
 Season-All,Myri,15,Jonas W.,2,0,0.0,1,0,0.0
 Season-All,Myri,15,Jonsi,2,2,1.0,1,1,1.0
 Season-All,Myri,15,Kas,4,0,0.0,2,0,0.0
+Season-All,Myri,15,Kaspar,3,2,0.6666666666666666,1,1,1.0
 Season-All,Myri,15,Lukas Stalder,8,3,0.375,4,1,0.25
 Season-All,Myri,15,Manuel,5,2,0.4,2,1,0.5
 Season-All,Myri,15,Matthias,4,0,0.0,2,0,0.0
 Season-All,Myri,15,Missing Player,2,2,1.0,1,1,1.0
 Season-All,Myri,15,Nici,2,2,1.0,1,1,1.0
-Season-All,Myri,15,Noe T.,7,6,0.8571428571428571,3,3,1.0
+Season-All,Myri,15,Noe T.,10,8,0.8,4,4,1.0
 Season-All,Myri,15,Sili,6,2,0.3333333333333333,3,1,0.3333333333333333
 Season-All,Myri,15,Thomas,2,2,1.0,1,1,1.0
 Season-All,Myri,15,Tinu,4,3,0.75,2,1,0.5
@@ -1122,7 +1161,7 @@ Season-All,Nici,31,Andrin,2,0,0.0,1,0,0.0
 Season-All,Nici,31,Myri,2,0,0.0,1,0,0.0
 Season-All,Nici,31,Sili,2,0,0.0,1,0,0.0
 Season-All,Nici,31,Yannik,2,0,0.0,1,0,0.0
-Season-All,Noe T.,11,Andrin,12,3,0.25,5,1,0.2
+Season-All,Noe T.,11,Andrin,14,3,0.21428571428571427,6,1,0.16666666666666666
 Season-All,Noe T.,11,Beni,3,1,0.3333333333333333,1,0,0.0
 Season-All,Noe T.,11,Dimlas,8,4,0.5,3,2,0.6666666666666666
 Season-All,Noe T.,11,Filipe,2,2,1.0,1,1,1.0
@@ -1135,14 +1174,15 @@ Season-All,Noe T.,11,Lukas Stalder,16,5,0.3125,6,1,0.16666666666666666
 Season-All,Noe T.,11,Lukas Wyss,3,2,0.6666666666666666,1,1,1.0
 Season-All,Noe T.,11,Manuel,10,6,0.6,4,3,0.75
 Season-All,Noe T.,11,Matthias,8,3,0.375,3,1,0.3333333333333333
-Season-All,Noe T.,11,Myri,7,1,0.14285714285714285,3,0,0.0
+Season-All,Noe T.,11,Myri,10,2,0.2,4,0,0.0
 Season-All,Noe T.,11,Sam,7,2,0.2857142857142857,3,1,0.3333333333333333
 Season-All,Noe T.,11,Sili,14,4,0.2857142857142857,6,1,0.16666666666666666
 Season-All,Noe T.,11,Thomas,3,2,0.6666666666666666,1,1,1.0
 Season-All,Noe T.,11,Tinu,6,0,0.0,3,0,0.0
 Season-All,Noe T.,11,Tommy,4,2,0.5,2,1,0.5
+Season-All,Noe T.,11,Tony,2,2,1.0,1,1,1.0
 Season-All,Noe T.,11,Valentin,2,0,0.0,1,0,0.0
-Season-All,Noe T.,11,Yannik,4,4,1.0,2,2,1.0
+Season-All,Noe T.,11,Yannik,7,6,0.8571428571428571,3,3,1.0
 Season-All,Noe T.,11,Zoel,2,0,0.0,1,0,0.0
 Season-All,Oli,37,Andrin,5,1,0.2,2,0,0.0
 Season-All,Oli,37,Dimlas,2,2,1.0,1,1,1.0
@@ -1196,13 +1236,14 @@ Season-All,Sili,6,Tommy,19,5,0.2631578947368421,8,1,0.125
 Season-All,Sili,6,Valentin,7,5,0.7142857142857143,3,2,0.6666666666666666
 Season-All,Sili,6,Zoel,2,0,0.0,1,0,0.0
 Season-All,Thomas,26,Andrin,5,3,0.6,2,1,0.5
-Season-All,Thomas,26,Beni,2,2,1.0,1,1,1.0
-Season-All,Thomas,26,Dimlas,12,9,0.75,5,4,0.8
+Season-All,Thomas,26,Beni,5,4,0.8,2,2,1.0
+Season-All,Thomas,26,Dimlas,15,10,0.6666666666666666,6,4,0.6666666666666666
 Season-All,Thomas,26,Guy,12,8,0.6666666666666666,5,4,0.8
 Season-All,Thomas,26,Ivo,3,2,0.6666666666666666,1,1,1.0
 Season-All,Thomas,26,Joel K.,4,4,1.0,2,2,1.0
 Season-All,Thomas,26,Kaspar,4,4,1.0,2,2,1.0
 Season-All,Thomas,26,Lukas Stalder,3,2,0.6666666666666666,1,1,1.0
+Season-All,Thomas,26,Lüca,2,2,1.0,1,1,1.0
 Season-All,Thomas,26,Matthias,4,3,0.75,2,1,0.5
 Season-All,Thomas,26,Myri,2,0,0.0,1,0,0.0
 Season-All,Thomas,26,Noe T.,3,1,0.3333333333333333,1,0,0.0
@@ -1211,7 +1252,7 @@ Season-All,Thomas,26,Sili,16,8,0.5,6,3,0.5
 Season-All,Thomas,26,Tinu,5,3,0.6,2,1,0.5
 Season-All,Thomas,26,Tobi,2,2,1.0,1,1,1.0
 Season-All,Thomas,26,Tommy,5,3,0.6,2,1,0.5
-Season-All,Thomas,26,Tony,2,2,1.0,1,1,1.0
+Season-All,Thomas,26,Tony,4,4,1.0,2,2,1.0
 Season-All,Thomas,26,Valentin,9,5,0.5555555555555556,4,2,0.5
 Season-All,Tinu,4,Andrin,10,5,0.5,4,2,0.5
 Season-All,Tinu,4,Dimlas,19,4,0.21052631578947367,8,1,0.125
@@ -1278,11 +1319,14 @@ Season-All,Tommy,16,Zoel,3,1,0.3333333333333333,1,0,0.0
 Season-All,Tony,38,Dimlas,2,0,0.0,1,0,0.0
 Season-All,Tony,38,Guy,2,0,0.0,1,0,0.0
 Season-All,Tony,38,Jan,2,0,0.0,1,0,0.0
+Season-All,Tony,38,Kaspar,2,0,0.0,1,0,0.0
 Season-All,Tony,38,Lüca,2,2,1.0,1,1,1.0
 Season-All,Tony,38,Matthias,1,0,0.0,1,0,0.0
 Season-All,Tony,38,Missing Player,2,1,0.5,1,0,0.0
+Season-All,Tony,38,Noe T.,2,0,0.0,1,0,0.0
 Season-All,Tony,38,Oli,3,1,0.3333333333333333,1,0,0.0
-Season-All,Tony,38,Thomas,2,0,0.0,1,0,0.0
+Season-All,Tony,38,Thomas,4,0,0.0,2,0,0.0
+Season-All,Tony,38,Yannik,2,0,0.0,1,0,0.0
 Season-All,Valentin,19,Andrin,9,5,0.5555555555555556,4,2,0.5
 Season-All,Valentin,19,Dimlas,11,4,0.36363636363636365,4,1,0.25
 Season-All,Valentin,19,Felix,3,1,0.3333333333333333,1,0,0.0
@@ -1308,7 +1352,8 @@ Season-All,Yanko,40,Jan,2,2,1.0,1,1,1.0
 Season-All,Yanko,40,Kaspar,3,1,0.3333333333333333,1,0,0.0
 Season-All,Yanko,40,Oli,2,0,0.0,1,0,0.0
 Season-All,Yannik,9,Andrin,11,2,0.18181818181818182,5,0,0.0
-Season-All,Yannik,9,Dimlas,6,0,0.0,3,0,0.0
+Season-All,Yannik,9,Beni,2,0,0.0,1,0,0.0
+Season-All,Yannik,9,Dimlas,9,1,0.1111111111111111,4,0,0.0
 Season-All,Yannik,9,Filipe,2,2,1.0,1,1,1.0
 Season-All,Yannik,9,Guy,4,0,0.0,2,0,0.0
 Season-All,Yannik,9,Ivo,2,0,0.0,1,0,0.0
@@ -1319,9 +1364,10 @@ Season-All,Yannik,9,Manuel,10,4,0.4,4,0,0.0
 Season-All,Yannik,9,Matthias,2,0,0.0,1,0,0.0
 Season-All,Yannik,9,Myri,2,0,0.0,1,0,0.0
 Season-All,Yannik,9,Nici,2,2,1.0,1,1,1.0
-Season-All,Yannik,9,Noe T.,4,0,0.0,2,0,0.0
+Season-All,Yannik,9,Noe T.,7,1,0.14285714285714285,3,0,0.0
 Season-All,Yannik,9,Tinu,6,0,0.0,3,0,0.0
 Season-All,Yannik,9,Tommy,7,3,0.42857142857142855,3,1,0.3333333333333333
+Season-All,Yannik,9,Tony,2,2,1.0,1,1,1.0
 Season-All,Zoel,24,Andrin,2,2,1.0,1,1,1.0
 Season-All,Zoel,24,Guy,5,3,0.6,2,1,0.5
 Season-All,Zoel,24,Joel K.,2,2,1.0,1,1,1.0
