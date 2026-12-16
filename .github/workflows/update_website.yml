@@ -16,13 +16,13 @@ jobs:
 
     steps:
       - name: Checkout ManaCore
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           ref: main
           path: manacore
 
       - name: Checkout ManaDash
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: GuySchnidrig/ManaDash
           token: ${{ secrets.MANADASH_TOKEN }}
