@@ -3,7 +3,7 @@ import pandas as pd
 from datetime import datetime
 from collections import defaultdict
 
-from manacore.standings.standings_calculator import load_match_data
+from manacore.loader.processed_reader import load_match_data
 from manacore.statistics.statistics_calculator import *
 
 processed_dir = os.path.join("data/processed")

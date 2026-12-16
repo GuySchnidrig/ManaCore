@@ -1,6 +1,6 @@
 import os
 
-from manacore.standings.standings_calculator import load_match_data
+from manacore.loader.processed_reader import load_match_data
 from manacore.statistics.statistics_calculator import *
 
 def process_and_save_all_outputs(base_path: str):

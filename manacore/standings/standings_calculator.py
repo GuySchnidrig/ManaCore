@@ -1,16 +1,9 @@
-import os
 from pathlib import Path
 from datetime import datetime
 from collections import defaultdict
 import pandas as pd
 from manacore.config.get_seasons import load_season_config, get_season_for_date
-
-
-def load_match_data(base_path: str) -> pd.DataFrame:
-    matches_file = os.path.join(base_path, "matches.csv")
-    if not os.path.exists(matches_file):
-        raise FileNotFoundError(f"'matches.csv' not found in {base_path}")
-    return pd.read_csv(matches_file)
+from manacore.loader.processed_reader import load_match_data
 
 
 def compute_match_stats(df: pd.DataFrame, season_config: dict) -> dict:

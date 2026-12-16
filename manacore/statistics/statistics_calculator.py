@@ -5,7 +5,7 @@ import pandas as pd
 from datetime import datetime
 import ast
 
-from manacore.standings.standings_calculator import load_match_data
+from manacore.loader.processed_reader import load_match_data
 
 
 def load_standings_data(base_path: str) -> pd.DataFrame:
