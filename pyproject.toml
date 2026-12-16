@@ -24,3 +24,13 @@ dependencies = [
 
 [tool.setuptools.packages.find]
 include = ["manacore*"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+# tests/ also holds old ad-hoc scripts (one calls a live API at import), so only collect tests/unit
+testpaths = ["tests/unit"]
+pythonpath = ["."]
