@@ -26,32 +26,18 @@ jobs:
           ref: main
           fetch-depth: 0
 
-      - name: Set up Python 3.11
-        uses: actions/setup-python@v6
+      - uses: astral-sh/setup-uv@v7
         with:
-          python-version: '3.11'
-          cache: 'pip'
-
-      - name: Upgrade pip and setuptools
-        run: python -m pip install --upgrade pip setuptools
+          enable-cache: true
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
-
-      - name: Install ManaCore as editable package
-        run: pip install -e .
-
-      - name: Show installed packages
-        run: python -m pip list
-
-      - name: Try importing manacore
-        run: python -c "import manacore; print(manacore.__file__)"
+        run: uv sync --locked
 
       - name: Run prepare_data_for_card_impact_analysis.py
-        run: python manacore/glm/prepare_data_for_card_impact_analysis.py
+        run: uv run python manacore/glm/prepare_data_for_card_impact_analysis.py
 
       - name: Run card impact analysis
-        run: python manacore/glm/card_impact_analysis.py "data/processed/games_for_analysis.csv" output.csv 17
+        run: uv run python manacore/glm/card_impact_analysis.py "data/processed/games_for_analysis.csv" output.csv 17
 
       - name: Remove large CSV
         run: rm -f data/processed/games_for_analysis.csv
