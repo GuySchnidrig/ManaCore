@@ -20,8 +20,6 @@ uv run python services/run_pipeline.py    # build everything in data/processed
 uv run pytest                             # run tests
 ```
 
-On Windows, set `PYTHONUTF8=1` first, or the pipeline's console output fails on the `✓` symbol.
-
 ## Input requirements
 
 | Input | Location | Contents |
