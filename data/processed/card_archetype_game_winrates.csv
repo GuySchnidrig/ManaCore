@@ -2934,9 +2934,9 @@ Season-5,8db735ea-f9cf-4e3c-9200-4f180df55baa,Fractured Identity,Combo,18,9,0.5
 Season-5,8db735ea-f9cf-4e3c-9200-4f180df55baa,Fractured Identity,Control,26,11,0.4230769230769231
 Season-5,8e42df9e-95f2-4c79-9274-2d16e3cd91f1,"Thalia, Guardian of Thraben",Aggro,35,13,0.37142857142857144
 Season-5,8e42df9e-95f2-4c79-9274-2d16e3cd91f1,"Thalia, Guardian of Thraben",Control,11,5,0.45454545454545453
-Season-5,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,Aggro,27,15,0.5555555555555556
-Season-5,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,Combo,9,1,0.1111111111111111
-Season-5,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,Control,39,19,0.48717948717948717
+Season-5,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,Aggro,27,15,0.5555555555555556
+Season-5,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,Combo,9,1,0.1111111111111111
+Season-5,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,Control,39,19,0.48717948717948717
 Season-5,900c9dfd-ece1-4b09-a801-0fa05e1994b9,Fallen Shinobi,Aggro-Control (Tempo),9,5,0.5555555555555556
 Season-5,900c9dfd-ece1-4b09-a801-0fa05e1994b9,Fallen Shinobi,Combo,8,2,0.25
 Season-5,900c9dfd-ece1-4b09-a801-0fa05e1994b9,Fallen Shinobi,Combo-Control,10,8,0.8
@@ -3086,8 +3086,8 @@ Season-5,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,Aggro-Control
 Season-5,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,Combo,49,24,0.4897959183673469
 Season-5,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,Combo-Control,19,15,0.7894736842105263
 Season-5,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,Control,18,6,0.3333333333333333
-Season-5,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Scarlet Spider, Ben Reilly",Aggro,21,12,0.5714285714285714
-Season-5,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Scarlet Spider, Ben Reilly",Control-Aggro (Midrange),9,4,0.4444444444444444
+Season-5,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Borys, the Spider Rider",Aggro,21,12,0.5714285714285714
+Season-5,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Borys, the Spider Rider",Control-Aggro (Midrange),9,4,0.4444444444444444
 Season-5,a76fa8d4-923d-4afc-ba47-ba10fc0fe46e,"Comet, Stellar Pup",Aggro,17,5,0.29411764705882354
 Season-5,a76fa8d4-923d-4afc-ba47-ba10fc0fe46e,"Comet, Stellar Pup",Aggro-Control (Tempo),9,5,0.5555555555555556
 Season-5,a76fa8d4-923d-4afc-ba47-ba10fc0fe46e,"Comet, Stellar Pup",Combo-Control,10,5,0.5
@@ -3144,8 +3144,8 @@ Season-5,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Aggro,10,5,0.5
 Season-5,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Aggro-Combo,15,3,0.2
 Season-5,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Combo,29,15,0.5172413793103449
 Season-5,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Control,11,4,0.36363636363636365
-Season-5,b2996f07-9dbc-444f-aaae-710866da2b4b,Cosmic Spider-Man,Control,9,3,0.3333333333333333
-Season-5,b2996f07-9dbc-444f-aaae-710866da2b4b,Cosmic Spider-Man,Control-Aggro (Midrange),9,5,0.5555555555555556
+Season-5,b2996f07-9dbc-444f-aaae-710866da2b4b,Scions of the Ur-Spider,Control,9,3,0.3333333333333333
+Season-5,b2996f07-9dbc-444f-aaae-710866da2b4b,Scions of the Ur-Spider,Control-Aggro (Midrange),9,5,0.5555555555555556
 Season-5,b34bf7fd-9fe3-43e2-8cfe-7ce7cff08afe,Stonecoil Serpent,Aggro,19,9,0.47368421052631576
 Season-5,b34bf7fd-9fe3-43e2-8cfe-7ce7cff08afe,Stonecoil Serpent,Combo,9,1,0.1111111111111111
 Season-5,b34bf7fd-9fe3-43e2-8cfe-7ce7cff08afe,Stonecoil Serpent,Control,37,22,0.5945945945945946
@@ -4292,9 +4292,9 @@ Season-6,8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5,"Narset, Parter of Veils",Combo-Co
 Season-6,8ca3c48b-f104-4292-9a4e-2ce87a65893c,Mutavault,Aggro,10,6,0.6
 Season-6,8db735ea-f9cf-4e3c-9200-4f180df55baa,Fractured Identity,Combo-Control,23,13,0.5652173913043478
 Season-6,8db735ea-f9cf-4e3c-9200-4f180df55baa,Fractured Identity,Control,8,6,0.75
-Season-6,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,Aggro,10,6,0.6
-Season-6,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,Combo-Control,18,11,0.6111111111111112
-Season-6,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,Control,10,7,0.7
+Season-6,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,Aggro,10,6,0.6
+Season-6,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,Combo-Control,18,11,0.6111111111111112
+Season-6,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,Control,10,7,0.7
 Season-6,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,Aggro,8,2,0.25
 Season-6,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,Combo,20,12,0.6
 Season-6,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,Control,8,0,0.0
@@ -6567,10 +6567,10 @@ Season-All,8e42df9e-95f2-4c79-9274-2d16e3cd91f1,"Thalia, Guardian of Thraben",Ag
 Season-All,8e42df9e-95f2-4c79-9274-2d16e3cd91f1,"Thalia, Guardian of Thraben",Combo-Control,9,3,0.3333333333333333
 Season-All,8e42df9e-95f2-4c79-9274-2d16e3cd91f1,"Thalia, Guardian of Thraben",Control,31,14,0.45161290322580644
 Season-All,8e42df9e-95f2-4c79-9274-2d16e3cd91f1,"Thalia, Guardian of Thraben",Control-Aggro (Midrange),9,2,0.2222222222222222
-Season-All,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,Aggro,37,21,0.5675675675675675
-Season-All,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,Combo,9,1,0.1111111111111111
-Season-All,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,Combo-Control,18,11,0.6111111111111112
-Season-All,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,Control,49,26,0.5306122448979592
+Season-All,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,Aggro,37,21,0.5675675675675675
+Season-All,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,Combo,9,1,0.1111111111111111
+Season-All,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,Combo-Control,18,11,0.6111111111111112
+Season-All,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,Control,49,26,0.5306122448979592
 Season-All,900c9dfd-ece1-4b09-a801-0fa05e1994b9,Fallen Shinobi,Aggro-Control (Tempo),18,9,0.5
 Season-All,900c9dfd-ece1-4b09-a801-0fa05e1994b9,Fallen Shinobi,Combo,8,2,0.25
 Season-All,900c9dfd-ece1-4b09-a801-0fa05e1994b9,Fallen Shinobi,Combo-Control,10,8,0.8
@@ -6795,8 +6795,8 @@ Season-All,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,Combo,138,7
 Season-All,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,Combo-Control,31,22,0.7096774193548387
 Season-All,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,Control,37,20,0.5405405405405406
 Season-All,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,Control-Aggro (Midrange),11,7,0.6363636363636364
-Season-All,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Scarlet Spider, Ben Reilly",Aggro,21,12,0.5714285714285714
-Season-All,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Scarlet Spider, Ben Reilly",Control-Aggro (Midrange),9,4,0.4444444444444444
+Season-All,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Borys, the Spider Rider",Aggro,21,12,0.5714285714285714
+Season-All,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Borys, the Spider Rider",Control-Aggro (Midrange),9,4,0.4444444444444444
 Season-All,a7072412-4aa2-40ef-a267-bd717551a42b,"Rhys, the Evermore",Combo-Control,20,15,0.75
 Season-All,a7072412-4aa2-40ef-a267-bd717551a42b,"Rhys, the Evermore",Control,9,4,0.4444444444444444
 Season-All,a76fa8d4-923d-4afc-ba47-ba10fc0fe46e,"Comet, Stellar Pup",Aggro,17,5,0.29411764705882354
@@ -6877,8 +6877,8 @@ Season-All,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Aggro,29,17,
 Season-All,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Aggro-Combo,15,3,0.2
 Season-All,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Combo,48,26,0.5416666666666666
 Season-All,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Control,19,10,0.5263157894736842
-Season-All,b2996f07-9dbc-444f-aaae-710866da2b4b,Cosmic Spider-Man,Control,9,3,0.3333333333333333
-Season-All,b2996f07-9dbc-444f-aaae-710866da2b4b,Cosmic Spider-Man,Control-Aggro (Midrange),9,5,0.5555555555555556
+Season-All,b2996f07-9dbc-444f-aaae-710866da2b4b,Scions of the Ur-Spider,Control,9,3,0.3333333333333333
+Season-All,b2996f07-9dbc-444f-aaae-710866da2b4b,Scions of the Ur-Spider,Control-Aggro (Midrange),9,5,0.5555555555555556
 Season-All,b34bf7fd-9fe3-43e2-8cfe-7ce7cff08afe,Stonecoil Serpent,Aggro,19,9,0.47368421052631576
 Season-All,b34bf7fd-9fe3-43e2-8cfe-7ce7cff08afe,Stonecoil Serpent,Combo,28,10,0.35714285714285715
 Season-All,b34bf7fd-9fe3-43e2-8cfe-7ce7cff08afe,Stonecoil Serpent,Combo-Control,20,11,0.55

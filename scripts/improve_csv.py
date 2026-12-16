@@ -4,6 +4,8 @@ import gzip
 import pandas as pd
 from pathlib import Path
 
+from manacore.cardbase.card_names import display_name
+
 def process_csvs_with_scryfall_names(csv_directory, json_file_path="data/cards/scryfall_filtered_cards.json.gz"):
     """
     Reads all CSV files in a directory, checks for scryfallId column,
@@ -29,10 +31,10 @@ def process_csvs_with_scryfall_names(csv_directory, json_file_path="data/cards/s
             # If it's a list of cards
             for card in card_data:
                 if 'id' in card and 'name' in card:
-                    scryfall_lookup[card['id']] = card['name']
+                    scryfall_lookup[card['id']] = display_name(card)
         elif isinstance(card_data, dict):
             # If it's already a dictionary format
-            scryfall_lookup = {k: v.get('name', '') for k, v in card_data.items() if 'name' in v}
+            scryfall_lookup = {k: display_name(v) for k, v in card_data.items() if 'name' in v}
         
         print(f"Loaded {len(scryfall_lookup)} card mappings")
         

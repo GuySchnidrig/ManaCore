@@ -1005,7 +1005,7 @@ Season-5,8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5,"Narset, Parter of Veils",10,12,0.
 Season-5,8ca3c48b-f104-4292-9a4e-2ce87a65893c,Mutavault,8,12,0.6666666666666666
 Season-5,8db735ea-f9cf-4e3c-9200-4f180df55baa,Fractured Identity,7,12,0.5833333333333334
 Season-5,8e42df9e-95f2-4c79-9274-2d16e3cd91f1,"Thalia, Guardian of Thraben",5,12,0.4166666666666667
-Season-5,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,8,12,0.6666666666666666
+Season-5,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,8,12,0.6666666666666666
 Season-5,900c9dfd-ece1-4b09-a801-0fa05e1994b9,Fallen Shinobi,4,12,0.3333333333333333
 Season-5,90107d10-e2aa-4cb7-a000-039f0c581b47,Simic Signet,0,12,0.0
 Season-5,906b6e99-128f-4c11-8daf-16099d35b0d4,Assassin's Trophy,5,12,0.4166666666666667
@@ -1061,7 +1061,7 @@ Season-5,a50d79fe-6d37-42f3-b7b0-0c3018282fa2,End-Raze Forerunners,4,12,0.333333
 Season-5,a55c4d47-5252-40af-961d-c08bc688028a,Goblin Engineer,0,12,0.0
 Season-5,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,11,12,0.9166666666666666
 Season-5,a6a62aa3-8edb-4000-8ebd-15ec4b00eed7,,0,12,0.0
-Season-5,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Scarlet Spider, Ben Reilly",3,12,0.25
+Season-5,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Borys, the Spider Rider",3,12,0.25
 Season-5,a76fa8d4-923d-4afc-ba47-ba10fc0fe46e,"Comet, Stellar Pup",4,12,0.3333333333333333
 Season-5,a7a8b6b8-b95f-4014-b17a-a6d44d965995,City of Traitors,4,12,0.3333333333333333
 Season-5,a8069994-b103-40dc-9e14-062004914ec8,Cathar Commando,11,12,0.9166666666666666
@@ -1081,7 +1081,7 @@ Season-5,b045c28a-39f9-4cd9-8f3a-a626b697f409,Cathartic Pyre,10,12,0.83333333333
 Season-5,b0c5728e-43e7-417a-ba18-5038345cec67,Arcane Denial,9,12,0.75
 Season-5,b256ddc8-8b12-434c-a610-1a872e948f2f,White Plume Adventurer,10,12,0.8333333333333334
 Season-5,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,7,12,0.5833333333333334
-Season-5,b2996f07-9dbc-444f-aaae-710866da2b4b,Cosmic Spider-Man,2,12,0.16666666666666666
+Season-5,b2996f07-9dbc-444f-aaae-710866da2b4b,Scions of the Ur-Spider,2,12,0.16666666666666666
 Season-5,b34bf7fd-9fe3-43e2-8cfe-7ce7cff08afe,Stonecoil Serpent,7,12,0.5833333333333334
 Season-5,b3c1e5e3-4e6b-456a-958c-7a75c38f8183,Cosmogrand Zenith,5,12,0.4166666666666667
 Season-5,b3da28c7-6e92-439d-a163-91682d4f11dc,Shattered Landscape,7,12,0.5833333333333334
@@ -1574,7 +1574,7 @@ Season-6,8c2996d9-3287-4480-8c04-7a378e37e3cf,Flooded Strand,5,6,0.8333333333333
 Season-6,8c39f9b4-02b9-4d44-b8d6-4fd02ebbb0c5,"Narset, Parter of Veils",2,6,0.3333333333333333
 Season-6,8ca3c48b-f104-4292-9a4e-2ce87a65893c,Mutavault,1,6,0.16666666666666666
 Season-6,8db735ea-f9cf-4e3c-9200-4f180df55baa,Fractured Identity,3,6,0.5
-Season-6,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,4,6,0.6666666666666666
+Season-6,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,4,6,0.6666666666666666
 Season-6,906b6e99-128f-4c11-8daf-16099d35b0d4,Assassin's Trophy,0,6,0.0
 Season-6,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,4,6,0.6666666666666666
 Season-6,928036c9-11b8-493e-b9f2-8fbd3487cd19,"Minsc & Boo, Timeless Heroes",3,6,0.5
@@ -2287,7 +2287,7 @@ Season-All,8ca3c48b-f104-4292-9a4e-2ce87a65893c,Mutavault,13,30,0.43333333333333
 Season-All,8d74a469-c71d-4773-99d3-5456b31df424,"Emrakul, the Promised End",0,30,0.0
 Season-All,8db735ea-f9cf-4e3c-9200-4f180df55baa,Fractured Identity,18,30,0.6
 Season-All,8e42df9e-95f2-4c79-9274-2d16e3cd91f1,"Thalia, Guardian of Thraben",14,30,0.4666666666666667
-Season-All,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Spectacular Spider-Man,12,30,0.4
+Season-All,8ff57c8b-173e-4a72-a0a0-1ad2d5cc6e5e,Ademi of the Silkchutes,12,30,0.4
 Season-All,900c9dfd-ece1-4b09-a801-0fa05e1994b9,Fallen Shinobi,7,30,0.23333333333333334
 Season-All,90107d10-e2aa-4cb7-a000-039f0c581b47,Simic Signet,6,30,0.2
 Season-All,906b6e99-128f-4c11-8daf-16099d35b0d4,Assassin's Trophy,5,30,0.16666666666666666
@@ -2358,7 +2358,7 @@ Season-All,a55c4d47-5252-40af-961d-c08bc688028a,Goblin Engineer,4,30,0.133333333
 Season-All,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,"Bard, Heir of Girion",1,30,0.03333333333333333
 Season-All,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,25,30,0.8333333333333334
 Season-All,a6a62aa3-8edb-4000-8ebd-15ec4b00eed7,,0,30,0.0
-Season-All,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Scarlet Spider, Ben Reilly",3,30,0.1
+Season-All,a6d9b8d6-1e97-4e9c-b0c4-3b71734134a4,"Borys, the Spider Rider",3,30,0.1
 Season-All,a7072412-4aa2-40ef-a267-bd717551a42b,"Rhys, the Evermore",3,30,0.1
 Season-All,a76fa8d4-923d-4afc-ba47-ba10fc0fe46e,"Comet, Stellar Pup",4,30,0.13333333333333333
 Season-All,a7a8b6b8-b95f-4014-b17a-a6d44d965995,City of Traitors,15,30,0.5
@@ -2385,7 +2385,7 @@ Season-All,b0c5728e-43e7-417a-ba18-5038345cec67,Arcane Denial,12,30,0.4
 Season-All,b0f61742-522c-4b36-97db-41d0c412a072,Nexus of Becoming,2,30,0.06666666666666667
 Season-All,b256ddc8-8b12-434c-a610-1a872e948f2f,White Plume Adventurer,24,30,0.8
 Season-All,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,12,30,0.4
-Season-All,b2996f07-9dbc-444f-aaae-710866da2b4b,Cosmic Spider-Man,2,30,0.06666666666666667
+Season-All,b2996f07-9dbc-444f-aaae-710866da2b4b,Scions of the Ur-Spider,2,30,0.06666666666666667
 Season-All,b34bf7fd-9fe3-43e2-8cfe-7ce7cff08afe,Stonecoil Serpent,15,30,0.5
 Season-All,b3b5b510-fd5c-415d-98b0-386e7508f7af,Rip Apart,0,30,0.0
 Season-All,b3c1e5e3-4e6b-456a-958c-7a75c38f8183,Cosmogrand Zenith,5,30,0.16666666666666666

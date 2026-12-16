@@ -5,6 +5,7 @@ import pandas as pd
 from datetime import datetime
 import ast
 
+from manacore.cardbase.card_names import display_name
 from manacore.loader.processed_reader import load_match_data
 
 
@@ -29,7 +30,7 @@ def load_card_names(base_path: str) -> dict:
         raise FileNotFoundError(f"'scryfall_filtered_cards.json.gz' not found in {base_path}")
     with gzip.open(cards_file, "rt", encoding="utf-8") as f:
         cards = json.load(f)
-    return {card['id']: card['name'] for card in cards}
+    return {card['id']: display_name(card) for card in cards}
 
 
 def load_cube_history(base_path: str) -> pd.DataFrame:
