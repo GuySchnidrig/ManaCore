@@ -1,14 +1,18 @@
-import requests
+import argparse
 import gzip
-import os
-import pandas as pd
 import json
+import os
+import time
+
+import pandas as pd
+import requests
 
 # -----------------------
 # Configuration
 # -----------------------
-SCRYFALL_BULK_URL = "https://api.scryfall.com/bulk-data"
-BULK_TYPE = "default_cards"
+SCRYFALL_COLLECTION_URL = "https://api.scryfall.com/cards/collection"
+BATCH_SIZE = 75  # Scryfall's max identifiers per collection request
+REQUEST_DELAY = 0.1  # Scryfall asks for 50-100 ms between requests
 DRAFTED_DECKS_PATH = "data/processed/drafted_decks.csv"
 CUBE_MAINBOARD_PATH = "data/processed/cube_mainboard.csv"
 OUTPUT_DIR = "data/cards"
@@ -19,72 +23,80 @@ SCRYFALL_HEADERS = {
     "Accept": "application/json;q=0.9,*/*;q=0.8",
 }
 
+
 # -----------------------
 # Helper Functions
 # -----------------------
-def fetch_bulk_file_url(bulk_type: str = BULK_TYPE) -> str:
-    """Fetch the download URL for a specific bulk data type."""
-    response = requests.get(SCRYFALL_BULK_URL, headers=SCRYFALL_HEADERS)
-    response.raise_for_status()
-    data = response.json()
-
-    for bulk in data["data"]:
-        if bulk["type"] == bulk_type:
-            # download_uri (JSON) retired 2026-07-20; jsonl_download_uri is the only one left
-            uri = bulk.get("jsonl_download_uri") or bulk.get("download_uri")
-            if not uri:
-                raise ValueError(f"No download URI in bulk object: {list(bulk)}")
-            return uri
-
-    raise ValueError(f"No bulk file found for type '{bulk_type}'")
+def load_needed_ids() -> set:
+    """All Scryfall IDs used in drafted decks or the cube mainboard."""
+    ids = set()
+    for path in (DRAFTED_DECKS_PATH, CUBE_MAINBOARD_PATH):
+        ids |= set(pd.read_csv(path)["scryfallId"].dropna().unique())
+    return ids
 
 
-def download_and_filter_bulk(url: str, drafted_ids: set, save_path: str):
-    """Stream the gzipped JSONL bulk file, filter by drafted_ids, save gzip JSON."""
-    print("Downloading Scryfall bulk data...")
-    filtered_cards = []
-    total = 0
+def load_cached_cards(path: str) -> dict:
+    """Existing cards keyed by id, or {} if there is no file yet."""
+    if not os.path.exists(path):
+        return {}
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        return {card["id"]: card for card in json.load(f)}
 
-    with requests.get(url, headers=SCRYFALL_HEADERS, stream=True) as response:
-        response.raise_for_status()
-        response.raw.decode_content = True  # handle transport-level Content-Encoding
-        with gzip.open(response.raw, "rt", encoding="utf-8") as fh:
-            for line in fh:
-                line = line.strip()
-                if not line:
-                    continue
-                total += 1
-                card = json.loads(line)
-                if card["id"] in drafted_ids:
-                    filtered_cards.append(card)
 
-    print(f"Filtered {len(filtered_cards)} cards out of {total} total.")
+def fetch_cards(ids: list) -> tuple[list, list]:
+    """Fetch cards by id via /cards/collection. Returns (cards, not_found_ids)."""
+    cards, not_found = [], []
+    with requests.Session() as session:
+        session.headers.update(SCRYFALL_HEADERS)
+        for i in range(0, len(ids), BATCH_SIZE):
+            if i:
+                time.sleep(REQUEST_DELAY)
+            batch = ids[i:i + BATCH_SIZE]
+            response = session.post(
+                SCRYFALL_COLLECTION_URL,
+                json={"identifiers": [{"id": card_id} for card_id in batch]},
+            )
+            response.raise_for_status()
+            body = response.json()
+            cards.extend(body["data"])
+            not_found.extend(ident["id"] for ident in body.get("not_found", []))
+    return cards, not_found
 
-    with gzip.open(save_path, "wt", encoding="utf-8") as f:
-        json.dump(filtered_cards, f)
-    print(f"Saved filtered cards to: {save_path}")
+
+def save_cards(cards: dict, path: str):
+    with gzip.open(path, "wt", encoding="utf-8") as f:
+        json.dump(sorted(cards.values(), key=lambda c: c["id"]), f)
+
 
 # -----------------------
 # Main Script
 # -----------------------
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Fetch Scryfall data for cards used in the cube.")
+    parser.add_argument("--refresh", action="store_true",
+                        help="Re-fetch every card instead of only new ones.")
+    args = parser.parse_args()
+
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-    # Load drafted deck Scryfall IDs
-    print("Loading drafted decks IDs...")
-    drafted_decks = pd.read_csv(DRAFTED_DECKS_PATH)
-    cube_mainboard = pd.read_csv(CUBE_MAINBOARD_PATH)
-    
-    # Combine unique IDs from both files
-    drafted_ids = set(drafted_decks["scryfallId"].dropna().unique())
-    cube_ids = set(cube_mainboard["scryfallId"].dropna().unique())
-    drafted_ids = drafted_ids.union(cube_ids)
-    
-    print(f"Found {len(drafted_ids)} unique drafted card IDs.")
+    needed_ids = load_needed_ids()
+    print(f"Found {len(needed_ids)} unique card IDs.")
 
-    # Fetch bulk file URL
-    print("Fetching Scryfall bulk file URL...")
-    bulk_url = fetch_bulk_file_url()
+    cached = {} if args.refresh else load_cached_cards(OUTPUT_FILE)
+    cards = {cid: card for cid, card in cached.items() if cid in needed_ids}
+    removed = len(cached) - len(cards)
+    missing = sorted(needed_ids - cards.keys())
 
-    # Download and filter
-    download_and_filter_bulk(bulk_url, drafted_ids, OUTPUT_FILE)
+    if missing:
+        print(f"Fetching {len(missing)} card(s) from Scryfall...")
+        fetched, not_found = fetch_cards(missing)
+        cards.update({card["id"]: card for card in fetched})
+        if not_found:
+            print(f"WARNING: {len(not_found)} ID(s) not found on Scryfall: {not_found}")
+
+    if missing or removed:
+        save_cards(cards, OUTPUT_FILE)
+        print(f"Saved {len(cards)} cards to {OUTPUT_FILE} "
+              f"({len(missing)} requested, {removed} removed).")
+    else:
+        print("Card data is up to date. Nothing to fetch.")
