@@ -29,8 +29,8 @@ warnings.filterwarnings('ignore', category=ConvergenceWarning)
 
 SKLEARN_AVAILABLE = False
 try:
-    from sklearn.linear_model import RidgeCV
-    from sklearn.preprocessing import StandardScaler
+    from sklearn.linear_model import LogisticRegressionCV
+    from sklearn.model_selection import GroupKFold
     SKLEARN_AVAILABLE = True
     print("scikit-learn loaded successfully - Ridge regularization will be available\n")
 except ImportError:
@@ -134,11 +134,19 @@ def load_card_groups(input_csv: str) -> Optional[Dict[str, dict]]:
 # Card filtering & matrices
 # ---------------------------------------------------------------------------
 
-def filter_eligible_cards(games_df: pd.DataFrame, min_games: int) -> List[str]:
-    all_cards = [card for cards_list in games_df['cards'] for card in cards_list]
-    card_counts = pd.Series(all_cards).value_counts()
-    eligible_cards = card_counts[card_counts >= min_games].index.tolist()
-    print(f"Analyzing {len(eligible_cards)} cards (minimum {min_games} games)\n")
+def count_decks_per_card(games_df: pd.DataFrame) -> pd.Series:
+    """Number of distinct decks each card was played in.
+
+    A deck plays ~9 games, so game counts overstate how much independent
+    evidence there is for a card; deck counts are the honest sample size.
+    """
+    decks = games_df.drop_duplicates(['draft_id', 'deck_id'])
+    return pd.Series([card for cards in decks['cards'] for card in set(cards)]).value_counts()
+
+
+def filter_eligible_cards(deck_counts: pd.Series, min_decks: int) -> List[str]:
+    eligible_cards = deck_counts[deck_counts >= min_decks].index.tolist()
+    print(f"Analyzing {len(eligible_cards)} cards (minimum {min_decks} decks)\n")
     return eligible_cards
 
 
@@ -153,43 +161,60 @@ def create_card_matrix(games_df: pd.DataFrame, eligible_cards: List[str]) -> pd.
     return card_matrix
 
 
-def create_group_matrix(
-    games_df: pd.DataFrame,
+def resolve_group_ids(
     card_groups: Dict[str, dict],
     card_names_df: Optional[pd.DataFrame]
-) -> pd.DataFrame:
+) -> Dict[str, set]:
     """
-    Derive has_any_<slug> binary column per game for each group.
-    Cards are matched by name (case-insensitive), with optional card_id resolution.
-    Multi-hot: a game can be positive for multiple groups.
+    Map each group slug to the card_ids of its members.
+    Cards are matched by name (case-insensitive). One name can have several
+    printings (scryfallIds); all of them are kept. Names not found in
+    card_lookup are kept as lowercase names, so they still match if decks
+    store names instead of ids.
     """
-    print("Building group membership matrix...")
-
-    # Build card_name -> card_id mapping if lookup table available
-    name_to_id: Dict[str, str] = {}
+    name_to_ids: Dict[str, set] = {}
     if card_names_df is not None and 'card_id' in card_names_df.columns and 'card_name' in card_names_df.columns:
         for _, row in card_names_df.iterrows():
-            name_to_id[str(row['card_name']).strip().lower()] = str(row['card_id'])
+            name_to_ids.setdefault(str(row['card_name']).strip().lower(), set()).add(str(row['card_id']))
 
-    group_matrix = pd.DataFrame(index=games_df.index)
-
+    group_ids: Dict[str, set] = {}
     for slug, info in card_groups.items():
         card_names_lower = info['cards']
-
-        if name_to_id:
+        if name_to_ids:
             target_ids = set()
             for cn in card_names_lower:
-                cid = name_to_id.get(cn)
-                if cid:
-                    target_ids.add(cid)
-            unresolved = [cn for cn in card_names_lower if cn not in name_to_id]
+                target_ids.update(name_to_ids.get(cn, ()))
+            unresolved = [cn for cn in card_names_lower if cn not in name_to_ids]
+            if unresolved:
+                print(f"  WARNING: {info['display']}: never played or name not in card_lookup: {unresolved}")
             target_ids.update(unresolved)
         else:
             target_ids = set(card_names_lower)
+        group_ids[slug] = target_ids
+    return group_ids
 
+
+def count_group_cards(deck: list, target_ids: set) -> int:
+    return sum(1 for c in deck if c in target_ids or str(c).lower() in target_ids)
+
+
+def create_group_matrix(
+    games_df: pd.DataFrame,
+    card_groups: Dict[str, dict],
+    group_ids: Dict[str, set]
+) -> pd.DataFrame:
+    """
+    Derive has_any_<slug> binary column per game for each group.
+    Multi-hot: a game can be positive for multiple groups.
+    """
+    print("Building group membership matrix...")
+    group_matrix = pd.DataFrame(index=games_df.index)
+
+    for slug, info in card_groups.items():
+        target_ids = group_ids[slug]
         col = f"has_any_{slug}"
         group_matrix[col] = games_df['cards'].apply(
-            lambda deck: int(any(str(c).lower() in target_ids or c in target_ids for c in deck))
+            lambda deck: int(count_group_cards(deck, target_ids) > 0)
         )
 
         n_games = group_matrix[col].sum()
@@ -435,8 +460,6 @@ def run_group_analysis(
         if prob_col in group_final.columns:
             group_final[f"{version_id}_win_rate_lift_pct"] = group_final[prob_col] * 100
             group_final[f"{version_id}_win_rate_lift_mean_pct"] = group_final[mean_prob_col] * 100
-            group_final[f"{version_id}_win_rate_lift_std"] = group_final[prob_col] / global_wr
-            group_final[f"{version_id}_win_rate_lift_mean_std"] = group_final[mean_prob_col] / global_wr
 
     # OR stability
     or_cols = [f"{v}_or" for v in model_versions.keys() if f"{v}_or" in group_final.columns]
@@ -465,39 +488,233 @@ def run_group_analysis(
     return group_final
 
 
+def colour_count(colours: pd.Series) -> pd.Series:
+    """Number of deck colours from e.g. 'UBR'; 4 and 5 colours are pooled (5 is too rare)."""
+    return colours.astype(str).str.len().clip(upper=4)
+
+
+def run_joint_group_model(games_df, card_groups, group_ids, output_csv) -> Optional[pd.DataFrame]:
+    """
+    One model with every group at once, using the number of group cards in the
+    deck (not just "has any"), plus elo_diff, own and opponent archetype and the
+    deck's colour count. Fitting groups together stops co-occurring groups
+    (e.g. duals, fetches, shocks) from taking credit for each other; the colour
+    count stops mana-base groups from standing in for "this is a 3+ colour deck".
+    The coefficient is the effect of one more card from the group.
+    """
+    print("\n" + "=" * 60)
+    print("JOINT GROUP MODEL (counts, all groups together)")
+    print("=" * 60)
+
+    from statsmodels.stats.multitest import multipletests
+
+    df = games_df.copy()
+    count_cols = {}
+    for slug in card_groups:
+        col = f"n_{slug}"
+        df[col] = df['cards'].apply(lambda deck, ids=group_ids[slug]: count_group_cards(deck, ids))
+        if df[col].sum() > 0:
+            count_cols[slug] = col
+    df['n_colours'] = colour_count(df['color'])
+
+    controls = "elo_diff + C(archetype) + C(archetype_opponent)"
+    formula = f"win ~ {' + '.join(count_cols.values())} + {controls} + C(n_colours)"
+    formula_no_colour = f"win ~ {' + '.join(count_cols.values())} + {controls}"
+    model = fit_glm_model(formula, df)
+    model_no_colour = fit_glm_model(formula_no_colour, df)
+    if model is None:
+        print("Joint group model failed to fit")
+        return None
+
+    rows = []
+    p_now = model.predict(df)
+    for slug, col in count_cols.items():
+        est, se = model.params[col], model.bse[col]
+        # Average change in win probability from one more card of this group
+        p_plus = model.predict(df.assign(**{col: df[col] + 1}))
+        rows.append({
+            'group_id': slug,
+            'group_name': card_groups[slug]['display'],
+            'n_games_with_group': int((df[col] > 0).sum()),
+            'mean_count_when_present': df.loc[df[col] > 0, col].mean(),
+            'coef': est, 'se': se, 'z': est / se, 'p': model.pvalues[col],
+            'or': np.exp(est),
+            'or_lower': np.exp(est - 1.96 * se),
+            'or_upper': np.exp(est + 1.96 * se),
+            'win_rate_lift_per_card_pct': (p_plus - p_now).mean() * 100,
+            'or_without_colour_control': (
+                np.exp(model_no_colour.params[col]) if model_no_colour is not None else np.nan
+            ),
+        })
+
+    joint = pd.DataFrame(rows)
+    _, p_adj, _, _ = multipletests(joint['p'], alpha=0.05, method='fdr_bh')
+    joint['p_adj'] = p_adj
+    joint['significant_raw'] = joint['p'] < 0.05
+    joint['significant_fdr'] = joint['p_adj'] < 0.05
+    joint = joint.sort_values('coef', ascending=False)
+
+    joint_output = output_csv.with_name(output_csv.stem + "_group_joint.csv")
+    joint.to_csv(joint_output, index=False)
+    print(f"Formula: {formula}")
+    print(joint[['group_name', 'n_games_with_group', 'or', 'or_without_colour_control',
+                 'win_rate_lift_per_card_pct', 'p', 'p_adj']].to_string(index=False))
+    colour_terms = {k: round(v, 3) for k, v in model.params.items() if 'n_colours' in k}
+    print(f"Colour count effects (log-odds vs mono-colour): {colour_terms}")
+    print(f"Joint group model saved: {joint_output}")
+    return joint
+
+
+# ---------------------------------------------------------------------------
+# Shrinkage towards the group average (empirical Bayes)
+# ---------------------------------------------------------------------------
+
+def dersimonian_laird_tau2(y: np.ndarray, v: np.ndarray) -> float:
+    """Between-unit variance of true effects, given estimates y with sampling variances v."""
+    if len(y) < 2:
+        return 0.0
+    w = 1 / v
+    mu = np.sum(w * y) / np.sum(w)
+    q = np.sum(w * (y - mu) ** 2)
+    c = np.sum(w) - np.sum(w ** 2) / np.sum(w)
+    return max(0.0, (q - (len(y) - 1)) / c)
+
+
+def shrink_card_estimates(
+    results: pd.DataFrame,
+    card_groups: Optional[Dict[str, dict]],
+    group_ids: Optional[Dict[str, set]],
+    coef_col: str = 'v2_coef',
+    se_col: str = 'v2_se',
+) -> pd.DataFrame:
+    """
+    Partial pooling of the per-card estimates.
+
+    Each card's estimate is pulled towards a prior mean: its group's average if
+    it is in a group, otherwise the average of all cards. The pull is strong when
+    the card's own estimate is noisy (few decks) and weak when it is precise.
+    Group averages are themselves pulled towards the overall average, so a group
+    built from a few noisy cards does not get an extreme prior.
+
+    Adds: group_name, shrunk_coef, shrunk_se, shrunk_or (+ 95% interval),
+    shrunk_lift_pct (percentage points, at a 50% baseline) and shrinkage_weight
+    (share of the card's own estimate that is kept: 1 = none of the pull).
+    """
+    out = results.copy()
+    ok = out[coef_col].notna() & out[se_col].notna()
+    b = out.loc[ok, coef_col].to_numpy()
+    v = out.loc[ok, se_col].to_numpy() ** 2
+
+    card_to_group = {}
+    if card_groups and group_ids:
+        for slug, ids in group_ids.items():
+            for cid in ids:
+                card_to_group[cid] = slug
+    groups = out.loc[ok, 'card_id'].map(card_to_group).to_numpy()
+
+    # Spread of true card effects around the overall mean
+    tau2 = dersimonian_laird_tau2(b, v)
+    w = 1 / (v + tau2)
+    overall = np.sum(w * b) / np.sum(w)
+    overall_var = 1 / np.sum(w)
+
+    prior_mean = np.full(len(b), overall)
+    prior_var = np.full(len(b), overall_var)
+
+    # Group means, pulled towards the overall mean
+    group_slugs = [g for g in pd.unique(groups) if isinstance(g, str)]
+    raw_means, raw_vars = [], []
+    for slug in group_slugs:
+        idx = groups == slug
+        wg = w[idx]
+        raw_means.append(np.sum(wg * b[idx]) / np.sum(wg))
+        raw_vars.append(1 / np.sum(wg))
+    raw_means, raw_vars = np.array(raw_means), np.array(raw_vars)
+    tau2_group = dersimonian_laird_tau2(raw_means, raw_vars) if len(group_slugs) > 1 else 0.0
+
+    group_summary = []
+    for slug, m, mv in zip(group_slugs, raw_means, raw_vars):
+        weight = tau2_group / (tau2_group + mv) if tau2_group > 0 else 0.0
+        mean = overall + weight * (m - overall)
+        var = weight * mv + (1 - weight) ** 2 * overall_var
+        idx = groups == slug
+        prior_mean[idx] = mean
+        prior_var[idx] = var
+        group_summary.append((card_groups[slug]['display'], int(idx.sum()), m, mean))
+
+    keep = tau2 / (tau2 + v) if tau2 > 0 else np.zeros(len(b))
+    shrunk = prior_mean + keep * (b - prior_mean)
+    shrunk_var = keep * v + (1 - keep) ** 2 * prior_var
+    shrunk_se = np.sqrt(shrunk_var)
+
+    names = {slug: info['display'] for slug, info in (card_groups or {}).items()}
+    out['group_name'] = out['card_id'].map(card_to_group).map(names)
+    out.loc[ok, 'shrunk_coef'] = shrunk
+    out.loc[ok, 'shrunk_se'] = shrunk_se
+    out.loc[ok, 'shrunk_or'] = np.exp(shrunk)
+    out.loc[ok, 'shrunk_or_lower'] = np.exp(shrunk - 1.96 * shrunk_se)
+    out.loc[ok, 'shrunk_or_upper'] = np.exp(shrunk + 1.96 * shrunk_se)
+    out.loc[ok, 'shrunk_lift_pct'] = (1 / (1 + np.exp(-shrunk)) - 0.5) * 100
+    out.loc[ok, 'shrinkage_weight'] = keep
+
+    print("\n=== Shrinkage towards group average ===")
+    print(f"Spread of true card effects (tau): {np.sqrt(tau2):.3f} log-odds "
+          f"(~{(1 / (1 + np.exp(-np.sqrt(tau2))) - 0.5) * 100:.1f} pp)")
+    print(f"Spread of true group averages (tau_group): {np.sqrt(tau2_group):.3f} log-odds")
+    print(f"Median share of a card's own estimate kept: {np.median(keep):.2f}")
+    if group_summary:
+        print("Group priors (cards with estimates, raw mean -> pulled mean, log-odds):")
+        for name, n, m, mean in sorted(group_summary, key=lambda r: -r[3]):
+            print(f"  {name:28s} n={n:2d}  {m:+.3f} -> {mean:+.3f}")
+    return out
+
+
 # ---------------------------------------------------------------------------
 # Ridge regression
 # ---------------------------------------------------------------------------
 
 def fit_ridge_regression(card_matrix, games_df, eligible_cards):
+    """
+    L2-penalised logistic regression with all cards in one model, so each card
+    is adjusted for the cards it is played with (unlike the one-card-at-a-time GLMs).
+
+    Card columns are plain 0/1, so coefficients are log-odds per card, like v*_coef.
+    Controls (elo_diff per 100 points, own and opponent archetype) are penalised too,
+    which slightly shrinks them. The penalty strength is chosen by cross-validation
+    with folds split by draft, so both sides of a game and all games of a deck stay
+    in the same fold.
+    """
     if not SKLEARN_AVAILABLE:
+        print("\nscikit-learn not installed - skipping ridge regression")
         return None
 
-    print("\n=== Ridge Regression (L2 Regularization) ===")
-    print("Fitting ridge models for all cards simultaneously...")
+    print("\n=== Ridge Regression (L2-penalised logistic, all cards jointly) ===")
 
     try:
-        X = card_matrix.values
+        controls = pd.concat([
+            (games_df['elo_diff'] / 100).rename('elo_diff_100'),
+            pd.get_dummies(games_df['archetype'], prefix='arch', drop_first=True, dtype=float),
+            pd.get_dummies(games_df['archetype_opponent'], prefix='opp_arch', drop_first=True, dtype=float),
+        ], axis=1)
+        X = np.column_stack([card_matrix[eligible_cards].values, controls.values])
         y = games_df['win'].values
-        X_controls = np.column_stack([X, games_df['elo_diff'].values])
-        scaler = StandardScaler()
-        X_scaled = scaler.fit_transform(X_controls)
 
-        print("Running cross-validation to select alpha...")
-        alphas = np.logspace(-3, 3, 50)
-        ridge_cv = RidgeCV(alphas=alphas, cv=5, scoring='neg_mean_squared_error')
-        ridge_cv.fit(X_scaled, y)
+        folds = list(GroupKFold(n_splits=5).split(X, y, groups=games_df['draft_id']))
+        model = LogisticRegressionCV(
+            Cs=np.logspace(-3, 2, 30), cv=folds, scoring='neg_log_loss', max_iter=5000
+        )
+        model.fit(X, y)
 
-        ridge_coefs = ridge_cv.coef_[:len(eligible_cards)]
+        ridge_coefs = model.coef_[0][:len(eligible_cards)]
         ridge_results = pd.DataFrame({
             'card_id': eligible_cards,
             'ridge_coef': ridge_coefs,
             'ridge_or': np.exp(ridge_coefs),
-            'ridge_alpha_optimal': ridge_cv.alpha_
+            'ridge_C': model.C_[0],
         })
 
         print(f"Ridge regression completed for {len(ridge_results)} cards")
-        print(f"Optimal alpha: {ridge_cv.alpha_:.6f}")
+        print(f"Chosen C (inverse penalty): {model.C_[0]:.4f}")
         return ridge_results
 
     except Exception as e:
@@ -547,19 +764,19 @@ def compute_archetype_strength(input_csv, output_csv):
 
 def main():
     if len(sys.argv) < 3:
-        print("Usage: python card_impact_analysis.py input.csv output.csv [min_games]")
+        print("Usage: python card_impact_analysis.py input.csv output.csv [min_decks]")
         sys.exit(1)
 
     input_csv = Path(sys.argv[1])
     output_csv = Path(sys.argv[2])
     output_csv = input_csv.parent / output_csv.name
-    min_games = int(sys.argv[3]) if len(sys.argv) >= 4 else 100
+    min_decks = int(sys.argv[3]) if len(sys.argv) >= 4 else 6
 
     if not input_csv.exists():
         print(f"Input file not found: {input_csv}")
         sys.exit(1)
-    if min_games <= 0:
-        print("min_games must be positive")
+    if min_decks <= 0:
+        print("min_decks must be positive")
         sys.exit(1)
 
     print("=== Progressive Model Complexity Card Analysis ===\n")
@@ -567,17 +784,20 @@ def main():
     games_df = load_game_data(input_csv)
     card_names_df = load_card_names(input_csv)
     card_groups = load_card_groups(input_csv)
+    group_ids = resolve_group_ids(card_groups, card_names_df) if card_groups is not None else None
 
     global_wr = games_df['win'].mean()
     print(f"Global win rate: {global_wr:.3f}\n")
 
-    eligible_cards = filter_eligible_cards(games_df, min_games)
+    deck_counts = count_decks_per_card(games_df)
+    eligible_cards = filter_eligible_cards(deck_counts, min_decks)
     card_matrix = create_card_matrix(games_df, eligible_cards)
 
     model_versions = {
         'v0': {'name': 'Version 0: Baseline',    'formula': 'win ~ has_card + elo_diff'},
         'v1': {'name': 'Version 1: + Archetype', 'formula': 'win ~ has_card + elo_diff + archetype'},
-        'v2': {'name': 'Version 2: Matchup Only','formula': 'win ~ has_card + elo_diff + archetype + archetype_opponent'},
+        # Opponent archetype as a main effect only: no archetype x opponent interaction
+        'v2': {'name': 'Version 2: + Opponent archetype', 'formula': 'win ~ has_card + elo_diff + archetype + archetype_opponent'},
     }
 
     print("Fitting progressive model versions...\n")
@@ -625,7 +845,8 @@ def main():
     ).value_counts()
     game_counts_df = pd.DataFrame({
         'card_id': eligible_cards,
-        'n_games': [card_counts[card] for card in eligible_cards]
+        'n_games': [card_counts[card] for card in eligible_cards],
+        'n_decks': [deck_counts[card] for card in eligible_cards],
     })
     final_results = final_results.merge(game_counts_df, on='card_id', how='left')
 
@@ -654,37 +875,14 @@ def main():
     final_results['or_mean'] = final_results[['v0_or', 'v1_or', 'v2_or']].mean(axis=1)
     final_results['or_cv'] = final_results['or_range'] / final_results['or_mean']
 
-    def assign_confidence(row):
-        p_adj = row.get('v2_p_adj', np.nan)
-        se = row.get('v2_se', np.nan)
-        or_cv = row.get('or_cv', np.nan)
-
-        if pd.isna(se):
-            return 'unknown'
-        if (
-            p_adj < 0.05 and
-            se < 0.15 and
-            or_cv < 0.10
-        ):
-            return 'high'
-        if (
-            p_adj < 0.20 and
-            se < 0.35 and
-            or_cv < 0.25
-        ):
-            return 'medium'
-        return 'low'
-
-    final_results['confidence'] = final_results.apply(assign_confidence, axis=1)
-
     for version_id in model_versions.keys():
         prob_col = f"{version_id}_win_rate_lift_prob"
         mean_prob_col = f"{version_id}_win_rate_lift_mean_prob"
         if prob_col in final_results.columns:
             final_results[f"{version_id}_win_rate_lift_pct"] = final_results[prob_col] * 100
             final_results[f"{version_id}_win_rate_lift_mean_pct"] = final_results[mean_prob_col] * 100
-            final_results[f"{version_id}_win_rate_lift_std"] = final_results[prob_col] / global_wr
-            final_results[f"{version_id}_win_rate_lift_mean_std"] = final_results[mean_prob_col] / global_wr
+
+    final_results = shrink_card_estimates(final_results, card_groups, group_ids)
 
     final_results = final_results.sort_values('v2_or', ascending=False)
 
@@ -716,11 +914,12 @@ def main():
 
     # --- Group analysis ---
     if card_groups is not None:
-        group_matrix = create_group_matrix(games_df, card_groups, card_names_df)
+        group_matrix = create_group_matrix(games_df, card_groups, group_ids)
         run_group_analysis(
             games_df, card_groups, group_matrix,
             model_versions, global_wr, output_csv
         )
+        run_joint_group_model(games_df, card_groups, group_ids, output_csv)
 
     # --- Summary ---
     print("\n=== Analysis Complete ===")
@@ -738,12 +937,22 @@ def main():
         if sep_col in final_results.columns and final_results[sep_col].sum() > 0:
             print(f"  Separation warnings: {final_results[sep_col].sum()}")
 
-    print("\n=== Top 10 Cards by Win-Rate Lift (V2 Matchup Model) ===")
-    cols_v2 = ['card_id', 'card_name', 'v2_win_rate_lift_std', 'v2_win_rate_lift_pct',
-               'v2_or', 'v2_p', 'v2_significant_raw', 'n_games', 'confidence']
+    print("\n=== Top 10 Cards by Win-Rate Lift (V2) ===")
+    cols_v2 = ['card_id', 'card_name', 'v2_win_rate_lift_pct',
+               'v2_or', 'v2_p', 'v2_significant_raw', 'n_games', 'n_decks']
     cols_v2 = [c for c in cols_v2 if c in final_results.columns]
-    if 'v2_win_rate_lift_std' in final_results.columns:
-        print(final_results.dropna(subset=['v2_win_rate_lift_std']).nlargest(10, 'v2_win_rate_lift_std')[cols_v2].to_string(index=False))
+    if 'v2_win_rate_lift_pct' in final_results.columns:
+        print(final_results.dropna(subset=['v2_win_rate_lift_pct']).nlargest(10, 'v2_win_rate_lift_pct')[cols_v2].to_string(index=False))
+
+    shrunk_cols = ['card_name', 'group_name', 'n_decks', 'v2_win_rate_lift_pct',
+                   'shrunk_lift_pct', 'shrunk_or_lower', 'shrunk_or_upper', 'shrinkage_weight']
+    shrunk_cols = [c for c in shrunk_cols if c in final_results.columns]
+    if 'shrunk_coef' in final_results.columns:
+        ranked = final_results.dropna(subset=['shrunk_coef'])
+        print("\n=== Top 10 Cards by Shrunk Estimate (V2 pulled towards group average) ===")
+        print(ranked.nlargest(10, 'shrunk_coef')[shrunk_cols].to_string(index=False))
+        print("\n=== Bottom 10 Cards by Shrunk Estimate ===")
+        print(ranked.nsmallest(10, 'shrunk_coef')[shrunk_cols].to_string(index=False))
 
     print("\n=== Model Progression Comparison (Top 10 by games) ===")
     comp_cols = ['card_id', 'card_name', 'n_games', 'v0_or', 'v1_or', 'v2_or', 'v2_win_rate_lift_pct', 'or_cv']
@@ -757,15 +966,18 @@ def main():
         ridge_cols = ['card_id', 'card_name', 'n_games', 'v2_or', 'ridge_or', 'or_diff']
         ridge_cols = [c for c in ridge_cols if c in comparison.columns]
         print(comparison.nlargest(10, 'n_games')[ridge_cols].to_string(index=False))
+        if 'shrunk_coef' in comparison.columns:
+            rho = comparison[['shrunk_coef', 'ridge_coef']].corr(method='spearman').iloc[0, 1]
+            print(f"Rank agreement, shrunk V2 vs ridge (Spearman): {rho:.2f}")
 
     print(f"\nResults saved to: {output_csv}")
     print(f"Intermediate results (GLM only): {intermediate_csv}")
     if card_groups is not None:
         group_output = output_csv.with_name(output_csv.stem + "_group_analysis.csv")
         print(f"Group analysis results: {group_output}")
-    print("\nNote: Default minimum games threshold is 100.")
+    print("\nNote: Default minimum decks threshold is 6 (half a season of drafts).")
     print("Usage:")
-    print("  python card_impact_analysis.py input.csv output.csv [min_games]")
+    print("  python card_impact_analysis.py input.csv output.csv [min_decks]")
 
 
 if __name__ == "__main__":

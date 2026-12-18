@@ -37,7 +37,7 @@ jobs:
         run: uv run python manacore/glm/prepare_data_for_card_impact_analysis.py
 
       - name: Run card impact analysis
-        run: uv run python manacore/glm/card_impact_analysis.py "data/processed/games_for_analysis.csv" output.csv 17
+        run: uv run python manacore/glm/card_impact_analysis.py "data/processed/games_for_analysis.csv" output.csv 6
 
       - name: Remove large CSV
         run: rm -f data/processed/games_for_analysis.csv

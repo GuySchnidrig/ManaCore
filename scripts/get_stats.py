@@ -1,5 +1,7 @@
 import os
 
+import pandas as pd
+
 from manacore.loader.processed_reader import load_match_data
 from manacore.statistics.statistics_calculator import *
 
@@ -38,11 +40,14 @@ def process_and_save_all_outputs(base_path: str):
     
     print("Building card availability map...")
     mainboard_df = load_mainboard(processed_dir)
-    availability_map = build_card_availability_map(drafts_df, mainboard_df, cube_history_df)
+    availability_map = build_card_availability_map(drafts_df, mainboard_df, cube_history_df, decks_df)
     print("Card availability map built.")
     
     print("Calculating card mainboard rate per season...")
-    mainboard_rate_df = calculate_card_mainboard_rate_per_season(decks_df, drafts_df, availability_map)
+    # Cube change log from scripts/track_cube_changes.py: exact drafts per card where it exists.
+    cube_changes_file = os.path.join(base_path, "data", "raw", "cube_changes.csv")
+    cube_changes = pd.read_csv(cube_changes_file, dtype=str) if os.path.exists(cube_changes_file) else None
+    mainboard_rate_df = calculate_card_mainboard_rate_per_season(decks_df, drafts_df, availability_map, cube_changes)
     mainboard_rate_df = mainboard_rate_df.sort_values(['season_id', 'scryfallId']).reset_index(drop=True)
     print("Card mainboard rate calculated.")
     

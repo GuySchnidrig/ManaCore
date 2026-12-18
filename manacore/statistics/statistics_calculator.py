@@ -59,7 +59,7 @@ def load_drafts_with_timestamp(base_path: str) -> pd.DataFrame:
     return df
 
 
-def build_card_availability_map(drafts_df,mainboard_df, cube_history_df):
+def build_card_availability_map(drafts_df, mainboard_df, cube_history_df, decks_df=None):
     availability_map = {}
 
     # Group mainboard and history by season
@@ -77,9 +77,58 @@ def build_card_availability_map(drafts_df,mainboard_df, cube_history_df):
 
         availability_map[season] = all_cards
 
+    # The snapshots miss cards added mid-season. A card that was played in a
+    # season was in the cube that season, so add every played card.
+    if decks_df is not None:
+        for season, played in decks_df.groupby('season_id')['scryfallId']:
+            availability_map.setdefault(season, set()).update(played)
+
     return availability_map
 
-def calculate_card_mainboard_rate_per_season(decks_df: pd.DataFrame, drafts_df: pd.DataFrame, card_availability_map: dict) -> pd.DataFrame:
+def drafts_available_from_log(season_log: pd.DataFrame, draft_dates: dict, played: dict) -> dict:
+    """
+    Drafts each card was in the cube for, using the cube change log of one season.
+
+    season_log:  rows of data/raw/cube_changes.csv for the season
+    draft_dates: {draft_id: 'YYYY-MM-DD'} for the season's drafts
+    played:      {scryfallId: set of draft_ids it was played in}
+
+    Logged cards count from their add date until their removal date. A card
+    always counts as available in a draft where it was played (the physical
+    cube is sometimes updated before CubeCobra). Fallback for a played card
+    missing from the log entirely: it is taken to have left at the first cube
+    change after its last play.
+    """
+    from manacore.cardbase.cube_tracker import cube_from_log
+
+    season_ids = season_log['season_id'].unique()
+    available = {}
+    for draft_id, date in draft_dates.items():
+        for card in cube_from_log(season_log, season_ids[0], on_date=date):
+            available.setdefault(card, set()).add(draft_id)
+
+    first_draft = min(draft_dates.values())
+    change_dates = sorted(set(season_log.loc[season_log['date'] > first_draft, 'date']))
+    logged = set(season_log['scryfallId'])
+    for card, drafts in played.items():
+        if card not in logged:
+            last_play = max(draft_dates[d] for d in drafts)
+            left = next((c for c in change_dates if c > last_play), None)
+            available[card] = {d for d, date in draft_dates.items() if left is None or date < left}
+        available.setdefault(card, set()).update(drafts)
+    return available
+
+
+def calculate_card_mainboard_rate_per_season(decks_df: pd.DataFrame, drafts_df: pd.DataFrame,
+                                             card_availability_map: dict,
+                                             cube_changes: pd.DataFrame = None) -> pd.DataFrame:
+    """
+    Play rate per card and season: drafts it made a deck / drafts it was in the cube.
+
+    With cube_changes (data/raw/cube_changes.csv), seasons that have a log use
+    the exact drafts each card was in the cube for. Other seasons count every
+    draft of the season for every card in that season's cube.
+    """
     # Count how many drafts each card appeared in
     card_drafts = decks_df.groupby(['season_id', 'draft_id', 'scryfallId']).size().reset_index().drop(0, axis=1)
     drafts_per_season = drafts_df.groupby('season_id')['draft_id'].nunique().reset_index()
@@ -92,58 +141,67 @@ def calculate_card_mainboard_rate_per_season(decks_df: pd.DataFrame, drafts_df: 
     for season, total_row in drafts_per_season.iterrows():
         season_id = total_row['season_id']
         total_drafts = total_row['total_drafts_in_season']
-        # All cards available in this season
-        all_cards = card_availability_map.get(season_id, set())
         # Filter drafts_with_card for this season
         season_cards = drafts_with_card[drafts_with_card['season_id'] == season_id].set_index('scryfallId')
+        # All cards available in this season. The cube snapshots miss cards added
+        # mid-season; a card that was played was in the cube, so include those too.
+        all_cards = card_availability_map.get(season_id, set()) | set(season_cards.index)
+
+        # Exact availability per draft where the cube change log covers the season.
+        available, logged = None, set()
+        if cube_changes is not None and (cube_changes['season_id'] == season_id).any():
+            logged = set(cube_changes.loc[cube_changes['season_id'] == season_id, 'scryfallId'])
+            season_drafts = drafts_df[drafts_df['season_id'] == season_id]
+            draft_dates = dict(zip(season_drafts['draft_id'],
+                                   pd.to_datetime(season_drafts['timestamp']).dt.strftime('%Y-%m-%d')))
+            season_played = card_drafts[card_drafts['season_id'] == season_id]
+            played = season_played.groupby('scryfallId')['draft_id'].apply(set).to_dict()
+            available = drafts_available_from_log(
+                cube_changes[cube_changes['season_id'] == season_id], draft_dates, played)
+            all_cards = all_cards | set(available)
+
         for card in all_cards:
             drafts_count = 0
             if card in season_cards.index:
                 drafts_count = season_cards.loc[card, 'drafts_with_card']
-            mainboard_rate = drafts_count / total_drafts if total_drafts > 0 else 0
+            card_total = total_drafts
+            if available is not None:
+                # Logged cards count the drafts they were in the cube for (and are
+                # skipped if that is none, e.g. added after the last draft). Cards
+                # the log does not know about and that were never played keep the
+                # season total.
+                if card in available:
+                    card_total = len(available[card])
+                elif card in logged:
+                    continue
+                if card_total == 0:
+                    continue
+            mainboard_rate = drafts_count / card_total if card_total > 0 else 0
             results.append({
                 'season_id': season_id,
                 'scryfallId': card,
                 'drafts_with_card': drafts_count,
-                'total_drafts_in_season': total_drafts,
+                'total_drafts_in_season': card_total,
                 'mainboard_rate': mainboard_rate
             })
     
     # ===== ADD "SEASON-ALL" AGGREGATE =====
-    # Get valid seasons from drafts_df
-    valid_seasons = set(drafts_df['season_id'].unique())
-    
-    # Get all unique cards across all valid seasons
-    all_cards = set()
-    for season, cards in card_availability_map.items():
-        if season in valid_seasons:
-            all_cards.update(cards)
-    
-    # Total drafts across all seasons
-    total_drafts_all = drafts_df['draft_id'].nunique()
-    
-    # Count drafts with each card across all seasons
-    card_drafts_all = decks_df.groupby(['draft_id', 'scryfallId']).size().reset_index().drop(0, axis=1)
-    drafts_with_card_all = card_drafts_all.groupby('scryfallId')['draft_id'].nunique().reset_index()
-    drafts_with_card_all.rename(columns={'draft_id': 'drafts_with_card'}, inplace=True)
-    drafts_with_card_all_indexed = drafts_with_card_all.set_index('scryfallId')
-    
-    # Create Season-All rows
-    for card in all_cards:
-        drafts_count = 0
-        if card in drafts_with_card_all_indexed.index:
-            drafts_count = drafts_with_card_all_indexed.loc[card, 'drafts_with_card']
-        mainboard_rate = drafts_count / total_drafts_all if total_drafts_all > 0 else 0
-        results.append({
-            'season_id': 'Season-All',
-            'scryfallId': card,
-            'drafts_with_card': drafts_count,
-            'total_drafts_in_season': total_drafts_all,
-            'mainboard_rate': mainboard_rate
-        })
-    
-    df = pd.DataFrame(results)
-    return df[['season_id', 'scryfallId', 'drafts_with_card', 'total_drafts_in_season', 'mainboard_rate']]
+    # Sum over the seasons in which the card was in the cube only, so a card
+    # added in a later season is not counted as "not played" in drafts it
+    # could not have been picked in.
+    cols = ['season_id', 'scryfallId', 'drafts_with_card', 'total_drafts_in_season', 'mainboard_rate']
+    per_season = pd.DataFrame(results, columns=cols)
+    season_all = (
+        per_season.groupby('scryfallId', as_index=False)[['drafts_with_card', 'total_drafts_in_season']]
+        .sum()
+    )
+    season_all['season_id'] = 'Season-All'
+    season_all['mainboard_rate'] = (
+        season_all['drafts_with_card'] / season_all['total_drafts_in_season']
+    ).where(season_all['total_drafts_in_season'] > 0, 0)
+
+    df = pd.concat([per_season, season_all[cols]], ignore_index=True)
+    return df[cols]
 
 
 def calculate_card_match_winrate_per_season(matches_df, decks_df, card_availability_map, drafts_df):

@@ -34,16 +34,23 @@ def load_data(processed_dir: str):
 # -------------------------------------------------------------------
 
 def get_player_ratings(processed_dir: str, standings_df: pd.DataFrame):
+    """ELO each player had *before* each draft (no leakage from that draft's results).
+
+    matches_played counts matches within a draft, so the row with matches_played == 1
+    is the player's first match of that draft; elo - rating_change is the rating going in.
+    """
     elo_df = pd.read_csv(os.path.join(processed_dir, "elo_development.csv"))
-    player_elo = (
-        elo_df.sort_values("draft_id")
-        .groupby("player")
-        .tail(1)[["player", "elo"]]
-    )
-    player_elo.columns = ["player_name", "player_elo"]
+    first = elo_df[elo_df["matches_played"] == 1]
+    player_elo = pd.DataFrame({
+        "player_name": first["player"],
+        "draft_id": first["draft_id"],
+        "player_elo": first["elo"] - first["rating_change"],
+    })
+    if player_elo.duplicated(["player_name", "draft_id"]).any():
+        raise ValueError("elo_development.csv has several first matches for one player in one draft")
 
     print(
-        f"ELO range: {player_elo['player_elo'].min():.0f}–{player_elo['player_elo'].max():.0f}"
+        f"Pre-draft ELO range: {player_elo['player_elo'].min():.0f}–{player_elo['player_elo'].max():.0f}"
     )
     return player_elo
 
@@ -98,14 +105,18 @@ def prepare_data_for_r(processed_dir: str):
         columns={"deck_id": "deck_id_p2", "archetype": "archetype_p2", "deck_color_short": "color_p2"}
     )
 
-    # Add ELOs
+    # Add pre-draft ELOs
     data = data.merge(
-        player_elo, left_on="player1", right_on="player_name", how="left"
+        player_elo, left_on=["draft_id", "player1"], right_on=["draft_id", "player_name"], how="left"
     ).drop("player_name", axis=1).rename(columns={"player_elo": "player_elo_p1"})
 
     data = data.merge(
-        player_elo, left_on="player2", right_on="player_name", how="left"
+        player_elo, left_on=["draft_id", "player2"], right_on=["draft_id", "player_name"], how="left"
     ).drop("player_name", axis=1).rename(columns={"player_elo": "player_elo_p2"})
+
+    n_missing = data[["player_elo_p1", "player_elo_p2"]].isna().any(axis=1).sum()
+    if n_missing:
+        print(f"WARNING: {n_missing} matches without a pre-draft ELO")
 
     # Add card lists
     deck_cards = decks_df.groupby("deck_id")["scryfallId"].apply(list).reset_index()
@@ -135,6 +146,8 @@ def create_game_level_data_fast(matches_df):
     ])
 
     print(f"Building game-level rows from {len(valid)} matches...")
+    # Drawn games are left out: the model only knows win/loss.
+    print(f"  Dropping {int(valid['draws'].sum())} drawn games")
 
     for idx, m in valid.iterrows():
         if idx % 200 == 0:
@@ -224,7 +237,7 @@ def main():
     card_lookup.to_csv(card_lookup_outpath, index=False)
 
     print("\nDone! Now run:")
-    print(f'  python card_impact_analysis.py "D:\\MTG\\ManaCore\\data\\processed\\games_for_analysis.csv" output.csv 75')
+    print(f'  python card_impact_analysis.py "D:\\MTG\\ManaCore\\data\\processed\\games_for_analysis.csv" output.csv 6')
     print("=" * 80)
 
 

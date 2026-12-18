@@ -21,6 +21,7 @@ dependencies = [
     "joblib>=1.5.2",
     "great_tables>=0.20.0",
     "pandera>=0.37.1",
+    "scikit-learn>=1.9.1",
 ]
 
 [tool.setuptools.packages.find]

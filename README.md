@@ -30,11 +30,24 @@ uv run pytest                             # run tests
 | Seasons | `manacore/config/seasons.json` | Date range (`YYYYMMDD-YYYYMMDD`) and CubeCobra cube ID per season |
 | Elo settings | `manacore/elo/elo_config.json` | Starting Elo (1000) and K-factor (32) |
 | Elo before Season 4 | `data/raw/elo_history.csv` | Historic ratings, used as the starting point |
+| Cube changes | `data/raw/cube_changes.csv` | Written automatically (see below): when each card entered or left the current season's cube |
 | Card groups | `data/processed/card_categories.csv` | `Category, Card Name` (e.g. Fetchlands) for the group analysis |
 
 Fetched automatically: the cube list, card tags and change history from **CubeCobra**, and card data (names, colours) from **Scryfall**, only for cards that appear in the cube or in decks.
 
 Pushing a new zip to `data/raw/` on `main` triggers the whole chain in GitHub Actions: pipeline → card impact analysis → sync to ManaDash.
+
+### Cube changes during a season
+
+The cube owner sometimes swaps cards mid-season. The **Track Cube Changes** action reads the current season's CubeCobra changelog and writes every card added or removed, with its exact date, to `data/raw/cube_changes.csv`. It runs every Monday on its own.
+
+**Cube owner: to update right after changing the cube, go to GitHub → Actions → "ManaCore Track Cube Changes" → "Run workflow".** The dates are exact either way; running it by hand only makes the update show up sooner.
+
+The changelog is read through the request CubeCobra's own changelog page makes, not an official API, so it may break. If it does, the run fails ("Cube changelog unavailable", so GitHub sends an email), but first compares the current cube with the log and commits that instead: added cards are still dated exactly, removed cards get the date of the cube's last edit. Once the changelog works again, the next run replaces those dates with exact ones.
+
+Each season has its own cube on CubeCobra. At the start of a new season, add it with its `cube_id` to `manacore/config/seasons.json`; the action tracks whichever season today falls in.
+
+The history before tracking started was rebuilt once from each cube's CubeCobra changelog (`uv run python scripts/track_cube_changes.py --backfill`, Seasons 2–6; Season 1's changelog does not add up and is skipped). Rerunning it rebuilds every season's history from the changelog again.
 
 Every zip is validated before processing (valid scores, one match per player per round, a card drafted only once per draft, and more). Any problem stops the pipeline with a report of every failing row. See [docs/data-model.md](docs/data-model.md) for the data model and all rules.
 
@@ -51,25 +64,34 @@ The pipeline (`services/run_pipeline.py`) runs these steps in order. All outputs
 5. **Deck colours**: every colour with at least 4 cards in a deck (lands ignored) counts as a deck colour. Multicolour cards are split into their colours using Scryfall.
 6. **Statistics**, per season and for `Season-All`:
    - Match and game win rates by player, head-to-head, archetype, deck type, colour and colour pair.
-   - Per card: **mainboard rate** (drafts in which the card was played ÷ drafts in which it was in the cube), plus match and game win rate of decks playing it.
+   - Per card: **mainboard rate** (drafts in which the card was played ÷ drafts in which it was in the cube), plus match and game win rate of decks playing it. Seasons covered by the cube change log use the exact drafts each card was in the cube for; earlier seasons count every draft of the season. A played card always counts as in the cube for that draft.
    - Season ranking, most-played cards and power pieces per player.
 7. **Card names**: fills in readable card names. Cards from Universes Within sets use the name printed on the card, so names match CubeCobra.
 
 ### Card impact analysis
 
-Runs after the pipeline (`manacore/glm/`). For each card played in at least 17 games it fits logistic regressions on game results:
+Runs after the pipeline (`manacore/glm/`). For each card played in at least 6 decks (half a season of drafts; the cube is singleton, so at most one deck per draft) it fits logistic regressions on game results. Drawn games are left out.
 
 | Model | Formula | Controls for |
 | --- | --- | --- |
 | V0 | `win ~ has_card + elo_diff` | Player skill |
 | V1 | `… + archetype` | + own archetype |
-| V2 | `… + archetype + archetype_opponent` | + matchup |
+| V2 | `… + archetype + archetype_opponent` | + opponent's archetype (no matchup interaction) |
+
+`elo_diff` uses each player's Elo *before* the draft, so a draft's results never feed into its own control.
 
 Main outputs in `output.csv`:
 
 - **Odds ratio** (`v*_or`): above 1 means the card is associated with winning more.
 - **Win-rate lift** (`v*_win_rate_lift_pct`): change in win probability, in percentage points.
 - **p-values**, raw and FDR-corrected (Benjamini–Hochberg).
-- **`confidence`** (high/medium/low): based on the V2 corrected p-value, its standard error, and how stable the odds ratio is across V0–V2.
+- **`n_decks`** and **`n_games`**: how much evidence there is. Decks are the better measure: a deck plays about 9 games.
+- **Shrunk estimate** (`shrunk_*`): the V2 estimate pulled towards the card's group average (or the overall average if the card is in no group). Noisy cards are pulled hard, well-measured cards keep more of their own result (`shrinkage_weight`). This is the best single number for ranking cards. `shrunk_lift_pct` is in percentage points at a 50% baseline.
+- **Ridge** (`ridge_coef`, `ridge_or`, only in `output.csv`): a penalised logistic regression with all cards in one model, so each card is adjusted for the cards it is played with. A cross-check on the shrunk ranking.
 
-The same models run on card groups (e.g. "has any fetchland") in `output_group_analysis.csv`, and an archetype strength estimate goes to `output_archetype_strength_empirical.csv`.
+Card groups (e.g. Fetchlands) are analysed two ways:
+
+- `output_group_analysis.csv`: the V0–V2 models per group with "has any card of the group" as the input.
+- `output_group_joint.csv`: one model with all groups together, using the *number* of group cards in the deck, plus Elo, both archetypes and the deck's colour count. The effect is per extra card (`win_rate_lift_per_card_pct`). This is the more reliable of the two.
+
+An archetype strength estimate goes to `output_archetype_strength_empirical.csv`.

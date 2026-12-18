@@ -1,0 +1,55 @@
+name: ManaCore Track Cube Changes
+
+# Rebuilds the current season's cube changes in data/raw/cube_changes.csv from
+# its CubeCobra changelog (exact dates), so play rates count only the drafts a
+# card was actually in the cube for. If the changelog cannot be read, it
+# compares the current cube with the log instead, commits that, and the run
+# fails so GitHub sends an email.
+#
+# Runs weekly. Cube owner: to update right after changing the cube, open
+# GitHub -> Actions -> "ManaCore Track Cube Changes" -> "Run workflow".
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 1'  # Mondays 03:00 UTC
+
+concurrency:
+  group: manacore-push-main
+  cancel-in-progress: false
+
+jobs:
+  track-cube:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Check the cube for changes
+        run: uv run python scripts/track_cube_changes.py
+
+      - name: Commit the change log
+        # Also after a failed check: the fallback still logged what it found.
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          [ -f data/raw/cube_changes.csv ] && git add data/raw/cube_changes.csv
+          if git diff --cached --quiet; then
+            echo "No cube changes to commit."
+          else
+            git commit -m "Track cube changes [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi
