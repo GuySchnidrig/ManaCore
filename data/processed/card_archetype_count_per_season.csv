@@ -1813,6 +1813,7 @@ Season-5,045ce37b-86d2-4e56-84af-b6625b53d13c,Path to Exile,Aggro,3
 Season-5,045ce37b-86d2-4e56-84af-b6625b53d13c,Path to Exile,Combo,2
 Season-5,045ce37b-86d2-4e56-84af-b6625b53d13c,Path to Exile,Combo-Control,2
 Season-5,045ce37b-86d2-4e56-84af-b6625b53d13c,Path to Exile,Control,4
+Season-5,0463e989-ba32-4a46-a82f-e0d6daf3cd51,Sulfuric Vortex,Aggro,1
 Season-5,04fc99dc-bfbe-4567-b791-6b1db96471ec,Reanimate,Aggro,1
 Season-5,04fc99dc-bfbe-4567-b791-6b1db96471ec,Reanimate,Combo,5
 Season-5,04fc99dc-bfbe-4567-b791-6b1db96471ec,Reanimate,Control,4
@@ -1826,6 +1827,9 @@ Season-5,05690d52-06c4-40b1-8360-380418a83250,The Aetherspark,Aggro,1
 Season-5,05690d52-06c4-40b1-8360-380418a83250,The Aetherspark,Combo,1
 Season-5,05690d52-06c4-40b1-8360-380418a83250,The Aetherspark,Control,2
 Season-5,05690d52-06c4-40b1-8360-380418a83250,The Aetherspark,Control-Aggro (Midrange),1
+Season-5,05812009-d1b8-4775-8188-f05cfdb4feed,Worn Powerstone,Combo-Control,1
+Season-5,059164e1-894d-4586-9800-e60d6fbd6eb6,Shifting Woodland,Aggro,1
+Season-5,059164e1-894d-4586-9800-e60d6fbd6eb6,Shifting Woodland,Control-Aggro (Midrange),2
 Season-5,059e8447-6b1c-4651-a734-a8fea2cbf7b2,Bloodchief's Thirst,Aggro-Control (Tempo),1
 Season-5,059e8447-6b1c-4651-a734-a8fea2cbf7b2,Bloodchief's Thirst,Control,2
 Season-5,05bd329b-5707-42fc-af1c-084cc604e805,Imperial Recruiter,Aggro,2
@@ -1978,10 +1982,13 @@ Season-5,106f9629-b3aa-4703-82fb-c1e771bbce72,The Wandering Emperor,Control,6
 Season-5,107492bd-b32f-4692-917c-7771986b5bf7,Thespian's Stage,Combo,2
 Season-5,1103da9c-300c-406b-997d-9e5bb7cd02d6,"Lightning, Army of One",Aggro,5
 Season-5,1103da9c-300c-406b-997d-9e5bb7cd02d6,"Lightning, Army of One",Control,1
+Season-5,1132218d-56cd-441e-9006-df3c50344491,Joraga Treespeaker,Aggro,1
 Season-5,113f48b9-a972-4e2c-af95-05ab078e01f2,Tranquil Landscape,Combo,2
 Season-5,113f48b9-a972-4e2c-af95-05ab078e01f2,Tranquil Landscape,Combo-Control,1
 Season-5,113f48b9-a972-4e2c-af95-05ab078e01f2,Tranquil Landscape,Control,1
 Season-5,113f48b9-a972-4e2c-af95-05ab078e01f2,Tranquil Landscape,Control-Aggro (Midrange),2
+Season-5,1163fe84-c5d5-42c8-b7cd-d206a9b0bd3f,Tireless Provisioner,Aggro,1
+Season-5,1163fe84-c5d5-42c8-b7cd-d206a9b0bd3f,Tireless Provisioner,Control-Aggro (Midrange),3
 Season-5,117bb5db-4a1c-4704-b0b5-c67b45ac2f52,"Yuffie, Materia Hunter",Aggro,5
 Season-5,120be808-ff3b-4fca-96a1-4db6b9825856,Quantum Riddler,Aggro,1
 Season-5,120be808-ff3b-4fca-96a1-4db6b9825856,Quantum Riddler,Aggro-Control (Tempo),1
@@ -2006,6 +2013,8 @@ Season-5,1571b584-9007-45ee-a3c3-6c72f227fee2,Mystical Tutor,Control,2
 Season-5,15c34f32-49d9-4a0d-83b2-28172f54fdd1,Crop Rotation,Aggro-Combo,1
 Season-5,15c34f32-49d9-4a0d-83b2-28172f54fdd1,Crop Rotation,Combo,2
 Season-5,15c34f32-49d9-4a0d-83b2-28172f54fdd1,Crop Rotation,Control-Aggro (Midrange),1
+Season-5,15db4353-9c46-4fe4-b22e-0cf024aa9dfc,Grim Lavamancer,Aggro,1
+Season-5,15db4353-9c46-4fe4-b22e-0cf024aa9dfc,Grim Lavamancer,Aggro-Control (Tempo),1
 Season-5,15faa763-b897-4e86-b094-73f3236291a9,Verdant Catacombs,Aggro,2
 Season-5,15faa763-b897-4e86-b094-73f3236291a9,Verdant Catacombs,Aggro-Combo,1
 Season-5,15faa763-b897-4e86-b094-73f3236291a9,Verdant Catacombs,Aggro-Control (Tempo),1
@@ -2123,6 +2132,8 @@ Season-5,1daf4348-05c5-4c55-bcf2-c7bec7988bfc,Plateau,Combo,1
 Season-5,1dd64b1d-bcef-476c-bf0b-3ac7df7cbed3,"Nissa, Ascended Animist",Aggro,2
 Season-5,1dd64b1d-bcef-476c-bf0b-3ac7df7cbed3,"Nissa, Ascended Animist",Aggro-Combo,1
 Season-5,1dd64b1d-bcef-476c-bf0b-3ac7df7cbed3,"Nissa, Ascended Animist",Control-Aggro (Midrange),2
+Season-5,1e0c695d-62f9-4805-9e2f-7032e8464136,No More Lies,Combo,1
+Season-5,1e0c695d-62f9-4805-9e2f-7032e8464136,No More Lies,Combo-Control,1
 Season-5,1e2fee55-227b-4373-a3f7-b463f220033f,Tinker,Combo,6
 Season-5,1e2fee55-227b-4373-a3f7-b463f220033f,Tinker,Combo-Control,1
 Season-5,1e2fee55-227b-4373-a3f7-b463f220033f,Tinker,Control,1
@@ -2281,6 +2292,8 @@ Season-5,2c723fc9-d5c9-4126-a9a6-f80c247a4b6b,Baloth Prime,Aggro,1
 Season-5,2c723fc9-d5c9-4126-a9a6-f80c247a4b6b,Baloth Prime,Aggro-Combo,3
 Season-5,2c723fc9-d5c9-4126-a9a6-f80c247a4b6b,Baloth Prime,Combo,1
 Season-5,2c723fc9-d5c9-4126-a9a6-f80c247a4b6b,Baloth Prime,Control-Aggro (Midrange),2
+Season-5,2c76f7e0-37e7-4e87-93a3-a25ba0674645,"Gix, Yawgmoth Praetor",Aggro,1
+Season-5,2c76f7e0-37e7-4e87-93a3-a25ba0674645,"Gix, Yawgmoth Praetor",Control,1
 Season-5,2d9b12cc-f616-4b52-91eb-a430e70f9251,Wrath of God,Aggro,1
 Season-5,2d9b12cc-f616-4b52-91eb-a430e70f9251,Wrath of God,Combo-Control,1
 Season-5,2d9b12cc-f616-4b52-91eb-a430e70f9251,Wrath of God,Control,2
@@ -2344,6 +2357,7 @@ Season-5,32aa6e33-221f-414c-9b51-850d97a7e051,Galvanic Discharge,Aggro-Control (
 Season-5,32aa6e33-221f-414c-9b51-850d97a7e051,Galvanic Discharge,Combo,1
 Season-5,32aa6e33-221f-414c-9b51-850d97a7e051,Galvanic Discharge,Combo-Control,1
 Season-5,32aa6e33-221f-414c-9b51-850d97a7e051,Galvanic Discharge,Control,2
+Season-5,32e29c7d-ed4b-4eff-b3c2-d99e5b63ef8d,Sunfall,Control,1
 Season-5,33672990-4860-4aa6-ac1b-f9da66f5da59,Wurmcoil Engine,Combo,5
 Season-5,33672990-4860-4aa6-ac1b-f9da66f5da59,Wurmcoil Engine,Control,1
 Season-5,33672990-4860-4aa6-ac1b-f9da66f5da59,Wurmcoil Engine,Control-Aggro (Midrange),1
@@ -2424,6 +2438,7 @@ Season-5,400382a4-aea2-4827-b06a-1b0b3745908b,Noble Hierarch,Aggro,2
 Season-5,400382a4-aea2-4827-b06a-1b0b3745908b,Noble Hierarch,Aggro-Combo,1
 Season-5,400382a4-aea2-4827-b06a-1b0b3745908b,Noble Hierarch,Control,3
 Season-5,400382a4-aea2-4827-b06a-1b0b3745908b,Noble Hierarch,Control-Aggro (Midrange),5
+Season-5,4034e5ba-9974-43e3-bde7-8d9b4586c3a4,Once Upon a Time,Combo,1
 Season-5,416d2d51-8f29-4e95-b037-e8c32b081e6c,Mana Drain,Aggro-Control (Tempo),1
 Season-5,416d2d51-8f29-4e95-b037-e8c32b081e6c,Mana Drain,Combo,2
 Season-5,416d2d51-8f29-4e95-b037-e8c32b081e6c,Mana Drain,Combo-Control,1
@@ -2481,6 +2496,7 @@ Season-5,490eb213-9ae2-4b45-abec-6f1dfc83792a,Cori-Steel Cutter,Aggro-Combo,1
 Season-5,490eb213-9ae2-4b45-abec-6f1dfc83792a,Cori-Steel Cutter,Aggro-Control (Tempo),1
 Season-5,490eb213-9ae2-4b45-abec-6f1dfc83792a,Cori-Steel Cutter,Combo,2
 Season-5,490eb213-9ae2-4b45-abec-6f1dfc83792a,Cori-Steel Cutter,Control,3
+Season-5,492b368b-de32-45c1-8459-238aae54f9fc,Unmarked Grave,Combo,1
 Season-5,493a5ca7-5f90-4af4-b6db-43ae09a2f2c9,Dark Ritual,Aggro,1
 Season-5,493a5ca7-5f90-4af4-b6db-43ae09a2f2c9,Dark Ritual,Combo,4
 Season-5,493a5ca7-5f90-4af4-b6db-43ae09a2f2c9,Dark Ritual,Control,4
@@ -2517,6 +2533,8 @@ Season-5,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Combo,4
 Season-5,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Combo-Control,1
 Season-5,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Control,4
 Season-5,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Control-Aggro (Midrange),1
+Season-5,4bc61952-88ba-447a-835a-f1e9643fcd0d,Serum Visions,Combo-Control,1
+Season-5,4bc61952-88ba-447a-835a-f1e9643fcd0d,Serum Visions,Control,1
 Season-5,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Aggro,2
 Season-5,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Aggro-Control (Tempo),1
 Season-5,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Control-Aggro (Midrange),1
@@ -2593,6 +2611,8 @@ Season-5,54f449ff-4025-465e-9ec5-a5cf42c4c9d3,Xander's Lounge,Control,3
 Season-5,551c0a45-9515-4e51-84e5-79703832a661,Expedition Map,Aggro,1
 Season-5,551c0a45-9515-4e51-84e5-79703832a661,Expedition Map,Combo,3
 Season-5,551c0a45-9515-4e51-84e5-79703832a661,Expedition Map,Control,3
+Season-5,553fb946-2706-475b-89f9-e4355ec9ea2b,March of Otherworldly Light,Aggro,1
+Season-5,553fb946-2706-475b-89f9-e4355ec9ea2b,March of Otherworldly Light,Control,1
 Season-5,55707746-da6e-46e5-a5ca-7ac843fdc38e,"Phelia, Exuberant Shepherd",Aggro,4
 Season-5,55707746-da6e-46e5-a5ca-7ac843fdc38e,"Phelia, Exuberant Shepherd",Control,6
 Season-5,55a14f30-4ff9-4472-90a6-c3139f1c18e5,"Kaito, Bane of Nightmares",Aggro-Control (Tempo),2
@@ -2637,6 +2657,7 @@ Season-5,5ad36fb2-c44e-4085-ba0d-54277841ad3a,Lurrus of the Dream-Den,Control,2
 Season-5,5ad67b3c-cd5a-497b-8639-9b844e8d517a,Mind Twist,Combo,2
 Season-5,5ad67b3c-cd5a-497b-8639-9b844e8d517a,Mind Twist,Control,3
 Season-5,5ad67b3c-cd5a-497b-8639-9b844e8d517a,Mind Twist,Control-Aggro (Midrange),2
+Season-5,5ad86b17-3fed-418a-938c-c49adb409531,Abundant Harvest,Control,1
 Season-5,5b8ba842-c662-4686-bca3-93ddb7fa11a6,Mother of Runes,Aggro,6
 Season-5,5b8ba842-c662-4686-bca3-93ddb7fa11a6,Mother of Runes,Combo,1
 Season-5,5b8ba842-c662-4686-bca3-93ddb7fa11a6,Mother of Runes,Control,4
@@ -2649,6 +2670,7 @@ Season-5,5cb76266-ae50-4bbc-8f96-d98f309b02d3,"Teferi, Time Raveler",Control,6
 Season-5,5d10b752-d9cb-419d-a5c4-d4ee1acb655e,"Teferi, Hero of Dominaria",Combo,1
 Season-5,5d10b752-d9cb-419d-a5c4-d4ee1acb655e,"Teferi, Hero of Dominaria",Combo-Control,1
 Season-5,5d10b752-d9cb-419d-a5c4-d4ee1acb655e,"Teferi, Hero of Dominaria",Control,6
+Season-5,5d8690ec-fded-4801-8eaf-5e5fe3d444ec,"Cloud, Midgar Mercenary",Control,1
 Season-5,5da578b8-19e6-4068-9336-e7cd33c585f1,Retrofitter Foundry,Combo,7
 Season-5,5da578b8-19e6-4068-9336-e7cd33c585f1,Retrofitter Foundry,Control,2
 Season-5,5de097e5-e960-4404-a370-defe93ce892f,Oracle of Mul Daya,Aggro,1
@@ -2772,6 +2794,9 @@ Season-5,6aa5cc65-f8f1-4f6f-8b4e-2fedccbda684,"Rofellos, Llanowar Emissary",Cont
 Season-5,6ade6918-6d1d-448d-ab56-93996051e9a9,Sage of the Skies,Aggro-Combo,1
 Season-5,6ade6918-6d1d-448d-ab56-93996051e9a9,Sage of the Skies,Control,3
 Season-5,6ade6918-6d1d-448d-ab56-93996051e9a9,Sage of the Skies,Control-Aggro (Midrange),1
+Season-5,6bbf7394-9b17-45f8-a25b-d865e8452b2c,Steamcore Scholar,Aggro-Control (Tempo),1
+Season-5,6bbf7394-9b17-45f8-a25b-d865e8452b2c,Steamcore Scholar,Combo,1
+Season-5,6be9b1d5-9ab8-4adb-ba54-2c0117e842fa,Mox Opal,Control,1
 Season-5,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,Aggro,3
 Season-5,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,Aggro-Combo,1
 Season-5,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,Aggro-Control (Tempo),1
@@ -2781,6 +2806,7 @@ Season-5,6efb6a69-562c-4d95-858d-b067444cfd7e,Palantír of Orthanc,Aggro-Combo,1
 Season-5,6efb6a69-562c-4d95-858d-b067444cfd7e,Palantír of Orthanc,Combo,3
 Season-5,6efb6a69-562c-4d95-858d-b067444cfd7e,Palantír of Orthanc,Control,2
 Season-5,6efb6a69-562c-4d95-858d-b067444cfd7e,Palantír of Orthanc,Control-Aggro (Midrange),1
+Season-5,6f11029a-b24d-4248-834f-b852b56857f6,Biogenic Ooze,Aggro,1
 Season-5,6f26faca-f338-4ce5-a218-6a61d40fc50a,Tendrils of Agony,Combo,1
 Season-5,6f2cec5d-50ea-4d0f-8925-eba06222d015,"Shelinda, Yevon Acolyte",Aggro,1
 Season-5,6f2cec5d-50ea-4d0f-8925-eba06222d015,"Shelinda, Yevon Acolyte",Control-Aggro (Midrange),2
@@ -2813,6 +2839,9 @@ Season-5,73cc6df4-3564-4ace-bf8a-eac3e62d725a,Ursine Monstrosity,Control-Aggro (
 Season-5,748e6a61-9c1f-4225-9f04-e54002f63ac3,Savai Triome,Aggro,1
 Season-5,748e6a61-9c1f-4225-9f04-e54002f63ac3,Savai Triome,Combo-Control,2
 Season-5,748e6a61-9c1f-4225-9f04-e54002f63ac3,Savai Triome,Control,3
+Season-5,74b4c336-5d4c-4bc5-b82a-35084a6ad808,Spellseeker,Aggro-Control (Tempo),1
+Season-5,74b4c336-5d4c-4bc5-b82a-35084a6ad808,Spellseeker,Combo,1
+Season-5,74b4c336-5d4c-4bc5-b82a-35084a6ad808,Spellseeker,Control,1
 Season-5,74d29b3d-f588-431d-bf4e-f7215683ab39,Tangle Wire,Aggro,1
 Season-5,74d29b3d-f588-431d-bf4e-f7215683ab39,Tangle Wire,Aggro-Combo,3
 Season-5,74d29b3d-f588-431d-bf4e-f7215683ab39,Tangle Wire,Combo-Control,2
@@ -2821,6 +2850,7 @@ Season-5,758f95f8-bcb0-43ae-b474-56ebd855951e,Lion's Eye Diamond,Combo,2
 Season-5,758f95f8-bcb0-43ae-b474-56ebd855951e,Lion's Eye Diamond,Combo-Control,1
 Season-5,75fdce80-e338-4a50-bdc6-786511feaeef,Ziatora's Proving Ground,Aggro,3
 Season-5,75fdce80-e338-4a50-bdc6-786511feaeef,Ziatora's Proving Ground,Control,2
+Season-5,76ae81ea-13e3-4ab8-b956-4c7b139a5e9c,Corpse Dance,Combo,1
 Season-5,76c3cad2-1e25-4abe-878d-9194de6fcc27,Guide of Souls,Aggro,8
 Season-5,76c3cad2-1e25-4abe-878d-9194de6fcc27,Guide of Souls,Control,1
 Season-5,76c3cad2-1e25-4abe-878d-9194de6fcc27,Guide of Souls,Control-Aggro (Midrange),1
@@ -2871,6 +2901,7 @@ Season-5,7eb39e97-53c2-4df0-9fb3-a3d6a24ec41f,Avacyn's Pilgrim,Control-Aggro (Mi
 Season-5,7f7e780e-fbc5-4dc0-b5c7-efcb8645c7c6,Ertai Resurrected,Combo,1
 Season-5,7f7e780e-fbc5-4dc0-b5c7-efcb8645c7c6,Ertai Resurrected,Control,3
 Season-5,7f7e780e-fbc5-4dc0-b5c7-efcb8645c7c6,Ertai Resurrected,Control-Aggro (Midrange),1
+Season-5,7fbdba12-1369-41ae-b0e9-c405c0f0a2e5,"Syr Ginger, the Meal Ender",Control,1
 Season-5,80c72839-0fa6-4b5f-83b7-6553ebf09bef,"Otharri, Suns' Glory",Aggro,5
 Season-5,80c72839-0fa6-4b5f-83b7-6553ebf09bef,"Otharri, Suns' Glory",Combo-Control,1
 Season-5,80c72839-0fa6-4b5f-83b7-6553ebf09bef,"Otharri, Suns' Glory",Control,1
@@ -2893,6 +2924,8 @@ Season-5,866b7fd4-86e3-4b42-b1ea-33bad0db1f9f,Prismari Command,Control,3
 Season-5,8683a978-1bef-4b01-9361-56b1fc157d26,Courser of Kruphix,Aggro,1
 Season-5,8683a978-1bef-4b01-9361-56b1fc157d26,Courser of Kruphix,Aggro-Combo,3
 Season-5,8683a978-1bef-4b01-9361-56b1fc157d26,Courser of Kruphix,Control-Aggro (Midrange),2
+Season-5,86ecaedc-08f1-4de7-aae8-056df57940e0,Goblin Cratermaker,Aggro-Control (Tempo),1
+Season-5,86ecaedc-08f1-4de7-aae8-056df57940e0,Goblin Cratermaker,Combo,1
 Season-5,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,Aggro,3
 Season-5,8870ef0b-cb1f-463b-8509-fece4743d3d4,Ramunap Excavator,Aggro,2
 Season-5,8870ef0b-cb1f-463b-8509-fece4743d3d4,Ramunap Excavator,Aggro-Combo,3
@@ -2968,6 +3001,7 @@ Season-5,94c6fdd8-21e7-48ae-aa05-a3666b928c1a,Timetwister,Combo,2
 Season-5,94c6fdd8-21e7-48ae-aa05-a3666b928c1a,Timetwister,Combo-Control,4
 Season-5,94c6fdd8-21e7-48ae-aa05-a3666b928c1a,Timetwister,Control,3
 Season-5,94c6fdd8-21e7-48ae-aa05-a3666b928c1a,Timetwister,Control-Aggro (Midrange),1
+Season-5,9503a1e6-f0bf-44d0-a28b-56fbfcff1ff2,Guardian of Ghirapur,Control,2
 Season-5,952ba126-0915-47f0-9b6a-a0a6dcd22c6f,Moat,Control,2
 Season-5,95be2701-af7c-483e-8165-e8bd4b2774ed,Opposition,Combo,1
 Season-5,95be2701-af7c-483e-8165-e8bd4b2774ed,Opposition,Control,1
@@ -3221,6 +3255,9 @@ Season-5,be77b98a-dd79-477c-8ab2-7ebf5637a89e,Headliner Scarlett,Control,1
 Season-5,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Aggro,3
 Season-5,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Aggro-Combo,1
 Season-5,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Control-Aggro (Midrange),1
+Season-5,bf4b9a8a-b42a-46fb-b0d0-9cf800f63c8a,"Emry, Lurker of the Loch",Aggro-Control (Tempo),1
+Season-5,bf4b9a8a-b42a-46fb-b0d0-9cf800f63c8a,"Emry, Lurker of the Loch",Combo,1
+Season-5,bf4b9a8a-b42a-46fb-b0d0-9cf800f63c8a,"Emry, Lurker of the Loch",Control,1
 Season-5,bfa4e927-1d6f-4a64-9801-7d168a5ef3f6,Astrologian's Planisphere,Aggro-Control (Tempo),1
 Season-5,bfa4e927-1d6f-4a64-9801-7d168a5ef3f6,Astrologian's Planisphere,Combo,1
 Season-5,bfa4e927-1d6f-4a64-9801-7d168a5ef3f6,Astrologian's Planisphere,Combo-Control,1
@@ -3247,6 +3284,8 @@ Season-5,c3896705-bbd2-4ffb-a590-ee78e0eabdc5,Long Goodbye,Combo,3
 Season-5,c3896705-bbd2-4ffb-a590-ee78e0eabdc5,Long Goodbye,Combo-Control,2
 Season-5,c3896705-bbd2-4ffb-a590-ee78e0eabdc5,Long Goodbye,Control,1
 Season-5,c3896705-bbd2-4ffb-a590-ee78e0eabdc5,Long Goodbye,Control-Aggro (Midrange),1
+Season-5,c3b92caa-3401-4b11-9515-152f3e057c05,"Koma, World-Eater",Combo,1
+Season-5,c4fffacd-81c7-44b8-9b59-2c7210022c14,Augur of Autumn,Control-Aggro (Midrange),1
 Season-5,c565f8fe-acf7-40dd-8100-8f692d1e232c,Talon Gates of Madara,Aggro,1
 Season-5,c565f8fe-acf7-40dd-8100-8f692d1e232c,Talon Gates of Madara,Control,1
 Season-5,c565f8fe-acf7-40dd-8100-8f692d1e232c,Talon Gates of Madara,Control-Aggro (Midrange),1
@@ -3327,6 +3366,9 @@ Season-5,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Aggro,2
 Season-5,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Combo,1
 Season-5,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Control,6
 Season-5,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Control-Aggro (Midrange),1
+Season-5,d58d3545-043a-457a-8324-facc3c2363ec,Overlord of the Boilerbilges,Aggro-Control (Tempo),1
+Season-5,d58d3545-043a-457a-8324-facc3c2363ec,Overlord of the Boilerbilges,Combo,1
+Season-5,d5c782cc-c951-4c6f-a93f-774ae6c1c214,Shallow Grave,Combo,2
 Season-5,d67be074-cdd4-41d9-ac89-0a0456c4e4b2,"Sheoldred, the Apocalypse",Combo,5
 Season-5,d67be074-cdd4-41d9-ac89-0a0456c4e4b2,"Sheoldred, the Apocalypse",Combo-Control,2
 Season-5,d67be074-cdd4-41d9-ac89-0a0456c4e4b2,"Sheoldred, the Apocalypse",Control,4
@@ -3374,6 +3416,7 @@ Season-5,e20da6b5-1057-4a28-9e85-07de714e262f,"Wan Shi Tong, Librarian",Control,
 Season-5,e20da6b5-1057-4a28-9e85-07de714e262f,"Wan Shi Tong, Librarian",Control-Aggro (Midrange),1
 Season-5,e2312c49-1627-47ad-8113-78a999a97d8d,Contaminated Landscape,Combo,1
 Season-5,e2312c49-1627-47ad-8113-78a999a97d8d,Contaminated Landscape,Control,3
+Season-5,e419cd0b-2449-4cc5-9ead-b9e45e271700,"Phlage, Titan of Fire's Fury",Aggro,2
 Season-5,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,Aggro,4
 Season-5,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,Aggro-Combo,3
 Season-5,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,Control-Aggro (Midrange),3
@@ -3576,6 +3619,7 @@ Season-6,01006833-6007-4c16-9ebb-20d31c60a57a,Taiga,Aggro-Combo,2
 Season-6,01006833-6007-4c16-9ebb-20d31c60a57a,Taiga,Control,1
 Season-6,01794178-cf41-454c-ac37-1d8b18e42db2,Green Sun's Zenith,Aggro,1
 Season-6,01794178-cf41-454c-ac37-1d8b18e42db2,Green Sun's Zenith,Aggro-Combo,1
+Season-6,019b51b0-e5c6-4208-922b-7736686dddcd,Agatha's Soul Cauldron,Control-Aggro (Midrange),1
 Season-6,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,Aggro,2
 Season-6,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,Aggro-Combo,2
 Season-6,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,Combo-Control,1
@@ -3693,6 +3737,8 @@ Season-6,10158a5e-5a03-41ab-85d2-0907ccf32c9b,Dack Fayden,Combo-Control,1
 Season-6,1066a94a-8e4f-4d77-820b-7a77a18116f0,Wooded Foothills,Combo,2
 Season-6,1066a94a-8e4f-4d77-820b-7a77a18116f0,Wooded Foothills,Control,1
 Season-6,1066a94a-8e4f-4d77-820b-7a77a18116f0,Wooded Foothills,Control-Aggro (Midrange),1
+Season-6,106f9629-b3aa-4703-82fb-c1e771bbce72,The Wandering Emperor,Aggro,1
+Season-6,106f9629-b3aa-4703-82fb-c1e771bbce72,The Wandering Emperor,Combo-Control,1
 Season-6,107492bd-b32f-4692-917c-7771986b5bf7,Thespian's Stage,Combo,1
 Season-6,1103da9c-300c-406b-997d-9e5bb7cd02d6,"Lightning, Army of One",Aggro,2
 Season-6,1103da9c-300c-406b-997d-9e5bb7cd02d6,"Lightning, Army of One",Aggro-Combo,1
@@ -3776,6 +3822,8 @@ Season-6,1ac01fff-4de6-4783-9489-4127e25bc641,Prismatic Vista,Combo,1
 Season-6,1ac01fff-4de6-4783-9489-4127e25bc641,Prismatic Vista,Combo-Control,1
 Season-6,1af92296-455a-425e-9397-a96d09937767,Incinerate,Aggro,1
 Season-6,1af92296-455a-425e-9397-a96d09937767,Incinerate,Combo,1
+Season-6,1b0fe46d-08d6-48c3-be0d-650d8d3d66af,Ideas Unbound,Combo,1
+Season-6,1b0fe46d-08d6-48c3-be0d-650d8d3d66af,Ideas Unbound,Control,1
 Season-6,1b406cc5-75c9-430a-83a2-de0f2a8aeae6,"Mole Man, Moloid Master",Combo,2
 Season-6,1b406cc5-75c9-430a-83a2-de0f2a8aeae6,"Mole Man, Moloid Master",Control-Aggro (Midrange),1
 Season-6,1bd3fa8a-6c50-4f7f-9ae3-0810eec5e3db,Reprieve,Aggro,1
@@ -3880,6 +3928,7 @@ Season-6,2970683e-e69c-42cb-a067-34abd56fb42b,Elite Interceptor // Rejoinder,Agg
 Season-6,2970683e-e69c-42cb-a067-34abd56fb42b,Elite Interceptor // Rejoinder,Control,1
 Season-6,2a717b98-cdac-416d-bf6c-f6b6638e65d1,"Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar",Control,2
 Season-6,2ae6828e-ff19-45db-8b59-61616353491f,Deceptive Landscape,Control,1
+Season-6,2b20d3e1-62ef-44db-8109-a33d4fa3e7f1,Exploration,Combo,1
 Season-6,2b5315a4-6a78-456f-8d5a-fea9d62f3f0e,Strip Mine,Aggro,1
 Season-6,2b5315a4-6a78-456f-8d5a-fea9d62f3f0e,Strip Mine,Aggro-Combo,1
 Season-6,2b5315a4-6a78-456f-8d5a-fea9d62f3f0e,Strip Mine,Combo,1
@@ -3955,6 +4004,7 @@ Season-6,3462a3d0-5552-49fa-9eb7-100960c55891,"Oko, Thief of Crowns",Combo,1
 Season-6,3462a3d0-5552-49fa-9eb7-100960c55891,"Oko, Thief of Crowns",Control-Aggro (Midrange),1
 Season-6,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,Combo,3
 Season-6,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,Control-Aggro (Midrange),1
+Season-6,361c2f3b-f04e-446b-a683-9195e238daf0,Iron Man Armor,Control,1
 Season-6,367d5f8b-77ee-47f7-bc71-972d62c280a9,Beorn the Fierce,Aggro,1
 Season-6,367d5f8b-77ee-47f7-bc71-972d62c280a9,Beorn the Fierce,Combo,1
 Season-6,37478625-dd07-476d-bd9b-b2e0d71ac0d1,Abundant Countryside,Aggro-Control (Tempo),1
@@ -4071,6 +4121,8 @@ Season-6,4e4fb50c-a81f-44d3-93c5-fa9a0b37f617,"Omnath, Locus of Creation",Contro
 Season-6,4e76d04a-0038-4b5b-a026-3056ee940da9,Cloud of Faeries,Combo,1
 Season-6,4ecbca71-9a1d-44c5-b709-d6f565941d5e,Skycoach Conductor // All Aboard,Control-Aggro (Midrange),1
 Season-6,504a69eb-3c2d-4bb1-b117-252b15acf0c2,Mana Confluence,Control,2
+Season-6,50bc0f5b-7421-45b9-af85-86dd9821b7d8,Soulherder,Aggro-Control (Tempo),1
+Season-6,51eb9f05-9d5a-4196-9329-626ce4793c42,Vengevine,Control-Aggro (Midrange),1
 Season-6,52000066-a8cd-418f-98d2-30354b959b32,Turnabout,Control,1
 Season-6,5260f8ae-805b-4eae-badf-62de0f768867,Hedge Maze,Combo,1
 Season-6,5260f8ae-805b-4eae-badf-62de0f768867,Hedge Maze,Combo-Control,1
@@ -4138,6 +4190,7 @@ Season-6,61237530-ad49-469c-a952-67c92315708e,Jennifer Walters // The Sensationa
 Season-6,612b2e6e-fe8d-49ad-b845-6fa7fa59ffd1,Concealing Curtains // Revealing Eye,Combo,2
 Season-6,612b2e6e-fe8d-49ad-b845-6fa7fa59ffd1,Concealing Curtains // Revealing Eye,Control,1
 Season-6,6151b583-3aa7-4be8-9d05-d5e53f19c6c9,Fastbond,Combo,3
+Season-6,6171e136-1167-4329-acb2-6853d3a814e5,Goblin Welder,Combo,1
 Season-6,61a28870-cf78-4323-9d82-cee764067764,Lightning Greaves,Combo-Control,1
 Season-6,61a28870-cf78-4323-9d82-cee764067764,Lightning Greaves,Control-Aggro (Midrange),1
 Season-6,62b3f560-262b-4bc3-9aef-535fd7082c28,Vaultborn Tyrant,Aggro,2
@@ -4270,6 +4323,8 @@ Season-6,866b7fd4-86e3-4b42-b1ea-33bad0db1f9f,Prismari Command,Combo,3
 Season-6,8683a978-1bef-4b01-9361-56b1fc157d26,Courser of Kruphix,Combo,2
 Season-6,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,Aggro,2
 Season-6,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,Control-Aggro (Midrange),1
+Season-6,88bf1ebb-9d85-4b9b-a614-c7f965c0893d,Thought Scour,Aggro-Control (Tempo),1
+Season-6,88bf1ebb-9d85-4b9b-a614-c7f965c0893d,Thought Scour,Combo,1
 Season-6,88d36c32-d6f9-46e4-9cc8-08e6c0ff05d2,"Krang, Utrom Warlord",Combo,2
 Season-6,89af0f45-c11c-4f13-9950-b1489440ee5b,Chain Lightning,Aggro,1
 Season-6,89af0f45-c11c-4f13-9950-b1489440ee5b,Chain Lightning,Combo,1
@@ -4328,6 +4383,11 @@ Season-6,985453e7-997e-4d77-a338-cc0290791ebe,Finale of Devastation,Control-Aggr
 Season-6,995486ce-58bb-4753-a812-0ca73ef1a235,Gitaxian Probe,Combo,2
 Season-6,995486ce-58bb-4753-a812-0ca73ef1a235,Gitaxian Probe,Combo-Control,2
 Season-6,995486ce-58bb-4753-a812-0ca73ef1a235,Gitaxian Probe,Control,1
+Season-6,99e96b34-b1c4-4647-a38e-2cf1aedaaace,Tersa Lightshatter,Aggro,1
+Season-6,99e96b34-b1c4-4647-a38e-2cf1aedaaace,Tersa Lightshatter,Aggro-Combo,1
+Season-6,99e96b34-b1c4-4647-a38e-2cf1aedaaace,Tersa Lightshatter,Control-Aggro (Midrange),1
+Season-6,99fd1cd5-4740-4a0f-b773-3d3b66861d77,The Warring Triad,Combo,1
+Season-6,99fd1cd5-4740-4a0f-b773-3d3b66861d77,The Warring Triad,Control,1
 Season-6,99ff731b-8399-40c8-b539-ba6ba5783771,Wasteland,Aggro,2
 Season-6,99ff731b-8399-40c8-b539-ba6ba5783771,Wasteland,Aggro-Combo,1
 Season-6,99ff731b-8399-40c8-b539-ba6ba5783771,Wasteland,Combo,1
@@ -4369,6 +4429,7 @@ Season-6,a2c56479-4bee-4edb-80d7-4af010b7c793,Raffine's Tower,Control,2
 Season-6,a3bb2881-e8fb-4fba-a9f9-d93e6ca24378,"Laelia, the Blade Reforged",Aggro,4
 Season-6,a50d79fe-6d37-42f3-b7b0-0c3018282fa2,End-Raze Forerunners,Aggro,1
 Season-6,a50d79fe-6d37-42f3-b7b0-0c3018282fa2,End-Raze Forerunners,Control-Aggro (Midrange),1
+Season-6,a55c4d47-5252-40af-961d-c08bc688028a,Goblin Engineer,Aggro-Control (Tempo),1
 Season-6,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,"Bard, Heir of Girion",Aggro,1
 Season-6,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,Combo,1
 Season-6,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,Combo-Control,1
@@ -4409,6 +4470,7 @@ Season-6,b256ddc8-8b12-434c-a610-1a872e948f2f,White Plume Adventurer,Control,1
 Season-6,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Aggro,1
 Season-6,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Combo,1
 Season-6,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Control,1
+Season-6,b293d4cb-0920-46ef-bf4e-fc6a796df290,Sail into the West,Combo,1
 Season-6,b3da28c7-6e92-439d-a163-91682d4f11dc,Shattered Landscape,Aggro,1
 Season-6,b3da28c7-6e92-439d-a163-91682d4f11dc,Shattered Landscape,Control-Aggro (Midrange),1
 Season-6,b3dd3c7d-4685-4579-b483-14ddaaaddf5b,Scythecat Cub,Aggro,1
@@ -4436,6 +4498,7 @@ Season-6,b841bfa8-7c17-4df2-8466-780ab9a4a53a,Fabled Passage,Combo,1
 Season-6,b841bfa8-7c17-4df2-8466-780ab9a4a53a,Fabled Passage,Control,1
 Season-6,b8aa7126-5df3-42dd-b4a3-0d0ea59eeebd,Helping Hand,Control,1
 Season-6,b90331d4-74f0-43bf-8ed2-f8616d782859,Basalt Monolith,Combo,2
+Season-6,b9f71c3b-0840-475f-9c17-fdacbc7f3213,Vibrance,Aggro,1
 Season-6,ba934866-efd0-4126-b1ff-9c7e82b73bd6,Summon: Kujata,Aggro-Combo,1
 Season-6,ba934866-efd0-4126-b1ff-9c7e82b73bd6,Summon: Kujata,Combo,2
 Season-6,ba934866-efd0-4126-b1ff-9c7e82b73bd6,Summon: Kujata,Control,1
@@ -4464,6 +4527,7 @@ Season-6,be77b98a-dd79-477c-8ab2-7ebf5637a89e,Headliner Scarlett,Aggro,4
 Season-6,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Aggro,1
 Season-6,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Aggro-Combo,1
 Season-6,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Combo,1
+Season-6,c060c178-3c0e-493f-b6f0-ead5b1d6f191,Survival of the Fittest,Control-Aggro (Midrange),1
 Season-6,c17816e8-28b1-4295-a637-efb0e5c18873,Lush Portico,Aggro,1
 Season-6,c17816e8-28b1-4295-a637-efb0e5c18873,Lush Portico,Combo-Control,1
 Season-6,c1bd3bc0-77bd-40fe-b4f1-835a04cb6e41,Eagles of the North,Aggro,1
@@ -4523,8 +4587,10 @@ Season-6,cf3eb762-6c3f-4b11-a4f9-968f79370217,Mystic Confluence,Combo,1
 Season-6,cf3eb762-6c3f-4b11-a4f9-968f79370217,Mystic Confluence,Combo-Control,1
 Season-6,d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2,Twisted Landscape,Aggro-Combo,1
 Season-6,d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2,Twisted Landscape,Control-Aggro (Midrange),1
+Season-6,d2119f3f-27d2-4d43-a5ef-35c1b73d182a,"The Reaper, King No More",Control-Aggro (Midrange),1
 Season-6,d2124603-d20e-40eb-97f0-a66323397ac2,Bolas's Citadel,Aggro,1
 Season-6,d2124603-d20e-40eb-97f0-a66323397ac2,Bolas's Citadel,Combo,2
+Season-6,d21433ba-0a14-42bc-ad0b-a4ef823a3295,Monument to Endurance,Combo,2
 Season-6,d2507bc2-da17-4e46-b4c5-ba0080ce2c6f,Rishadan Port,Aggro,2
 Season-6,d2705b43-a94a-44c0-8740-82e0b296820c,Abhorrent Oculus,Combo,1
 Season-6,d2705b43-a94a-44c0-8740-82e0b296820c,Abhorrent Oculus,Combo-Control,1
@@ -4554,9 +4620,11 @@ Season-6,dcb79f39-5ef3-4ad6-9a43-04beb27d8480,Eladamri's Call,Combo-Control,1
 Season-6,dd16222e-349c-4a2b-a7c8-8eb35a8ab332,Static Prison,Aggro,1
 Season-6,dd16222e-349c-4a2b-a7c8-8eb35a8ab332,Static Prison,Aggro-Control (Tempo),1
 Season-6,dd16222e-349c-4a2b-a7c8-8eb35a8ab332,Static Prison,Combo-Control,1
+Season-6,dda6b4d0-1b60-46b0-b321-b9ffe15afff4,Sazh's Chocobo,Combo,1
 Season-6,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Aggro,3
 Season-6,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Aggro-Combo,1
 Season-6,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Combo,1
+Season-6,dea15b53-2940-40e7-8d48-8ec11341da83,Careful Study,Combo,3
 Season-6,df3784d4-80cd-4f78-afb3-d61f3bab5b2c,Zealous Conscripts,Aggro,3
 Season-6,df9d9075-2d1e-4848-b661-816d539e05eb,Emperor of Bones,Aggro-Combo,1
 Season-6,df9d9075-2d1e-4848-b661-816d539e05eb,Emperor of Bones,Combo,4
@@ -4631,6 +4699,7 @@ Season-6,f1e5cafb-b0e6-4ee5-8c58-6f8e5ef2b9da,Virtue of Persistence // Locthwain
 Season-6,f1e5cafb-b0e6-4ee5-8c58-6f8e5ef2b9da,Virtue of Persistence // Locthwain Scorn,Combo-Control,2
 Season-6,f1eb50a6-07e2-41de-b948-8075bba197ee,Game Over,Combo,1
 Season-6,f1eb50a6-07e2-41de-b948-8075bba197ee,Game Over,Control-Aggro (Midrange),1
+Season-6,f21b0fb7-91b6-403f-a81a-562665961276,Requiting Hex,Control,2
 Season-6,f33d3948-fe7b-4c3b-ab67-1022623fbb2b,"Toby, Beastie Befriender",Aggro,1
 Season-6,f3405184-dcda-4bb6-ade6-c2a87bc3296d,Sleight of Hand,Combo,3
 Season-6,f3405184-dcda-4bb6-ade6-c2a87bc3296d,Sleight of Hand,Combo-Control,1
@@ -4681,6 +4750,7 @@ Season-6,fe30c0ff-f74b-456a-a61e-3720d84d713f,Parallax Wave,Combo,1
 Season-6,fe30c0ff-f74b-456a-a61e-3720d84d713f,Parallax Wave,Combo-Control,1
 Season-6,fe30c0ff-f74b-456a-a61e-3720d84d713f,Parallax Wave,Control,1
 Season-6,fe964e7e-e2c5-4263-889d-0a531eb51442,Luminarch Aspirant,Aggro,5
+Season-6,ff37b863-f8c4-4584-8cc2-ac0e096e583f,Bazaar of Baghdad,Combo,2
 Season-6,ff590af2-2d6c-4f16-a9b8-1a6dab6e9ad5,Echo of Eons,Combo,3
 Season-6,ff84ea71-e477-44f7-a3f8-77fef708efeb,Thieving Skydiver,Combo-Control,2
 Season-All,0020c31b-002a-4121-bc61-2c2c16e9afc8,Ornery Tumblewagg,Aggro,1
@@ -4733,6 +4803,7 @@ Season-All,01978fe5-00a9-4add-ae2a-b4c2572ffb9a,Vendilion Clique,Combo,4
 Season-All,01978fe5-00a9-4add-ae2a-b4c2572ffb9a,Vendilion Clique,Combo-Control,1
 Season-All,01978fe5-00a9-4add-ae2a-b4c2572ffb9a,Vendilion Clique,Control,2
 Season-All,01978fe5-00a9-4add-ae2a-b4c2572ffb9a,Vendilion Clique,Control-Aggro (Midrange),1
+Season-All,019b51b0-e5c6-4208-922b-7736686dddcd,Agatha's Soul Cauldron,Control-Aggro (Midrange),1
 Season-All,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,Aggro,6
 Season-All,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,Aggro-Combo,8
 Season-All,01c6f877-6b00-4d57-8a88-36cd3b16edbc,Llanowar Elves,Combo,1
@@ -4785,7 +4856,7 @@ Season-All,045ce37b-86d2-4e56-84af-b6625b53d13c,Path to Exile,Aggro,10
 Season-All,045ce37b-86d2-4e56-84af-b6625b53d13c,Path to Exile,Combo,2
 Season-All,045ce37b-86d2-4e56-84af-b6625b53d13c,Path to Exile,Combo-Control,4
 Season-All,045ce37b-86d2-4e56-84af-b6625b53d13c,Path to Exile,Control,10
-Season-All,0463e989-ba32-4a46-a82f-e0d6daf3cd51,Sulfuric Vortex,Aggro,3
+Season-All,0463e989-ba32-4a46-a82f-e0d6daf3cd51,Sulfuric Vortex,Aggro,4
 Season-All,04fc99dc-bfbe-4567-b791-6b1db96471ec,Reanimate,Aggro,1
 Season-All,04fc99dc-bfbe-4567-b791-6b1db96471ec,Reanimate,Aggro-Control (Tempo),1
 Season-All,04fc99dc-bfbe-4567-b791-6b1db96471ec,Reanimate,Combo,16
@@ -4801,8 +4872,11 @@ Season-All,05690d52-06c4-40b1-8360-380418a83250,The Aetherspark,Aggro,1
 Season-All,05690d52-06c4-40b1-8360-380418a83250,The Aetherspark,Combo,1
 Season-All,05690d52-06c4-40b1-8360-380418a83250,The Aetherspark,Control,3
 Season-All,05690d52-06c4-40b1-8360-380418a83250,The Aetherspark,Control-Aggro (Midrange),1
+Season-All,05812009-d1b8-4775-8188-f05cfdb4feed,Worn Powerstone,Combo-Control,1
+Season-All,059164e1-894d-4586-9800-e60d6fbd6eb6,Shifting Woodland,Aggro,1
 Season-All,059164e1-894d-4586-9800-e60d6fbd6eb6,Shifting Woodland,Aggro-Combo,2
 Season-All,059164e1-894d-4586-9800-e60d6fbd6eb6,Shifting Woodland,Combo-Control,2
+Season-All,059164e1-894d-4586-9800-e60d6fbd6eb6,Shifting Woodland,Control-Aggro (Midrange),2
 Season-All,0596155d-8f83-40ca-be31-9a0df1ced65e,Wall of Omens,Aggro,1
 Season-All,0596155d-8f83-40ca-be31-9a0df1ced65e,Wall of Omens,Control,3
 Season-All,059e8447-6b1c-4651-a734-a8fea2cbf7b2,Bloodchief's Thirst,Aggro-Control (Tempo),1
@@ -5018,8 +5092,8 @@ Season-All,1066a94a-8e4f-4d77-820b-7a77a18116f0,Wooded Foothills,Combo,4
 Season-All,1066a94a-8e4f-4d77-820b-7a77a18116f0,Wooded Foothills,Combo-Control,2
 Season-All,1066a94a-8e4f-4d77-820b-7a77a18116f0,Wooded Foothills,Control,5
 Season-All,1066a94a-8e4f-4d77-820b-7a77a18116f0,Wooded Foothills,Control-Aggro (Midrange),4
-Season-All,106f9629-b3aa-4703-82fb-c1e771bbce72,The Wandering Emperor,Aggro,4
-Season-All,106f9629-b3aa-4703-82fb-c1e771bbce72,The Wandering Emperor,Combo-Control,1
+Season-All,106f9629-b3aa-4703-82fb-c1e771bbce72,The Wandering Emperor,Aggro,5
+Season-All,106f9629-b3aa-4703-82fb-c1e771bbce72,The Wandering Emperor,Combo-Control,2
 Season-All,106f9629-b3aa-4703-82fb-c1e771bbce72,The Wandering Emperor,Control,8
 Season-All,106f9629-b3aa-4703-82fb-c1e771bbce72,The Wandering Emperor,Control-Aggro (Midrange),1
 Season-All,107492bd-b32f-4692-917c-7771986b5bf7,Thespian's Stage,Combo,7
@@ -5029,6 +5103,7 @@ Season-All,1103da9c-300c-406b-997d-9e5bb7cd02d6,"Lightning, Army of One",Aggro,7
 Season-All,1103da9c-300c-406b-997d-9e5bb7cd02d6,"Lightning, Army of One",Aggro-Combo,1
 Season-All,1103da9c-300c-406b-997d-9e5bb7cd02d6,"Lightning, Army of One",Aggro-Control (Tempo),1
 Season-All,1103da9c-300c-406b-997d-9e5bb7cd02d6,"Lightning, Army of One",Control,1
+Season-All,1132218d-56cd-441e-9006-df3c50344491,Joraga Treespeaker,Aggro,1
 Season-All,1132218d-56cd-441e-9006-df3c50344491,Joraga Treespeaker,Aggro-Combo,2
 Season-All,1132218d-56cd-441e-9006-df3c50344491,Joraga Treespeaker,Aggro-Control (Tempo),2
 Season-All,1132218d-56cd-441e-9006-df3c50344491,Joraga Treespeaker,Combo,1
@@ -5039,11 +5114,11 @@ Season-All,113f48b9-a972-4e2c-af95-05ab078e01f2,Tranquil Landscape,Combo,4
 Season-All,113f48b9-a972-4e2c-af95-05ab078e01f2,Tranquil Landscape,Combo-Control,1
 Season-All,113f48b9-a972-4e2c-af95-05ab078e01f2,Tranquil Landscape,Control,2
 Season-All,113f48b9-a972-4e2c-af95-05ab078e01f2,Tranquil Landscape,Control-Aggro (Midrange),2
-Season-All,1163fe84-c5d5-42c8-b7cd-d206a9b0bd3f,Tireless Provisioner,Aggro,2
+Season-All,1163fe84-c5d5-42c8-b7cd-d206a9b0bd3f,Tireless Provisioner,Aggro,3
 Season-All,1163fe84-c5d5-42c8-b7cd-d206a9b0bd3f,Tireless Provisioner,Combo,1
 Season-All,1163fe84-c5d5-42c8-b7cd-d206a9b0bd3f,Tireless Provisioner,Combo-Control,2
 Season-All,1163fe84-c5d5-42c8-b7cd-d206a9b0bd3f,Tireless Provisioner,Control,1
-Season-All,1163fe84-c5d5-42c8-b7cd-d206a9b0bd3f,Tireless Provisioner,Control-Aggro (Midrange),1
+Season-All,1163fe84-c5d5-42c8-b7cd-d206a9b0bd3f,Tireless Provisioner,Control-Aggro (Midrange),4
 Season-All,117bb5db-4a1c-4704-b0b5-c67b45ac2f52,"Yuffie, Materia Hunter",Aggro,5
 Season-All,120be808-ff3b-4fca-96a1-4db6b9825856,Quantum Riddler,Aggro,1
 Season-All,120be808-ff3b-4fca-96a1-4db6b9825856,Quantum Riddler,Aggro-Control (Tempo),1
@@ -5082,7 +5157,8 @@ Season-All,15c34f32-49d9-4a0d-83b2-28172f54fdd1,Crop Rotation,Aggro-Combo,2
 Season-All,15c34f32-49d9-4a0d-83b2-28172f54fdd1,Crop Rotation,Combo,5
 Season-All,15c34f32-49d9-4a0d-83b2-28172f54fdd1,Crop Rotation,Combo-Control,2
 Season-All,15c34f32-49d9-4a0d-83b2-28172f54fdd1,Crop Rotation,Control-Aggro (Midrange),2
-Season-All,15db4353-9c46-4fe4-b22e-0cf024aa9dfc,Grim Lavamancer,Aggro,3
+Season-All,15db4353-9c46-4fe4-b22e-0cf024aa9dfc,Grim Lavamancer,Aggro,4
+Season-All,15db4353-9c46-4fe4-b22e-0cf024aa9dfc,Grim Lavamancer,Aggro-Control (Tempo),1
 Season-All,15db4353-9c46-4fe4-b22e-0cf024aa9dfc,Grim Lavamancer,Combo-Control,1
 Season-All,15db4353-9c46-4fe4-b22e-0cf024aa9dfc,Grim Lavamancer,Control,1
 Season-All,15faa763-b897-4e86-b094-73f3236291a9,Verdant Catacombs,Aggro,2
@@ -5228,6 +5304,8 @@ Season-All,1af92296-455a-425e-9397-a96d09937767,Incinerate,Aggro-Control (Tempo)
 Season-All,1af92296-455a-425e-9397-a96d09937767,Incinerate,Combo,2
 Season-All,1af92296-455a-425e-9397-a96d09937767,Incinerate,Combo-Control,1
 Season-All,1af92296-455a-425e-9397-a96d09937767,Incinerate,Control,2
+Season-All,1b0fe46d-08d6-48c3-be0d-650d8d3d66af,Ideas Unbound,Combo,1
+Season-All,1b0fe46d-08d6-48c3-be0d-650d8d3d66af,Ideas Unbound,Control,1
 Season-All,1b406cc5-75c9-430a-83a2-de0f2a8aeae6,"Mole Man, Moloid Master",Combo,2
 Season-All,1b406cc5-75c9-430a-83a2-de0f2a8aeae6,"Mole Man, Moloid Master",Control-Aggro (Midrange),1
 Season-All,1b6ef5f5-4058-4f89-a573-9e2da87a9f2e,Steel Seraph,Aggro,1
@@ -5266,6 +5344,8 @@ Season-All,1dd64b1d-bcef-476c-bf0b-3ac7df7cbed3,"Nissa, Ascended Animist",Aggro,
 Season-All,1dd64b1d-bcef-476c-bf0b-3ac7df7cbed3,"Nissa, Ascended Animist",Aggro-Combo,5
 Season-All,1dd64b1d-bcef-476c-bf0b-3ac7df7cbed3,"Nissa, Ascended Animist",Control-Aggro (Midrange),3
 Season-All,1e0c695d-62f9-4805-9e2f-7032e8464136,No More Lies,Aggro-Control (Tempo),1
+Season-All,1e0c695d-62f9-4805-9e2f-7032e8464136,No More Lies,Combo,1
+Season-All,1e0c695d-62f9-4805-9e2f-7032e8464136,No More Lies,Combo-Control,1
 Season-All,1e0c695d-62f9-4805-9e2f-7032e8464136,No More Lies,Control,3
 Season-All,1e14e677-9bfa-4bcc-9772-8e7758d7538a,Sea Gate Stormcaller,Combo,2
 Season-All,1e14e677-9bfa-4bcc-9772-8e7758d7538a,Sea Gate Stormcaller,Control,1
@@ -5473,7 +5553,7 @@ Season-All,2aef4608-5ba8-4636-b5e7-cac57c5c0608,Windfall,Control,1
 Season-All,2aef4608-5ba8-4636-b5e7-cac57c5c0608,Windfall,Control-Aggro (Midrange),1
 Season-All,2b20d3e1-62ef-44db-8109-a33d4fa3e7f1,Exploration,Aggro,1
 Season-All,2b20d3e1-62ef-44db-8109-a33d4fa3e7f1,Exploration,Aggro-Combo,3
-Season-All,2b20d3e1-62ef-44db-8109-a33d4fa3e7f1,Exploration,Combo,2
+Season-All,2b20d3e1-62ef-44db-8109-a33d4fa3e7f1,Exploration,Combo,3
 Season-All,2b20d3e1-62ef-44db-8109-a33d4fa3e7f1,Exploration,Combo-Control,1
 Season-All,2b20d3e1-62ef-44db-8109-a33d4fa3e7f1,Exploration,Control-Aggro (Midrange),2
 Season-All,2b5315a4-6a78-456f-8d5a-fea9d62f3f0e,Strip Mine,Aggro,8
@@ -5526,6 +5606,8 @@ Season-All,2c723fc9-d5c9-4126-a9a6-f80c247a4b6b,Baloth Prime,Aggro,1
 Season-All,2c723fc9-d5c9-4126-a9a6-f80c247a4b6b,Baloth Prime,Aggro-Combo,4
 Season-All,2c723fc9-d5c9-4126-a9a6-f80c247a4b6b,Baloth Prime,Combo,2
 Season-All,2c723fc9-d5c9-4126-a9a6-f80c247a4b6b,Baloth Prime,Control-Aggro (Midrange),2
+Season-All,2c76f7e0-37e7-4e87-93a3-a25ba0674645,"Gix, Yawgmoth Praetor",Aggro,1
+Season-All,2c76f7e0-37e7-4e87-93a3-a25ba0674645,"Gix, Yawgmoth Praetor",Control,1
 Season-All,2d9b12cc-f616-4b52-91eb-a430e70f9251,Wrath of God,Aggro,1
 Season-All,2d9b12cc-f616-4b52-91eb-a430e70f9251,Wrath of God,Combo-Control,2
 Season-All,2d9b12cc-f616-4b52-91eb-a430e70f9251,Wrath of God,Control,4
@@ -5623,7 +5705,7 @@ Season-All,32aa6e33-221f-414c-9b51-850d97a7e051,Galvanic Discharge,Combo-Control
 Season-All,32aa6e33-221f-414c-9b51-850d97a7e051,Galvanic Discharge,Control,3
 Season-All,32ddd5ac-57ed-4e78-8932-a65980191f6e,"Ultron, Artificial Malevolence",Aggro,1
 Season-All,32e29c7d-ed4b-4eff-b3c2-d99e5b63ef8d,Sunfall,Aggro-Control (Tempo),2
-Season-All,32e29c7d-ed4b-4eff-b3c2-d99e5b63ef8d,Sunfall,Control,1
+Season-All,32e29c7d-ed4b-4eff-b3c2-d99e5b63ef8d,Sunfall,Control,2
 Season-All,32e670da-7563-4f6a-a7db-4c126a440eb8,Erode,Aggro,2
 Season-All,32e670da-7563-4f6a-a7db-4c126a440eb8,Erode,Combo,1
 Season-All,32e670da-7563-4f6a-a7db-4c126a440eb8,Erode,Control,1
@@ -5666,6 +5748,7 @@ Season-All,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,Aggro-Control (T
 Season-All,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,Combo,8
 Season-All,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,Control,6
 Season-All,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,Control-Aggro (Midrange),2
+Season-All,361c2f3b-f04e-446b-a683-9195e238daf0,Iron Man Armor,Control,1
 Season-All,367d5f8b-77ee-47f7-bc71-972d62c280a9,Beorn the Fierce,Aggro,1
 Season-All,367d5f8b-77ee-47f7-bc71-972d62c280a9,Beorn the Fierce,Combo,1
 Season-All,37478625-dd07-476d-bd9b-b2e0d71ac0d1,Abundant Countryside,Aggro-Control (Tempo),1
@@ -5774,6 +5857,7 @@ Season-All,400382a4-aea2-4827-b06a-1b0b3745908b,Noble Hierarch,Combo,2
 Season-All,400382a4-aea2-4827-b06a-1b0b3745908b,Noble Hierarch,Combo-Control,2
 Season-All,400382a4-aea2-4827-b06a-1b0b3745908b,Noble Hierarch,Control,6
 Season-All,400382a4-aea2-4827-b06a-1b0b3745908b,Noble Hierarch,Control-Aggro (Midrange),5
+Season-All,4034e5ba-9974-43e3-bde7-8d9b4586c3a4,Once Upon a Time,Combo,1
 Season-All,40f0ecf7-f49e-46ff-aa5b-9ff5361b72c5,Genemorph Imago,Combo,1
 Season-All,40f0ecf7-f49e-46ff-aa5b-9ff5361b72c5,Genemorph Imago,Control-Aggro (Midrange),1
 Season-All,415ff6a5-61ef-4b37-ae08-e44476300d4a,Fire Magic,Aggro,1
@@ -5863,7 +5947,7 @@ Season-All,490eb213-9ae2-4b45-abec-6f1dfc83792a,Cori-Steel Cutter,Aggro-Combo,1
 Season-All,490eb213-9ae2-4b45-abec-6f1dfc83792a,Cori-Steel Cutter,Aggro-Control (Tempo),2
 Season-All,490eb213-9ae2-4b45-abec-6f1dfc83792a,Cori-Steel Cutter,Combo,2
 Season-All,490eb213-9ae2-4b45-abec-6f1dfc83792a,Cori-Steel Cutter,Control,5
-Season-All,492b368b-de32-45c1-8459-238aae54f9fc,Unmarked Grave,Combo,8
+Season-All,492b368b-de32-45c1-8459-238aae54f9fc,Unmarked Grave,Combo,9
 Season-All,493a5ca7-5f90-4af4-b6db-43ae09a2f2c9,Dark Ritual,Aggro,2
 Season-All,493a5ca7-5f90-4af4-b6db-43ae09a2f2c9,Dark Ritual,Combo,12
 Season-All,493a5ca7-5f90-4af4-b6db-43ae09a2f2c9,Dark Ritual,Control,7
@@ -5914,6 +5998,8 @@ Season-All,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Combo,10
 Season-All,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Combo-Control,5
 Season-All,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Control,8
 Season-All,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Control-Aggro (Midrange),2
+Season-All,4bc61952-88ba-447a-835a-f1e9643fcd0d,Serum Visions,Combo-Control,1
+Season-All,4bc61952-88ba-447a-835a-f1e9643fcd0d,Serum Visions,Control,1
 Season-All,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Aggro,7
 Season-All,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Aggro-Control (Tempo),1
 Season-All,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Combo,1
@@ -5967,7 +6053,9 @@ Season-All,504a69eb-3c2d-4bb1-b117-252b15acf0c2,Mana Confluence,Combo,4
 Season-All,504a69eb-3c2d-4bb1-b117-252b15acf0c2,Mana Confluence,Combo-Control,3
 Season-All,504a69eb-3c2d-4bb1-b117-252b15acf0c2,Mana Confluence,Control,11
 Season-All,504a69eb-3c2d-4bb1-b117-252b15acf0c2,Mana Confluence,Control-Aggro (Midrange),1
+Season-All,50bc0f5b-7421-45b9-af85-86dd9821b7d8,Soulherder,Aggro-Control (Tempo),1
 Season-All,50bc0f5b-7421-45b9-af85-86dd9821b7d8,Soulherder,Control,7
+Season-All,51eb9f05-9d5a-4196-9329-626ce4793c42,Vengevine,Control-Aggro (Midrange),1
 Season-All,52000066-a8cd-418f-98d2-30354b959b32,Turnabout,Control,1
 Season-All,522aa72b-2b8c-484c-872b-f082101cee35,Get Lost,Aggro,7
 Season-All,522aa72b-2b8c-484c-872b-f082101cee35,Get Lost,Aggro-Control (Tempo),1
@@ -6022,8 +6110,8 @@ Season-All,551c0a45-9515-4e51-84e5-79703832a661,Expedition Map,Aggro,1
 Season-All,551c0a45-9515-4e51-84e5-79703832a661,Expedition Map,Combo,7
 Season-All,551c0a45-9515-4e51-84e5-79703832a661,Expedition Map,Combo-Control,3
 Season-All,551c0a45-9515-4e51-84e5-79703832a661,Expedition Map,Control,3
-Season-All,553fb946-2706-475b-89f9-e4355ec9ea2b,March of Otherworldly Light,Aggro,3
-Season-All,553fb946-2706-475b-89f9-e4355ec9ea2b,March of Otherworldly Light,Control,3
+Season-All,553fb946-2706-475b-89f9-e4355ec9ea2b,March of Otherworldly Light,Aggro,4
+Season-All,553fb946-2706-475b-89f9-e4355ec9ea2b,March of Otherworldly Light,Control,4
 Season-All,553fb946-2706-475b-89f9-e4355ec9ea2b,March of Otherworldly Light,Control-Aggro (Midrange),1
 Season-All,55707746-da6e-46e5-a5ca-7ac843fdc38e,"Phelia, Exuberant Shepherd",Aggro,12
 Season-All,55707746-da6e-46e5-a5ca-7ac843fdc38e,"Phelia, Exuberant Shepherd",Aggro-Control (Tempo),1
@@ -6087,6 +6175,7 @@ Season-All,5ad36fb2-c44e-4085-ba0d-54277841ad3a,Lurrus of the Dream-Den,Control,
 Season-All,5ad67b3c-cd5a-497b-8639-9b844e8d517a,Mind Twist,Combo,5
 Season-All,5ad67b3c-cd5a-497b-8639-9b844e8d517a,Mind Twist,Control,6
 Season-All,5ad67b3c-cd5a-497b-8639-9b844e8d517a,Mind Twist,Control-Aggro (Midrange),4
+Season-All,5ad86b17-3fed-418a-938c-c49adb409531,Abundant Harvest,Control,1
 Season-All,5b8ba842-c662-4686-bca3-93ddb7fa11a6,Mother of Runes,Aggro,13
 Season-All,5b8ba842-c662-4686-bca3-93ddb7fa11a6,Mother of Runes,Aggro-Control (Tempo),1
 Season-All,5b8ba842-c662-4686-bca3-93ddb7fa11a6,Mother of Runes,Combo,1
@@ -6108,6 +6197,7 @@ Season-All,5d10b752-d9cb-419d-a5c4-d4ee1acb655e,"Teferi, Hero of Dominaria",Aggr
 Season-All,5d10b752-d9cb-419d-a5c4-d4ee1acb655e,"Teferi, Hero of Dominaria",Combo,3
 Season-All,5d10b752-d9cb-419d-a5c4-d4ee1acb655e,"Teferi, Hero of Dominaria",Combo-Control,1
 Season-All,5d10b752-d9cb-419d-a5c4-d4ee1acb655e,"Teferi, Hero of Dominaria",Control,12
+Season-All,5d8690ec-fded-4801-8eaf-5e5fe3d444ec,"Cloud, Midgar Mercenary",Control,1
 Season-All,5da578b8-19e6-4068-9336-e7cd33c585f1,Retrofitter Foundry,Aggro-Control (Tempo),2
 Season-All,5da578b8-19e6-4068-9336-e7cd33c585f1,Retrofitter Foundry,Combo,11
 Season-All,5da578b8-19e6-4068-9336-e7cd33c585f1,Retrofitter Foundry,Control,5
@@ -6159,7 +6249,7 @@ Season-All,6151b583-3aa7-4be8-9d05-d5e53f19c6c9,Fastbond,Combo,8
 Season-All,6151b583-3aa7-4be8-9d05-d5e53f19c6c9,Fastbond,Combo-Control,2
 Season-All,6151b583-3aa7-4be8-9d05-d5e53f19c6c9,Fastbond,Control,2
 Season-All,6151b583-3aa7-4be8-9d05-d5e53f19c6c9,Fastbond,Control-Aggro (Midrange),5
-Season-All,6171e136-1167-4329-acb2-6853d3a814e5,Goblin Welder,Combo,3
+Season-All,6171e136-1167-4329-acb2-6853d3a814e5,Goblin Welder,Combo,4
 Season-All,61a28870-cf78-4323-9d82-cee764067764,Lightning Greaves,Combo,2
 Season-All,61a28870-cf78-4323-9d82-cee764067764,Lightning Greaves,Combo-Control,2
 Season-All,61a28870-cf78-4323-9d82-cee764067764,Lightning Greaves,Control-Aggro (Midrange),4
@@ -6288,13 +6378,13 @@ Season-All,6aa5cc65-f8f1-4f6f-8b4e-2fedccbda684,"Rofellos, Llanowar Emissary",Co
 Season-All,6ade6918-6d1d-448d-ab56-93996051e9a9,Sage of the Skies,Aggro-Combo,1
 Season-All,6ade6918-6d1d-448d-ab56-93996051e9a9,Sage of the Skies,Control,4
 Season-All,6ade6918-6d1d-448d-ab56-93996051e9a9,Sage of the Skies,Control-Aggro (Midrange),1
-Season-All,6bbf7394-9b17-45f8-a25b-d865e8452b2c,Steamcore Scholar,Aggro-Control (Tempo),2
-Season-All,6bbf7394-9b17-45f8-a25b-d865e8452b2c,Steamcore Scholar,Combo,2
+Season-All,6bbf7394-9b17-45f8-a25b-d865e8452b2c,Steamcore Scholar,Aggro-Control (Tempo),3
+Season-All,6bbf7394-9b17-45f8-a25b-d865e8452b2c,Steamcore Scholar,Combo,3
 Season-All,6bbf7394-9b17-45f8-a25b-d865e8452b2c,Steamcore Scholar,Control,5
 Season-All,6bcafc2e-cef6-412d-8c5d-1658c3337292,Overlord of the Mistmoors,Aggro,2
 Season-All,6bcafc2e-cef6-412d-8c5d-1658c3337292,Overlord of the Mistmoors,Aggro-Control (Tempo),1
 Season-All,6be9b1d5-9ab8-4adb-ba54-2c0117e842fa,Mox Opal,Combo,6
-Season-All,6be9b1d5-9ab8-4adb-ba54-2c0117e842fa,Mox Opal,Control,2
+Season-All,6be9b1d5-9ab8-4adb-ba54-2c0117e842fa,Mox Opal,Control,3
 Season-All,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,Aggro,6
 Season-All,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,Aggro-Combo,1
 Season-All,6cc73d16-5ed7-4104-91f6-0997a2080e2e,Embereth Shieldbreaker // Battle Display,Aggro-Control (Tempo),1
@@ -6308,7 +6398,7 @@ Season-All,6efb6a69-562c-4d95-858d-b067444cfd7e,Palantír of Orthanc,Aggro-Combo
 Season-All,6efb6a69-562c-4d95-858d-b067444cfd7e,Palantír of Orthanc,Combo,7
 Season-All,6efb6a69-562c-4d95-858d-b067444cfd7e,Palantír of Orthanc,Control,3
 Season-All,6efb6a69-562c-4d95-858d-b067444cfd7e,Palantír of Orthanc,Control-Aggro (Midrange),1
-Season-All,6f11029a-b24d-4248-834f-b852b56857f6,Biogenic Ooze,Aggro,2
+Season-All,6f11029a-b24d-4248-834f-b852b56857f6,Biogenic Ooze,Aggro,3
 Season-All,6f11029a-b24d-4248-834f-b852b56857f6,Biogenic Ooze,Aggro-Combo,2
 Season-All,6f11029a-b24d-4248-834f-b852b56857f6,Biogenic Ooze,Control-Aggro (Midrange),4
 Season-All,6f26faca-f338-4ce5-a218-6a61d40fc50a,Tendrils of Agony,Combo,4
@@ -6367,7 +6457,9 @@ Season-All,748e6a61-9c1f-4225-9f04-e54002f63ac3,Savai Triome,Aggro-Control (Temp
 Season-All,748e6a61-9c1f-4225-9f04-e54002f63ac3,Savai Triome,Combo,1
 Season-All,748e6a61-9c1f-4225-9f04-e54002f63ac3,Savai Triome,Combo-Control,3
 Season-All,748e6a61-9c1f-4225-9f04-e54002f63ac3,Savai Triome,Control,5
-Season-All,74b4c336-5d4c-4bc5-b82a-35084a6ad808,Spellseeker,Combo,4
+Season-All,74b4c336-5d4c-4bc5-b82a-35084a6ad808,Spellseeker,Aggro-Control (Tempo),1
+Season-All,74b4c336-5d4c-4bc5-b82a-35084a6ad808,Spellseeker,Combo,5
+Season-All,74b4c336-5d4c-4bc5-b82a-35084a6ad808,Spellseeker,Control,1
 Season-All,74d29b3d-f588-431d-bf4e-f7215683ab39,Tangle Wire,Aggro,4
 Season-All,74d29b3d-f588-431d-bf4e-f7215683ab39,Tangle Wire,Aggro-Combo,5
 Season-All,74d29b3d-f588-431d-bf4e-f7215683ab39,Tangle Wire,Combo,3
@@ -6383,7 +6475,7 @@ Season-All,75fdce80-e338-4a50-bdc6-786511feaeef,Ziatora's Proving Ground,Combo,4
 Season-All,75fdce80-e338-4a50-bdc6-786511feaeef,Ziatora's Proving Ground,Combo-Control,1
 Season-All,75fdce80-e338-4a50-bdc6-786511feaeef,Ziatora's Proving Ground,Control,3
 Season-All,75fdce80-e338-4a50-bdc6-786511feaeef,Ziatora's Proving Ground,Control-Aggro (Midrange),3
-Season-All,76ae81ea-13e3-4ab8-b956-4c7b139a5e9c,Corpse Dance,Combo,1
+Season-All,76ae81ea-13e3-4ab8-b956-4c7b139a5e9c,Corpse Dance,Combo,2
 Season-All,76c3cad2-1e25-4abe-878d-9194de6fcc27,Guide of Souls,Aggro,12
 Season-All,76c3cad2-1e25-4abe-878d-9194de6fcc27,Guide of Souls,Control,2
 Season-All,76c3cad2-1e25-4abe-878d-9194de6fcc27,Guide of Souls,Control-Aggro (Midrange),2
@@ -6457,6 +6549,7 @@ Season-All,7eb39e97-53c2-4df0-9fb3-a3d6a24ec41f,Avacyn's Pilgrim,Control-Aggro (
 Season-All,7f7e780e-fbc5-4dc0-b5c7-efcb8645c7c6,Ertai Resurrected,Combo,3
 Season-All,7f7e780e-fbc5-4dc0-b5c7-efcb8645c7c6,Ertai Resurrected,Control,5
 Season-All,7f7e780e-fbc5-4dc0-b5c7-efcb8645c7c6,Ertai Resurrected,Control-Aggro (Midrange),1
+Season-All,7fbdba12-1369-41ae-b0e9-c405c0f0a2e5,"Syr Ginger, the Meal Ender",Control,1
 Season-All,80c72839-0fa6-4b5f-83b7-6553ebf09bef,"Otharri, Suns' Glory",Aggro,12
 Season-All,80c72839-0fa6-4b5f-83b7-6553ebf09bef,"Otharri, Suns' Glory",Aggro-Combo,1
 Season-All,80c72839-0fa6-4b5f-83b7-6553ebf09bef,"Otharri, Suns' Glory",Combo,1
@@ -6498,6 +6591,8 @@ Season-All,8683a978-1bef-4b01-9361-56b1fc157d26,Courser of Kruphix,Combo-Control
 Season-All,8683a978-1bef-4b01-9361-56b1fc157d26,Courser of Kruphix,Control,1
 Season-All,8683a978-1bef-4b01-9361-56b1fc157d26,Courser of Kruphix,Control-Aggro (Midrange),3
 Season-All,86ecaedc-08f1-4de7-aae8-056df57940e0,Goblin Cratermaker,Aggro,4
+Season-All,86ecaedc-08f1-4de7-aae8-056df57940e0,Goblin Cratermaker,Aggro-Control (Tempo),1
+Season-All,86ecaedc-08f1-4de7-aae8-056df57940e0,Goblin Cratermaker,Combo,1
 Season-All,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,Aggro,7
 Season-All,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,Aggro-Combo,1
 Season-All,87cc2855-6b14-44dd-a398-7dc2bbae081f,Kaldra Compleat,Combo-Control,1
@@ -6511,6 +6606,8 @@ Season-All,8870ef0b-cb1f-463b-8509-fece4743d3d4,Ramunap Excavator,Combo,4
 Season-All,8870ef0b-cb1f-463b-8509-fece4743d3d4,Ramunap Excavator,Combo-Control,1
 Season-All,8870ef0b-cb1f-463b-8509-fece4743d3d4,Ramunap Excavator,Control,1
 Season-All,8870ef0b-cb1f-463b-8509-fece4743d3d4,Ramunap Excavator,Control-Aggro (Midrange),3
+Season-All,88bf1ebb-9d85-4b9b-a614-c7f965c0893d,Thought Scour,Aggro-Control (Tempo),1
+Season-All,88bf1ebb-9d85-4b9b-a614-c7f965c0893d,Thought Scour,Combo,1
 Season-All,88d36c32-d6f9-46e4-9cc8-08e6c0ff05d2,"Krang, Utrom Warlord",Combo,2
 Season-All,89175ce1-0746-4ba1-970e-617d134b0527,"Gau, Feral Youth",Aggro,4
 Season-All,89175ce1-0746-4ba1-970e-617d134b0527,"Gau, Feral Youth",Aggro-Combo,1
@@ -6625,7 +6722,7 @@ Season-All,94c6fdd8-21e7-48ae-aa05-a3666b928c1a,Timetwister,Control,4
 Season-All,94c6fdd8-21e7-48ae-aa05-a3666b928c1a,Timetwister,Control-Aggro (Midrange),1
 Season-All,9503a1e6-f0bf-44d0-a28b-56fbfcff1ff2,Guardian of Ghirapur,Aggro-Control (Tempo),1
 Season-All,9503a1e6-f0bf-44d0-a28b-56fbfcff1ff2,Guardian of Ghirapur,Combo-Control,1
-Season-All,9503a1e6-f0bf-44d0-a28b-56fbfcff1ff2,Guardian of Ghirapur,Control,2
+Season-All,9503a1e6-f0bf-44d0-a28b-56fbfcff1ff2,Guardian of Ghirapur,Control,4
 Season-All,9503a1e6-f0bf-44d0-a28b-56fbfcff1ff2,Guardian of Ghirapur,Control-Aggro (Midrange),1
 Season-All,952ba126-0915-47f0-9b6a-a0a6dcd22c6f,Moat,Control,2
 Season-All,95be2701-af7c-483e-8165-e8bd4b2774ed,Opposition,Combo,1
@@ -6690,6 +6787,11 @@ Season-All,995486ce-58bb-4753-a812-0ca73ef1a235,Gitaxian Probe,Combo,10
 Season-All,995486ce-58bb-4753-a812-0ca73ef1a235,Gitaxian Probe,Combo-Control,3
 Season-All,995486ce-58bb-4753-a812-0ca73ef1a235,Gitaxian Probe,Control,9
 Season-All,995486ce-58bb-4753-a812-0ca73ef1a235,Gitaxian Probe,Control-Aggro (Midrange),1
+Season-All,99e96b34-b1c4-4647-a38e-2cf1aedaaace,Tersa Lightshatter,Aggro,1
+Season-All,99e96b34-b1c4-4647-a38e-2cf1aedaaace,Tersa Lightshatter,Aggro-Combo,1
+Season-All,99e96b34-b1c4-4647-a38e-2cf1aedaaace,Tersa Lightshatter,Control-Aggro (Midrange),1
+Season-All,99fd1cd5-4740-4a0f-b773-3d3b66861d77,The Warring Triad,Combo,1
+Season-All,99fd1cd5-4740-4a0f-b773-3d3b66861d77,The Warring Triad,Control,1
 Season-All,99ff731b-8399-40c8-b539-ba6ba5783771,Wasteland,Aggro,6
 Season-All,99ff731b-8399-40c8-b539-ba6ba5783771,Wasteland,Aggro-Combo,4
 Season-All,99ff731b-8399-40c8-b539-ba6ba5783771,Wasteland,Aggro-Control (Tempo),1
@@ -6787,6 +6889,7 @@ Season-All,a50d79fe-6d37-42f3-b7b0-0c3018282fa2,End-Raze Forerunners,Aggro,2
 Season-All,a50d79fe-6d37-42f3-b7b0-0c3018282fa2,End-Raze Forerunners,Aggro-Combo,8
 Season-All,a50d79fe-6d37-42f3-b7b0-0c3018282fa2,End-Raze Forerunners,Combo-Control,1
 Season-All,a50d79fe-6d37-42f3-b7b0-0c3018282fa2,End-Raze Forerunners,Control-Aggro (Midrange),2
+Season-All,a55c4d47-5252-40af-961d-c08bc688028a,Goblin Engineer,Aggro-Control (Tempo),1
 Season-All,a55c4d47-5252-40af-961d-c08bc688028a,Goblin Engineer,Combo,3
 Season-All,a5bf2146-0843-4e1b-ad07-29e3dc0e842f,"Bard, Heir of Girion",Aggro,1
 Season-All,a6539e26-b63b-4725-9407-caaf451de084,Troll of Khazad-dûm,Aggro,1
@@ -6877,6 +6980,7 @@ Season-All,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Aggro,3
 Season-All,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Aggro-Combo,2
 Season-All,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Combo,5
 Season-All,b277752b-430a-4f09-8a98-b72f813dd52e,Bountiful Landscape,Control,2
+Season-All,b293d4cb-0920-46ef-bf4e-fc6a796df290,Sail into the West,Combo,1
 Season-All,b2996f07-9dbc-444f-aaae-710866da2b4b,Scions of the Ur-Spider,Control,1
 Season-All,b2996f07-9dbc-444f-aaae-710866da2b4b,Scions of the Ur-Spider,Control-Aggro (Midrange),1
 Season-All,b34bf7fd-9fe3-43e2-8cfe-7ce7cff08afe,Stonecoil Serpent,Aggro,2
@@ -6951,6 +7055,7 @@ Season-All,b8aa7126-5df3-42dd-b4a3-0d0ea59eeebd,Helping Hand,Aggro,2
 Season-All,b8aa7126-5df3-42dd-b4a3-0d0ea59eeebd,Helping Hand,Control,5
 Season-All,b90331d4-74f0-43bf-8ed2-f8616d782859,Basalt Monolith,Combo,7
 Season-All,b90331d4-74f0-43bf-8ed2-f8616d782859,Basalt Monolith,Control,2
+Season-All,b9f71c3b-0840-475f-9c17-fdacbc7f3213,Vibrance,Aggro,1
 Season-All,ba934866-efd0-4126-b1ff-9c7e82b73bd6,Summon: Kujata,Aggro-Combo,1
 Season-All,ba934866-efd0-4126-b1ff-9c7e82b73bd6,Summon: Kujata,Combo,2
 Season-All,ba934866-efd0-4126-b1ff-9c7e82b73bd6,Summon: Kujata,Control,1
@@ -7005,12 +7110,14 @@ Season-All,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Combo,1
 Season-All,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Combo-Control,1
 Season-All,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Control,1
 Season-All,bf220c06-3cce-4bdd-aa58-83940c223e9c,Commercial District,Control-Aggro (Midrange),2
-Season-All,bf4b9a8a-b42a-46fb-b0d0-9cf800f63c8a,"Emry, Lurker of the Loch",Combo,5
-Season-All,bf4b9a8a-b42a-46fb-b0d0-9cf800f63c8a,"Emry, Lurker of the Loch",Control,2
+Season-All,bf4b9a8a-b42a-46fb-b0d0-9cf800f63c8a,"Emry, Lurker of the Loch",Aggro-Control (Tempo),1
+Season-All,bf4b9a8a-b42a-46fb-b0d0-9cf800f63c8a,"Emry, Lurker of the Loch",Combo,6
+Season-All,bf4b9a8a-b42a-46fb-b0d0-9cf800f63c8a,"Emry, Lurker of the Loch",Control,3
 Season-All,bfa4e927-1d6f-4a64-9801-7d168a5ef3f6,Astrologian's Planisphere,Aggro-Control (Tempo),1
 Season-All,bfa4e927-1d6f-4a64-9801-7d168a5ef3f6,Astrologian's Planisphere,Combo,1
 Season-All,bfa4e927-1d6f-4a64-9801-7d168a5ef3f6,Astrologian's Planisphere,Combo-Control,1
 Season-All,bfa4e927-1d6f-4a64-9801-7d168a5ef3f6,Astrologian's Planisphere,Control,4
+Season-All,c060c178-3c0e-493f-b6f0-ead5b1d6f191,Survival of the Fittest,Control-Aggro (Midrange),1
 Season-All,c14098d6-28ae-492f-8ffc-7d115d83ce6a,Summon: Good King Mog XII,Aggro,1
 Season-All,c14098d6-28ae-492f-8ffc-7d115d83ce6a,Summon: Good King Mog XII,Aggro-Control (Tempo),1
 Season-All,c14098d6-28ae-492f-8ffc-7d115d83ce6a,Summon: Good King Mog XII,Control,1
@@ -7045,12 +7152,13 @@ Season-All,c3896705-bbd2-4ffb-a590-ee78e0eabdc5,Long Goodbye,Combo,9
 Season-All,c3896705-bbd2-4ffb-a590-ee78e0eabdc5,Long Goodbye,Combo-Control,2
 Season-All,c3896705-bbd2-4ffb-a590-ee78e0eabdc5,Long Goodbye,Control,3
 Season-All,c3896705-bbd2-4ffb-a590-ee78e0eabdc5,Long Goodbye,Control-Aggro (Midrange),1
+Season-All,c3b92caa-3401-4b11-9515-152f3e057c05,"Koma, World-Eater",Combo,1
 Season-All,c3b92caa-3401-4b11-9515-152f3e057c05,"Koma, World-Eater",Control,1
 Season-All,c3b92caa-3401-4b11-9515-152f3e057c05,"Koma, World-Eater",Control-Aggro (Midrange),1
 Season-All,c4fffacd-81c7-44b8-9b59-2c7210022c14,Augur of Autumn,Aggro,1
 Season-All,c4fffacd-81c7-44b8-9b59-2c7210022c14,Augur of Autumn,Combo-Control,3
 Season-All,c4fffacd-81c7-44b8-9b59-2c7210022c14,Augur of Autumn,Control,1
-Season-All,c4fffacd-81c7-44b8-9b59-2c7210022c14,Augur of Autumn,Control-Aggro (Midrange),2
+Season-All,c4fffacd-81c7-44b8-9b59-2c7210022c14,Augur of Autumn,Control-Aggro (Midrange),3
 Season-All,c565f8fe-acf7-40dd-8100-8f692d1e232c,Talon Gates of Madara,Aggro,1
 Season-All,c565f8fe-acf7-40dd-8100-8f692d1e232c,Talon Gates of Madara,Control,1
 Season-All,c565f8fe-acf7-40dd-8100-8f692d1e232c,Talon Gates of Madara,Control-Aggro (Midrange),1
@@ -7150,8 +7258,10 @@ Season-All,d13a898e-6a97-4fd9-980e-3bfd8d755386,Tarfire,Aggro,5
 Season-All,d13a898e-6a97-4fd9-980e-3bfd8d755386,Tarfire,Aggro-Combo,1
 Season-All,d13a898e-6a97-4fd9-980e-3bfd8d755386,Tarfire,Aggro-Control (Tempo),1
 Season-All,d13a898e-6a97-4fd9-980e-3bfd8d755386,Tarfire,Control,2
+Season-All,d2119f3f-27d2-4d43-a5ef-35c1b73d182a,"The Reaper, King No More",Control-Aggro (Midrange),1
 Season-All,d2124603-d20e-40eb-97f0-a66323397ac2,Bolas's Citadel,Aggro,1
 Season-All,d2124603-d20e-40eb-97f0-a66323397ac2,Bolas's Citadel,Combo,6
+Season-All,d21433ba-0a14-42bc-ad0b-a4ef823a3295,Monument to Endurance,Combo,2
 Season-All,d2507bc2-da17-4e46-b4c5-ba0080ce2c6f,Rishadan Port,Aggro,8
 Season-All,d2507bc2-da17-4e46-b4c5-ba0080ce2c6f,Rishadan Port,Aggro-Combo,1
 Season-All,d2507bc2-da17-4e46-b4c5-ba0080ce2c6f,Rishadan Port,Combo-Control,1
@@ -7188,9 +7298,10 @@ Season-All,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Combo-Control,1
 Season-All,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Control,7
 Season-All,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Control-Aggro (Midrange),3
 Season-All,d58d3545-043a-457a-8324-facc3c2363ec,Overlord of the Boilerbilges,Aggro,1
-Season-All,d58d3545-043a-457a-8324-facc3c2363ec,Overlord of the Boilerbilges,Combo,1
+Season-All,d58d3545-043a-457a-8324-facc3c2363ec,Overlord of the Boilerbilges,Aggro-Control (Tempo),1
+Season-All,d58d3545-043a-457a-8324-facc3c2363ec,Overlord of the Boilerbilges,Combo,2
 Season-All,d58d3545-043a-457a-8324-facc3c2363ec,Overlord of the Boilerbilges,Control-Aggro (Midrange),1
-Season-All,d5c782cc-c951-4c6f-a93f-774ae6c1c214,Shallow Grave,Combo,6
+Season-All,d5c782cc-c951-4c6f-a93f-774ae6c1c214,Shallow Grave,Combo,8
 Season-All,d67be074-cdd4-41d9-ac89-0a0456c4e4b2,"Sheoldred, the Apocalypse",Aggro,1
 Season-All,d67be074-cdd4-41d9-ac89-0a0456c4e4b2,"Sheoldred, the Apocalypse",Combo,11
 Season-All,d67be074-cdd4-41d9-ac89-0a0456c4e4b2,"Sheoldred, the Apocalypse",Combo-Control,6
@@ -7233,11 +7344,13 @@ Season-All,dd16222e-349c-4a2b-a7c8-8eb35a8ab332,Static Prison,Aggro-Control (Tem
 Season-All,dd16222e-349c-4a2b-a7c8-8eb35a8ab332,Static Prison,Combo-Control,1
 Season-All,dd16222e-349c-4a2b-a7c8-8eb35a8ab332,Static Prison,Control,4
 Season-All,dd16222e-349c-4a2b-a7c8-8eb35a8ab332,Static Prison,Control-Aggro (Midrange),1
+Season-All,dda6b4d0-1b60-46b0-b321-b9ffe15afff4,Sazh's Chocobo,Combo,1
 Season-All,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Aggro,6
 Season-All,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Aggro-Combo,7
 Season-All,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Combo,3
 Season-All,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Control,1
 Season-All,de0e01e4-e143-47fd-8565-7b48219bb546,Goldvein Hydra,Control-Aggro (Midrange),5
+Season-All,dea15b53-2940-40e7-8d48-8ec11341da83,Careful Study,Combo,3
 Season-All,df3784d4-80cd-4f78-afb3-d61f3bab5b2c,Zealous Conscripts,Aggro,16
 Season-All,df3784d4-80cd-4f78-afb3-d61f3bab5b2c,Zealous Conscripts,Aggro-Combo,3
 Season-All,df3784d4-80cd-4f78-afb3-d61f3bab5b2c,Zealous Conscripts,Combo-Control,2
@@ -7264,7 +7377,7 @@ Season-All,e2312c49-1627-47ad-8113-78a999a97d8d,Contaminated Landscape,Combo,5
 Season-All,e2312c49-1627-47ad-8113-78a999a97d8d,Contaminated Landscape,Combo-Control,1
 Season-All,e2312c49-1627-47ad-8113-78a999a97d8d,Contaminated Landscape,Control,5
 Season-All,e2312c49-1627-47ad-8113-78a999a97d8d,Contaminated Landscape,Control-Aggro (Midrange),1
-Season-All,e419cd0b-2449-4cc5-9ead-b9e45e271700,"Phlage, Titan of Fire's Fury",Aggro,4
+Season-All,e419cd0b-2449-4cc5-9ead-b9e45e271700,"Phlage, Titan of Fire's Fury",Aggro,6
 Season-All,e419cd0b-2449-4cc5-9ead-b9e45e271700,"Phlage, Titan of Fire's Fury",Control,1
 Season-All,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,Aggro,8
 Season-All,e41cf82d-3213-47ce-a015-6e51a8b07e4f,Questing Beast,Aggro-Combo,7
@@ -7403,6 +7516,7 @@ Season-All,f20015ad-8fda-498f-ac28-1ffb824ab480,Caldaia Guardian,Aggro-Combo,2
 Season-All,f20015ad-8fda-498f-ac28-1ffb824ab480,Caldaia Guardian,Combo,1
 Season-All,f20015ad-8fda-498f-ac28-1ffb824ab480,Caldaia Guardian,Control,1
 Season-All,f20015ad-8fda-498f-ac28-1ffb824ab480,Caldaia Guardian,Control-Aggro (Midrange),3
+Season-All,f21b0fb7-91b6-403f-a81a-562665961276,Requiting Hex,Control,2
 Season-All,f231caf8-56c0-4719-a90d-5e5efbee3148,Den of the Bugbear,Aggro,12
 Season-All,f231caf8-56c0-4719-a90d-5e5efbee3148,Den of the Bugbear,Aggro-Control (Tempo),1
 Season-All,f252ae53-443c-4a27-b8f0-639a9a2b8598,Pestermite,Combo-Control,3
@@ -7531,6 +7645,7 @@ Season-All,fe964e7e-e2c5-4263-889d-0a531eb51442,Luminarch Aspirant,Control,6
 Season-All,febaaeae-5c0d-45fa-8169-b27b4996f18e,Chrome Host Seedshark,Aggro-Control (Tempo),3
 Season-All,febaaeae-5c0d-45fa-8169-b27b4996f18e,Chrome Host Seedshark,Combo,2
 Season-All,febaaeae-5c0d-45fa-8169-b27b4996f18e,Chrome Host Seedshark,Control,3
+Season-All,ff37b863-f8c4-4584-8cc2-ac0e096e583f,Bazaar of Baghdad,Combo,2
 Season-All,ff590af2-2d6c-4f16-a9b8-1a6dab6e9ad5,Echo of Eons,Combo,8
 Season-All,ff590af2-2d6c-4f16-a9b8-1a6dab6e9ad5,Echo of Eons,Combo-Control,3
 Season-All,ff84ea71-e477-44f7-a3f8-77fef708efeb,Thieving Skydiver,Aggro-Control (Tempo),6
