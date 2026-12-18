@@ -5,19 +5,29 @@ from manacore.statistics.statistics_calculator import (
     calculate_card_mainboard_rate_per_season,
 )
 
+
+def with_players(decks, players=12):
+    """Give every draft `players` players (12 opens the whole cube)."""
+    decks = decks.assign(player="p0")
+    filler = [(s, d, f"p{i}", "basic") for (s, d) in decks[["season_id", "draft_id"]].drop_duplicates().values
+              for i in range(1, players)]
+    return pd.concat([decks, pd.DataFrame(filler, columns=["season_id", "draft_id", "player", "scryfallId"])],
+                     ignore_index=True)
+
+
 # Season S1 has 2 drafts, S2 has 1. "lotus" is in the cube both seasons,
 # "titan" only joins in S2.
 DRAFTS = pd.DataFrame([
     ("S1", 1), ("S1", 2), ("S2", 3),
 ], columns=["season_id", "draft_id"])
 
-DECKS = pd.DataFrame([
+DECKS = with_players(pd.DataFrame([
     ("S1", 1, "lotus"),
     ("S1", 1, "lotus"),  # duplicate rows must not double count
     ("S1", 2, "lotus"),
     ("S2", 3, "lotus"),
     ("S2", 3, "titan"),
-], columns=["season_id", "draft_id", "scryfallId"])
+], columns=["season_id", "draft_id", "scryfallId"]))
 
 AVAILABILITY = {"S1": {"lotus"}, "S2": {"lotus", "titan"}}
 
@@ -47,7 +57,7 @@ def test_season_all_only_counts_drafts_the_card_was_in_the_cube():
 
 def test_card_played_but_missing_from_cube_snapshot_counts_as_available():
     # The snapshot for S1 misses "bolt" (added mid-season), but it was played.
-    decks = pd.concat([DECKS, pd.DataFrame([("S1", 2, "bolt")], columns=DECKS.columns)])
+    decks = pd.concat([DECKS, pd.DataFrame([("S1", 2, "p0", "bolt")], columns=["season_id", "draft_id", "player", "scryfallId"])])
     df = calculate_card_mainboard_rate_per_season(decks, DRAFTS, AVAILABILITY)
     r = {(x.season_id, x.scryfallId): x for x in df.itertuples()}
     assert (r[("S1", "bolt")].drafts_with_card, r[("S1", "bolt")].total_drafts_in_season) == (1, 2)
@@ -63,11 +73,11 @@ def test_cube_change_log_gives_exact_drafts_per_card():
         "draft_id": [1, 2, 3, 4],
         "timestamp": pd.to_datetime(["2026-07-01", "2026-08-01", "2026-09-01", "2026-10-01"]),
     })
-    decks = pd.DataFrame({
+    decks = with_players(pd.DataFrame({
         "season_id": ["S6"] * 4,
         "draft_id": [1, 3, 4, 1],
         "scryfallId": ["lotus", "new", "new", "gone"],
-    })
+    }))
     log = pd.DataFrame([
         ("S6", "2025-01-01", "added", "lotus"),
         ("S6", "2026-08-15", "added", "new"),
@@ -86,6 +96,24 @@ def test_cube_change_log_gives_exact_drafts_per_card():
     plain = calculate_card_mainboard_rate_per_season(decks, drafts, availability)
     p = {(x.season_id, x.scryfallId): x for x in plain.itertuples()}
     assert p[("S6", "new")].total_drafts_in_season == 4
+
+
+def test_small_drafts_count_only_the_share_of_the_cube_opened():
+    # Draft 1 has 8 players (opens 360 of 540 cards, 2/3), draft 2 has 12.
+    drafts = pd.DataFrame([("S1", 1), ("S1", 2)], columns=["season_id", "draft_id"])
+    eight = with_players(pd.DataFrame([("S1", 1, "lotus"), ("S1", 1, "always")],
+                                      columns=["season_id", "draft_id", "scryfallId"]), players=8)
+    twelve = with_players(pd.DataFrame([("S1", 2, "always")], columns=["season_id", "draft_id", "scryfallId"]))
+    df = calculate_card_mainboard_rate_per_season(pd.concat([eight, twelve]), drafts, {"S1": {"lotus", "always"}})
+    r = {(x.season_id, x.scryfallId): x for x in df.itertuples()}
+
+    lotus = r[("S1", "lotus")]
+    assert lotus.total_drafts_in_season == 2
+    assert abs(lotus.drafts_opened - 5 / 3) < 1e-9
+    assert abs(lotus.mainboard_rate - 0.6) < 1e-9  # 1 / (2/3 + 1)
+    # Played in both drafts: 2 / (5/3) would be 1.2, capped at 100%.
+    assert r[("S1", "always")].mainboard_rate == 1.0
+    assert r[("Season-All", "always")].mainboard_rate == 1.0
 
 
 def test_availability_map_adds_cards_played_but_missing_from_snapshot():

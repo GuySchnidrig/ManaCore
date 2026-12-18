@@ -119,16 +119,35 @@ def drafts_available_from_log(season_log: pd.DataFrame, draft_dates: dict, playe
     return available
 
 
+# Each player opens 3 packs of 15, so 12 players open the whole 540-card cube
+# and smaller drafts leave the rest in the box.
+CARDS_OPENED_PER_PLAYER = 45
+CUBE_SIZE = 540
+
+
+def share_of_cube_opened(decks_df: pd.DataFrame) -> dict:
+    """{draft_id: share of the cube opened}, from the number of players (at most 1)."""
+    players = decks_df.groupby('draft_id')['player'].nunique()
+    return (players * CARDS_OPENED_PER_PLAYER / CUBE_SIZE).clip(upper=1).to_dict()
+
+
 def calculate_card_mainboard_rate_per_season(decks_df: pd.DataFrame, drafts_df: pd.DataFrame,
                                              card_availability_map: dict,
                                              cube_changes: pd.DataFrame = None) -> pd.DataFrame:
     """
-    Play rate per card and season: drafts it made a deck / drafts it was in the cube.
+    Play rate when opened, per card and season.
+
+    Packs are random, so in a draft that opens a share s of the cube a card is
+    opened with chance s. The rate is drafts the card made a deck in divided by
+    drafts_opened, the expected number of drafts it was opened in (the sum of
+    s over the drafts it was in the cube for), capped at 1. With 12 players
+    s = 1 and this is plain drafts played / drafts in the cube.
 
     With cube_changes (data/raw/cube_changes.csv), seasons that have a log use
     the exact drafts each card was in the cube for. Other seasons count every
     draft of the season for every card in that season's cube.
     """
+    opened = share_of_cube_opened(decks_df)
     # Count how many drafts each card appeared in
     card_drafts = decks_df.groupby(['season_id', 'draft_id', 'scryfallId']).size().reset_index().drop(0, axis=1)
     drafts_per_season = drafts_df.groupby('season_id')['draft_id'].nunique().reset_index()
@@ -140,9 +159,9 @@ def calculate_card_mainboard_rate_per_season(decks_df: pd.DataFrame, drafts_df: 
     results = []
     for season, total_row in drafts_per_season.iterrows():
         season_id = total_row['season_id']
-        total_drafts = total_row['total_drafts_in_season']
         # Filter drafts_with_card for this season
         season_cards = drafts_with_card[drafts_with_card['season_id'] == season_id].set_index('scryfallId')
+        season_draft_ids = set(drafts_df.loc[drafts_df['season_id'] == season_id, 'draft_id'])
         # All cards available in this season. The cube snapshots miss cards added
         # mid-season; a card that was played was in the cube, so include those too.
         all_cards = card_availability_map.get(season_id, set()) | set(season_cards.index)
@@ -164,41 +183,43 @@ def calculate_card_mainboard_rate_per_season(decks_df: pd.DataFrame, drafts_df: 
             drafts_count = 0
             if card in season_cards.index:
                 drafts_count = season_cards.loc[card, 'drafts_with_card']
-            card_total = total_drafts
+            # Logged cards count the drafts they were in the cube for (and are
+            # skipped if that is none, e.g. added after the last draft). Cards
+            # the log does not know about and that were never played keep the
+            # whole season.
+            in_cube = season_draft_ids
             if available is not None:
-                # Logged cards count the drafts they were in the cube for (and are
-                # skipped if that is none, e.g. added after the last draft). Cards
-                # the log does not know about and that were never played keep the
-                # season total.
                 if card in available:
-                    card_total = len(available[card])
+                    in_cube = available[card]
                 elif card in logged:
                     continue
-                if card_total == 0:
+                if not in_cube:
                     continue
-            mainboard_rate = drafts_count / card_total if card_total > 0 else 0
+            drafts_opened = sum(opened.get(d, 1.0) for d in in_cube)
             results.append({
                 'season_id': season_id,
                 'scryfallId': card,
                 'drafts_with_card': drafts_count,
-                'total_drafts_in_season': card_total,
-                'mainboard_rate': mainboard_rate
+                'total_drafts_in_season': len(in_cube),
+                'drafts_opened': drafts_opened,
+                'mainboard_rate': min(drafts_count / drafts_opened, 1.0) if drafts_opened > 0 else 0,
             })
-    
+
     # ===== ADD "SEASON-ALL" AGGREGATE =====
     # Sum over the seasons in which the card was in the cube only, so a card
     # added in a later season is not counted as "not played" in drafts it
     # could not have been picked in.
-    cols = ['season_id', 'scryfallId', 'drafts_with_card', 'total_drafts_in_season', 'mainboard_rate']
+    cols = ['season_id', 'scryfallId', 'drafts_with_card', 'total_drafts_in_season',
+            'drafts_opened', 'mainboard_rate']
     per_season = pd.DataFrame(results, columns=cols)
     season_all = (
-        per_season.groupby('scryfallId', as_index=False)[['drafts_with_card', 'total_drafts_in_season']]
-        .sum()
+        per_season.groupby('scryfallId', as_index=False)[
+            ['drafts_with_card', 'total_drafts_in_season', 'drafts_opened']].sum()
     )
     season_all['season_id'] = 'Season-All'
     season_all['mainboard_rate'] = (
-        season_all['drafts_with_card'] / season_all['total_drafts_in_season']
-    ).where(season_all['total_drafts_in_season'] > 0, 0)
+        season_all['drafts_with_card'] / season_all['drafts_opened']
+    ).clip(upper=1).where(season_all['drafts_opened'] > 0, 0)
 
     df = pd.concat([per_season, season_all[cols]], ignore_index=True)
     return df[cols]

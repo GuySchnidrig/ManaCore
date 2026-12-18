@@ -64,7 +64,7 @@ The pipeline (`services/run_pipeline.py`) runs these steps in order. All outputs
 5. **Deck colours**: every colour with at least 4 cards in a deck (lands ignored) counts as a deck colour. Multicolour cards are split into their colours using Scryfall.
 6. **Statistics**, per season and for `Season-All`:
    - Match and game win rates by player, head-to-head, archetype, deck type, colour and colour pair.
-   - Per card: **mainboard rate** (drafts in which the card was played ÷ drafts in which it was in the cube), plus match and game win rate of decks playing it. Seasons covered by the cube change log use the exact drafts each card was in the cube for; earlier seasons count every draft of the season. A played card always counts as in the cube for that draft.
+   - Per card: **play rate when opened** (`mainboard_rate`: drafts in which the card was played ÷ `drafts_opened`, capped at 100%), plus match and game win rate of decks playing it. Each player opens 3 packs of 15, so a draft with 12 players opens the whole 540-card cube and one with 8 players only two thirds of it. `drafts_opened` adds up that share over the drafts the card was in the cube for: the number of drafts it was expected to be opened in. `total_drafts_in_season` is the plain count of those drafts. Seasons covered by the cube change log use the exact drafts each card was in the cube for; earlier seasons count every draft of the season. A played card always counts as in the cube for that draft.
    - Season ranking, most-played cards and power pieces per player.
 7. **Card names**: fills in readable card names. Cards from Universes Within sets use the name printed on the card, so names match CubeCobra.
 
