@@ -2379,7 +2379,7 @@ Season-5,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,Aggro-Control (Tem
 Season-5,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,Combo,9,3,0.3333333333333333
 Season-5,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,Control,25,9,0.36
 Season-5,35f1a6ba-e46f-44fb-93f4-fb883d677b36,Baleful Mastery,Control-Aggro (Midrange),9,5,0.5555555555555556
-Season-5,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Aggro,49,29,0.5918367346938775
+Season-5,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Aggro,40,24,0.6
 Season-5,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Combo,18,8,0.4444444444444444
 Season-5,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Control,30,12,0.4
 Season-5,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Control-Aggro (Midrange),29,16,0.5517241379310345
@@ -3674,7 +3674,7 @@ Season-6,071daca8-ccc6-4707-843e-adac40dd1588,Fury,Aggro-Combo,10,5,0.5
 Season-6,071daca8-ccc6-4707-843e-adac40dd1588,Fury,Combo-Control,19,15,0.7894736842105263
 Season-6,071daca8-ccc6-4707-843e-adac40dd1588,Fury,Control,9,4,0.4444444444444444
 Season-6,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Aggro,10,8,0.8
-Season-6,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Aggro-Control (Tempo),14,7,0.5
+Season-6,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Aggro-Control (Tempo),8,5,0.625
 Season-6,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Control-Aggro (Midrange),11,5,0.45454545454545453
 Season-6,073bfdca-d7b8-4f4b-93f3-6e7c44bc0b0a,Sol Ring,Aggro-Combo,10,5,0.5
 Season-6,073bfdca-d7b8-4f4b-93f3-6e7c44bc0b0a,Sol Ring,Aggro-Control (Tempo),7,2,0.2857142857142857
@@ -4105,6 +4105,7 @@ Season-6,4b0bd07e-cf80-4d64-af29-f4cec6632b3e,Perilous Landscape,Control-Aggro (
 Season-6,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Combo,30,16,0.5333333333333333
 Season-6,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Control,9,4,0.4444444444444444
 Season-6,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Control-Aggro (Midrange),11,5,0.45454545454545453
+Season-6,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Aggro,9,5,0.5555555555555556
 Season-6,4c732dc7-dd6b-4cc1-bbe0-ff3b1d2c7419,Animate Dead,Combo,18,10,0.5555555555555556
 Season-6,4cbdacc1-7a1b-4633-85f5-eb50c2bf406d,Snapcaster Mage,Combo,18,6,0.3333333333333333
 Season-6,4cbdacc1-7a1b-4633-85f5-eb50c2bf406d,Snapcaster Mage,Combo-Control,22,13,0.5909090909090909
@@ -4315,7 +4316,7 @@ Season-6,825969b9-3c70-4fca-8cab-696e9ca7cdb2,Prismatic Ending,Control,8,0,0.0
 Season-6,85a89077-b384-4fca-9d26-7297962c1541,Kappa Cannoneer,Aggro-Control (Tempo),7,2,0.2857142857142857
 Season-6,85a89077-b384-4fca-9d26-7297962c1541,Kappa Cannoneer,Combo,10,6,0.6
 Season-6,85a89077-b384-4fca-9d26-7297962c1541,Kappa Cannoneer,Control,10,3,0.3
-Season-6,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Aggro,28,12,0.42857142857142855
+Season-6,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Aggro,19,7,0.3684210526315789
 Season-6,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Combo,8,2,0.25
 Season-6,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Control,19,7,0.3684210526315789
 Season-6,866b7fd4-86e3-4b42-b1ea-33bad0db1f9f,Prismari Command,Aggro,10,6,0.6
@@ -4457,7 +4458,7 @@ Season-6,ade32396-8841-4ba4-8852-d11146607f21,Mockingbird,Aggro,10,6,0.6
 Season-6,ade32396-8841-4ba4-8852-d11146607f21,Mockingbird,Combo-Control,9,4,0.4444444444444444
 Season-6,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Aggro,10,5,0.5
 Season-6,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Aggro-Combo,10,5,0.5
-Season-6,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Combo,20,10,0.5
+Season-6,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Combo,9,5,0.5555555555555556
 Season-6,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Control,9,4,0.4444444444444444
 Season-6,af7091c9-5f98-4078-a42b-c9e057346d9b,Hallowed Fountain,Combo,10,6,0.6
 Season-6,af7091c9-5f98-4078-a42b-c9e057346d9b,Hallowed Fountain,Combo-Control,11,6,0.5454545454545454
@@ -4595,9 +4596,6 @@ Season-6,d2507bc2-da17-4e46-b4c5-ba0080ce2c6f,Rishadan Port,Aggro,19,11,0.578947
 Season-6,d2705b43-a94a-44c0-8740-82e0b296820c,Abhorrent Oculus,Combo,9,1,0.1111111111111111
 Season-6,d2705b43-a94a-44c0-8740-82e0b296820c,Abhorrent Oculus,Combo-Control,9,7,0.7777777777777778
 Season-6,d2705b43-a94a-44c0-8740-82e0b296820c,Abhorrent Oculus,Control,8,3,0.375
-Season-6,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Aggro,10,4,0.4
-Season-6,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Combo,10,4,0.4
-Season-6,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Control,8,0,0.0
 Season-6,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Combo,8,2,0.25
 Season-6,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Control-Aggro (Midrange),9,3,0.3333333333333333
 Season-6,d67be074-cdd4-41d9-ac89-0a0456c4e4b2,"Sheoldred, the Apocalypse",Combo,18,7,0.3888888888888889
@@ -4726,7 +4724,7 @@ Season-6,f7e0549e-2d23-4ea8-b8d1-ae21af2c9091,Snap,Combo,18,6,0.3333333333333333
 Season-6,f823be95-bef4-4e86-a924-239be62394bf,Izzet Signet,Aggro,8,2,0.25
 Season-6,f823be95-bef4-4e86-a924-239be62394bf,Izzet Signet,Combo,8,0,0.0
 Season-6,f9246b68-580f-4f53-883d-7900880e4b0d,Six,Aggro,9,6,0.6666666666666666
-Season-6,f9246b68-580f-4f53-883d-7900880e4b0d,Six,Combo,25,5,0.2
+Season-6,f9246b68-580f-4f53-883d-7900880e4b0d,Six,Combo,19,5,0.2631578947368421
 Season-6,f9ba68ef-6efc-4249-8b74-e33f47173902,Vibrant Outburst,Combo-Control,11,7,0.6363636363636364
 Season-6,fa7a55aa-ae61-4933-b7a4-dcc55dac6fcd,"Inti, Seneschal of the Sun",Aggro,40,26,0.65
 Season-6,fa7b7897-36e0-415a-8bb7-602886164852,Show and Tell,Combo,29,11,0.3793103448275862
@@ -4929,7 +4927,7 @@ Season-All,07246783-d475-4f61-99ac-e2b574072349,Voice of Resurgence,Aggro,30,15,
 Season-All,07246783-d475-4f61-99ac-e2b574072349,Voice of Resurgence,Combo-Control,11,5,0.45454545454545453
 Season-All,07246783-d475-4f61-99ac-e2b574072349,Voice of Resurgence,Control-Aggro (Midrange),28,6,0.21428571428571427
 Season-All,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Aggro,83,49,0.5903614457831325
-Season-All,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Aggro-Control (Tempo),23,12,0.5217391304347826
+Season-All,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Aggro-Control (Tempo),17,10,0.5882352941176471
 Season-All,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Combo,9,1,0.1111111111111111
 Season-All,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Combo-Control,32,16,0.5
 Season-All,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Control,46,20,0.43478260869565216
@@ -5752,7 +5750,7 @@ Season-All,361c2f3b-f04e-446b-a683-9195e238daf0,Iron Man Armor,Control,10,3,0.3
 Season-All,367d5f8b-77ee-47f7-bc71-972d62c280a9,Beorn the Fierce,Aggro,9,3,0.3333333333333333
 Season-All,367d5f8b-77ee-47f7-bc71-972d62c280a9,Beorn the Fierce,Combo,10,4,0.4
 Season-All,37478625-dd07-476d-bd9b-b2e0d71ac0d1,Abundant Countryside,Aggro-Control (Tempo),8,5,0.625
-Season-All,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Aggro,68,36,0.5294117647058824
+Season-All,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Aggro,59,31,0.5254237288135594
 Season-All,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Aggro-Combo,8,7,0.875
 Season-All,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Combo,67,33,0.4925373134328358
 Season-All,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Control,51,23,0.45098039215686275
@@ -6000,7 +5998,7 @@ Season-All,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Control,76,36,0.4
 Season-All,4b4956a2-9a39-4152-9c98-70e4b2acfa26,Miscalculation,Control-Aggro (Midrange),20,9,0.45
 Season-All,4bc61952-88ba-447a-835a-f1e9643fcd0d,Serum Visions,Combo-Control,10,8,0.8
 Season-All,4bc61952-88ba-447a-835a-f1e9643fcd0d,Serum Visions,Control,8,5,0.625
-Season-All,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Aggro,59,31,0.5254237288135594
+Season-All,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Aggro,68,36,0.5294117647058824
 Season-All,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Aggro-Control (Tempo),9,5,0.5555555555555556
 Season-All,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Combo,11,5,0.45454545454545453
 Season-All,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Control,9,5,0.5555555555555556
@@ -6576,7 +6574,7 @@ Season-All,85a89077-b384-4fca-9d26-7297962c1541,Kappa Cannoneer,Combo,85,31,0.36
 Season-All,85a89077-b384-4fca-9d26-7297962c1541,Kappa Cannoneer,Combo-Control,12,5,0.4166666666666667
 Season-All,85a89077-b384-4fca-9d26-7297962c1541,Kappa Cannoneer,Control,36,14,0.3888888888888889
 Season-All,85a89077-b384-4fca-9d26-7297962c1541,Kappa Cannoneer,Control-Aggro (Midrange),10,5,0.5
-Season-All,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Aggro,28,12,0.42857142857142855
+Season-All,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Aggro,19,7,0.3684210526315789
 Season-All,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Combo,8,2,0.25
 Season-All,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Control,19,7,0.3684210526315789
 Season-All,866b7fd4-86e3-4b42-b1ea-33bad0db1f9f,Prismari Command,Aggro,10,6,0.6
@@ -6954,7 +6952,7 @@ Season-All,ade32396-8841-4ba4-8852-d11146607f21,Mockingbird,Aggro,10,6,0.6
 Season-All,ade32396-8841-4ba4-8852-d11146607f21,Mockingbird,Combo-Control,9,4,0.4444444444444444
 Season-All,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Aggro,10,5,0.5
 Season-All,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Aggro-Combo,10,5,0.5
-Season-All,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Combo,20,10,0.5
+Season-All,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Combo,9,5,0.5555555555555556
 Season-All,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Control,9,4,0.4444444444444444
 Season-All,af09af65-0a3b-42df-b0fd-372e2158beac,Academy Ruins,Combo,29,12,0.41379310344827586
 Season-All,af09af65-0a3b-42df-b0fd-372e2158beac,Academy Ruins,Control,16,6,0.375
@@ -7288,9 +7286,6 @@ Season-All,d51269cf-a333-4a64-94cd-245798d840d2,Elder Gargaroth,Combo,11,5,0.454
 Season-All,d51269cf-a333-4a64-94cd-245798d840d2,Elder Gargaroth,Combo-Control,20,11,0.55
 Season-All,d51269cf-a333-4a64-94cd-245798d840d2,Elder Gargaroth,Control,11,5,0.45454545454545453
 Season-All,d51269cf-a333-4a64-94cd-245798d840d2,Elder Gargaroth,Control-Aggro (Midrange),51,24,0.47058823529411764
-Season-All,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Aggro,10,4,0.4
-Season-All,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Combo,10,4,0.4
-Season-All,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Control,8,0,0.0
 Season-All,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Aggro,39,24,0.6153846153846154
 Season-All,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Aggro-Control (Tempo),11,7,0.6363636363636364
 Season-All,d5806e68-1054-458e-866d-1f2470f682b2,The One Ring,Combo,52,21,0.40384615384615385
@@ -7582,7 +7577,7 @@ Season-All,f88d81d9-8ded-4c20-8237-2218046595fb,"Shadow, Mysterious Assassin",Co
 Season-All,f88d81d9-8ded-4c20-8237-2218046595fb,"Shadow, Mysterious Assassin",Control,9,3,0.3333333333333333
 Season-All,f9246b68-580f-4f53-883d-7900880e4b0d,Six,Aggro,50,28,0.56
 Season-All,f9246b68-580f-4f53-883d-7900880e4b0d,Six,Aggro-Combo,44,16,0.36363636363636365
-Season-All,f9246b68-580f-4f53-883d-7900880e4b0d,Six,Combo,25,5,0.2
+Season-All,f9246b68-580f-4f53-883d-7900880e4b0d,Six,Combo,19,5,0.2631578947368421
 Season-All,f9246b68-580f-4f53-883d-7900880e4b0d,Six,Combo-Control,11,5,0.45454545454545453
 Season-All,f9246b68-580f-4f53-883d-7900880e4b0d,Six,Control-Aggro (Midrange),19,11,0.5789473684210527
 Season-All,f9287151-95df-4f5a-b32a-4b0aea825452,Karn Liberated,Control,19,9,0.47368421052631576

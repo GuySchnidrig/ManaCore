@@ -4479,9 +4479,9 @@ Matthias,21,7c884e1e-fecb-4330-b3de-5fc2a60f7173,Kolaghan's Command,Season-All,4
 Matthias,21,2bf2da97-3331-4614-b4ff-f03d061500a7,Fire Covenant,Season-4,3,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
 Matthias,21,2bf2da97-3331-4614-b4ff-f03d061500a7,Fire Covenant,Season-5,3,8,4,0,4,0.5,0.0,19,11,0,8,0.5789473684210527,0.0
 Matthias,21,2bf2da97-3331-4614-b4ff-f03d061500a7,Fire Covenant,Season-All,3,12,7,0,5,0.5833333333333334,0.0,30,18,0,12,0.6,0.0
-Matthias,21,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Season-4,3,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
-Matthias,21,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Season-5,3,8,4,0,4,0.5,0.0,19,11,0,8,0.5789473684210527,0.0
-Matthias,21,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Season-All,3,12,7,0,5,0.5833333333333334,0.0,30,18,0,12,0.6,0.0
+Matthias,21,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Season-4,2,4,3,0,1,0.75,0.0,11,7,0,4,0.6363636363636364,0.0
+Matthias,21,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Season-5,2,4,2,0,2,0.5,0.0,10,6,0,4,0.6,0.0
+Matthias,21,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,Season-All,2,8,5,0,3,0.625,0.0,21,13,0,8,0.6190476190476191,0.0
 Andrin,5,47c8e6c4-450b-4f8b-b897-5808fe935a90,Vampire Hexmage,Season-4,1,4,2,0,2,0.5,0.0,10,4,0,6,0.4,0.0
 Andrin,5,47c8e6c4-450b-4f8b-b897-5808fe935a90,Vampire Hexmage,Season-All,1,4,2,0,2,0.5,0.0,10,4,0,6,0.4,0.0
 Andrin,5,c7bbb911-9de2-455d-9677-e1004db65dbd,"Chandra, Torch of Defiance",Season-4,5,8,5,1,2,0.625,0.125,18,11,1,7,0.6111111111111112,0.05555555555555555
@@ -12690,8 +12690,6 @@ Andrin,5,416d2d51-8f29-4e95-b037-e8c32b081e6c,Mana Drain,Season-6,1,4,2,0,2,0.5,
 Andrin,5,416d2d51-8f29-4e95-b037-e8c32b081e6c,Mana Drain,Season-All,1,4,2,0,2,0.5,0.0,11,5,0,6,0.45454545454545453,0.0
 Andrin,5,492b368b-de32-45c1-8459-238aae54f9fc,Unmarked Grave,Season-6,1,4,2,0,2,0.5,0.0,11,5,0,6,0.45454545454545453,0.0
 Andrin,5,492b368b-de32-45c1-8459-238aae54f9fc,Unmarked Grave,Season-All,1,4,2,0,2,0.5,0.0,11,5,0,6,0.45454545454545453,0.0
-Andrin,5,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Season-6,1,4,2,0,2,0.5,0.0,11,5,0,6,0.45454545454545453,0.0
-Andrin,5,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,Season-All,1,4,2,0,2,0.5,0.0,11,5,0,6,0.45454545454545453,0.0
 Andrin,5,2424f2c4-366b-42cf-bf4b-a8a5bfdd2c4b,Life // Death,Season-6,3,12,8,1,3,0.6666666666666666,0.08333333333333333,30,19,1,11,0.6333333333333333,0.03333333333333333
 Andrin,5,2424f2c4-366b-42cf-bf4b-a8a5bfdd2c4b,Life // Death,Season-All,3,12,8,1,3,0.6666666666666666,0.08333333333333333,30,19,1,11,0.6333333333333333,0.03333333333333333
 Beni,35,0c9a7cb0-5bff-48ff-b620-2838816ac9b5,Counterspell,Season-6,2,8,5,0,3,0.625,0.0,21,12,0,9,0.5714285714285714,0.0
@@ -12998,8 +12996,8 @@ Ivo,18,47a6234f-309f-4e03-9263-66da48b57153,Solitude,Season-6,1,4,2,0,2,0.5,0.0,
 Ivo,18,47a6234f-309f-4e03-9263-66da48b57153,Solitude,Season-All,1,4,2,0,2,0.5,0.0,9,5,0,4,0.5555555555555556,0.0
 Ivo,18,2ba70366-b6ae-423a-a8d8-29d2b8afd939,"Ivora, Insatiable Heir",Season-6,1,4,2,0,2,0.5,0.0,9,5,0,4,0.5555555555555556,0.0
 Ivo,18,2ba70366-b6ae-423a-a8d8-29d2b8afd939,"Ivora, Insatiable Heir",Season-All,1,4,2,0,2,0.5,0.0,9,5,0,4,0.5555555555555556,0.0
-Ivo,18,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Season-6,1,4,2,0,2,0.5,0.0,9,5,0,4,0.5555555555555556,0.0
-Ivo,18,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,Season-All,1,4,2,0,2,0.5,0.0,9,5,0,4,0.5555555555555556,0.0
+Ivo,18,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Season-6,1,4,2,0,2,0.5,0.0,9,5,0,4,0.5555555555555556,0.0
+Ivo,18,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,Season-All,1,4,2,0,2,0.5,0.0,9,5,0,4,0.5555555555555556,0.0
 Ivo,18,2b73d294-6ab1-4051-9b0f-d8e335d37674,Unholy Heat,Season-6,1,4,2,0,2,0.5,0.0,9,5,0,4,0.5555555555555556,0.0
 Ivo,18,2b73d294-6ab1-4051-9b0f-d8e335d37674,Unholy Heat,Season-All,1,4,2,0,2,0.5,0.0,9,5,0,4,0.5555555555555556,0.0
 Ivo,18,1e3e8085-cfcd-4e88-b441-4d1f8ac63904,Forth Eorlingas!,Season-6,1,4,2,0,2,0.5,0.0,9,5,0,4,0.5555555555555556,0.0
@@ -13114,8 +13112,6 @@ Lüca,39,0a786855-6eb4-42c0-a528-4842db46809d,Stock Up,Season-6,1,4,0,0,4,0.0,0.
 Lüca,39,0a786855-6eb4-42c0-a528-4842db46809d,Stock Up,Season-All,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
 Lüca,39,f21b0fb7-91b6-403f-a81a-562665961276,Requiting Hex,Season-6,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
 Lüca,39,f21b0fb7-91b6-403f-a81a-562665961276,Requiting Hex,Season-All,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
-Lüca,39,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Season-6,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
-Lüca,39,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Season-All,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
 Lüca,39,3a2d7cf9-dddb-4de3-b4f2-c52e3ec8fb4b,Brain Freeze,Season-6,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
 Lüca,39,3a2d7cf9-dddb-4de3-b4f2-c52e3ec8fb4b,Brain Freeze,Season-All,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
 Lüca,39,52000066-a8cd-418f-98d2-30354b959b32,Turnabout,Season-6,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
@@ -13302,8 +13298,6 @@ Tony,38,a55c4d47-5252-40af-961d-c08bc688028a,Goblin Engineer,Season-6,1,4,1,0,3,
 Tony,38,a55c4d47-5252-40af-961d-c08bc688028a,Goblin Engineer,Season-All,1,4,1,0,3,0.25,0.0,7,2,0,5,0.2857142857142857,0.0
 Tony,38,5da578b8-19e6-4068-9336-e7cd33c585f1,Retrofitter Foundry,Season-6,1,4,1,0,3,0.25,0.0,7,2,0,5,0.2857142857142857,0.0
 Tony,38,5da578b8-19e6-4068-9336-e7cd33c585f1,Retrofitter Foundry,Season-All,1,4,1,0,3,0.25,0.0,7,2,0,5,0.2857142857142857,0.0
-Tony,38,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Season-6,1,4,1,0,3,0.25,0.0,7,2,0,5,0.2857142857142857,0.0
-Tony,38,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,Season-All,1,4,1,0,3,0.25,0.0,7,2,0,5,0.2857142857142857,0.0
 Tony,38,c1e0f201-42cb-46a1-901a-65bb4fc18f6c,Urza's Saga,Season-6,1,4,1,0,3,0.25,0.0,7,2,0,5,0.2857142857142857,0.0
 Tony,38,c1e0f201-42cb-46a1-901a-65bb4fc18f6c,Urza's Saga,Season-All,1,4,1,0,3,0.25,0.0,7,2,0,5,0.2857142857142857,0.0
 Valentin,19,8c2996d9-3287-4480-8c04-7a378e37e3cf,Flooded Strand,Season-6,1,4,3,1,0,0.75,0.25,9,7,1,2,0.7777777777777778,0.1111111111111111
@@ -13866,8 +13860,6 @@ Kaspar,36,75fdce80-e338-4a50-bdc6-786511feaeef,Ziatora's Proving Ground,Season-6
 Kaspar,36,75fdce80-e338-4a50-bdc6-786511feaeef,Ziatora's Proving Ground,Season-All,1,4,1,0,3,0.25,0.0,10,4,0,6,0.4,0.0
 Kaspar,36,1066a94a-8e4f-4d77-820b-7a77a18116f0,Wooded Foothills,Season-6,1,4,1,0,3,0.25,0.0,10,4,0,6,0.4,0.0
 Kaspar,36,1066a94a-8e4f-4d77-820b-7a77a18116f0,Wooded Foothills,Season-All,1,4,1,0,3,0.25,0.0,10,4,0,6,0.4,0.0
-Kaspar,36,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Season-6,1,4,1,0,3,0.25,0.0,10,4,0,6,0.4,0.0
-Kaspar,36,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Season-All,1,4,1,0,3,0.25,0.0,10,4,0,6,0.4,0.0
 Lüca,39,64a5d494-efa1-446b-bebe-2ad36e154376,"Ugin, Eye of the Storms",Season-6,1,4,3,0,1,0.75,0.0,10,6,0,4,0.6,0.0
 Lüca,39,64a5d494-efa1-446b-bebe-2ad36e154376,"Ugin, Eye of the Storms",Season-All,1,4,3,0,1,0.75,0.0,10,6,0,4,0.6,0.0
 Lüca,39,41ff849e-2439-4690-8aa4-769039b6da4c,Talisman of Progress,Season-6,1,4,3,0,1,0.75,0.0,10,6,0,4,0.6,0.0
@@ -14026,8 +14018,6 @@ Tony,38,543d55cb-3a6b-4620-af25-10ae74ed32c4,Worldspine Wurm,Season-6,1,4,0,0,4,
 Tony,38,543d55cb-3a6b-4620-af25-10ae74ed32c4,Worldspine Wurm,Season-All,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
 Tony,38,ba934866-efd0-4126-b1ff-9c7e82b73bd6,Summon: Kujata,Season-6,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
 Tony,38,ba934866-efd0-4126-b1ff-9c7e82b73bd6,Summon: Kujata,Season-All,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
-Tony,38,f9246b68-580f-4f53-883d-7900880e4b0d,Six,Season-6,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
-Tony,38,f9246b68-580f-4f53-883d-7900880e4b0d,Six,Season-All,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
 Tony,38,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,Fanatic of Rhonas,Season-6,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
 Tony,38,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,Fanatic of Rhonas,Season-All,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
 Tony,38,784287c2-43c5-4210-93ae-cdd33b9acb1b,Commune with Beavers,Season-6,1,4,0,0,4,0.0,0.0,8,0,0,8,0.0,0.0
@@ -14104,5 +14094,3 @@ Yannik,9,2b9b0195-beda-403e-bc27-7ae3be9f318c,Temple Garden,Season-6,1,4,1,0,3,0
 Yannik,9,2b9b0195-beda-403e-bc27-7ae3be9f318c,Temple Garden,Season-All,1,4,1,0,3,0.25,0.0,10,4,0,6,0.4,0.0
 Yannik,9,9c0433f9-8f1e-4a19-a83f-a41925f1b1a9,Abandoned Air Temple,Season-6,1,4,1,0,3,0.25,0.0,10,4,0,6,0.4,0.0
 Yannik,9,9c0433f9-8f1e-4a19-a83f-a41925f1b1a9,Abandoned Air Temple,Season-All,1,4,1,0,3,0.25,0.0,10,4,0,6,0.4,0.0
-Yannik,9,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Season-6,1,4,1,0,3,0.25,0.0,10,4,0,6,0.4,0.0
-Yannik,9,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,Season-All,1,4,1,0,3,0.25,0.0,10,4,0,6,0.4,0.0

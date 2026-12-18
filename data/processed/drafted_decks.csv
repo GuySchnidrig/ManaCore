@@ -7351,7 +7351,6 @@ Season-5,20260517,256,Matthias,21,Aggro,Mardu Aggro,14065271-d942-42a8-aa38-d8a6
 Season-5,20260517,256,Matthias,21,Aggro,Mardu Aggro,0d16e8e0-31b2-4389-afd6-783c501f6fa0,"Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",['White'],"['Red', 'Black', 'White']",WBR
 Season-5,20260517,256,Matthias,21,Aggro,Mardu Aggro,b3da28c7-6e92-439d-a163-91682d4f11dc,Shattered Landscape,['Lands'],"['Red', 'Black', 'White']",WBR
 Season-5,20260517,256,Matthias,21,Aggro,Mardu Aggro,3b6e5956-f795-451b-bb24-56462d1ced27,Umezawa's Jitte,['Colorless'],"['Red', 'Black', 'White']",WBR
-Season-5,20260517,256,Matthias,21,Aggro,Mardu Aggro,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,['Lands'],"['Red', 'Black', 'White']",WBR
 Season-5,20260517,257,Noe T.,11,Aggro,Gruul Aggro,207d5f12-fbc6-4c75-9d84-fd2f0023fbd0,Sneak Attack,['Red'],"['Red', 'Green']",RG
 Season-5,20260517,257,Noe T.,11,Aggro,Gruul Aggro,09fd2d9c-1793-4beb-a3fb-7a869f660cd4,Bonecrusher Giant // Stomp,['Red'],"['Red', 'Green']",RG
 Season-5,20260517,257,Noe T.,11,Aggro,Gruul Aggro,54e0c2cd-fa5f-427d-8e15-6066f002a8e3,Chainsaw,['Red'],"['Red', 'Green']",RG
@@ -8195,7 +8194,6 @@ Season-6,20260822,278,Andrin,5,Combo,Reanimator-Flash,cb94a02f-4660-45b6-8a39-94
 Season-6,20260822,278,Andrin,5,Combo,Reanimator-Flash,6920c895-bc98-4871-a53f-219fa27a74e5,Occult Epiphany,['Blue'],"['Black', 'Blue']",UB
 Season-6,20260822,278,Andrin,5,Combo,Reanimator-Flash,492b368b-de32-45c1-8459-238aae54f9fc,Unmarked Grave,['Black'],"['Black', 'Blue']",UB
 Season-6,20260822,278,Andrin,5,Combo,Reanimator-Flash,fa7b7897-36e0-415a-8bb7-602886164852,Show and Tell,['Blue'],"['Black', 'Blue']",UB
-Season-6,20260822,278,Andrin,5,Combo,Reanimator-Flash,aeb4612c-758b-4492-ba03-eb6741b4176e,Sear,['Red'],"['Black', 'Blue']",UB
 Season-6,20260822,278,Andrin,5,Combo,Reanimator-Flash,2424f2c4-366b-42cf-bf4b-a8a5bfdd2c4b,Life // Death,['Black'],"['Black', 'Blue']",UB
 Season-6,20260822,279,Beni,35,Combo-Control,Azorius Combo Control,e58e681e-a069-4414-aafe-634c7987fd0d,Swords to Plowshares,['White'],"['White', 'Blue']",WU
 Season-6,20260822,279,Beni,35,Combo-Control,Azorius Combo Control,247939d9-87e9-4f01-b223-fb4cfa7dbbe1,Mana Leak,['Blue'],"['White', 'Blue']",WU
@@ -8561,7 +8559,7 @@ Season-6,20261025,298,Ivo,18,Aggro,Boros Aggro,72c6d541-e2cb-4d6e-acac-90a8f53b7
 Season-6,20261025,298,Ivo,18,Aggro,Boros Aggro,3d8ca18d-9099-4f1e-95c1-f04da58a26bd,"Gut, True Soul Zealot",['Red'],"['White', 'Red']",WR
 Season-6,20261025,298,Ivo,18,Aggro,Boros Aggro,2ba70366-b6ae-423a-a8d8-29d2b8afd939,"Ivora, Insatiable Heir",['Red'],"['White', 'Red']",WR
 Season-6,20261025,298,Ivo,18,Aggro,Boros Aggro,99ff731b-8399-40c8-b539-ba6ba5783771,Wasteland,['Lands'],"['White', 'Red']",WR
-Season-6,20261025,298,Ivo,18,Aggro,Boros Aggro,85d22d5d-3875-42ff-b51e-c6e21db201f5,Generous Ent,['Green'],"['White', 'Red']",WR
+Season-6,20261025,298,Ivo,18,Aggro,Boros Aggro,4c6cf93a-d073-48ac-88db-c46bf3e10beb,Generous Plunderer,['Red'],"['White', 'Red']",WR
 Season-6,20261025,298,Ivo,18,Aggro,Boros Aggro,0a26d900-c652-4f9c-8681-a35c5f8b1937,Sacred Foundry,['Lands'],"['White', 'Red']",WR
 Season-6,20261025,298,Ivo,18,Aggro,Boros Aggro,f3537373-ef54-4578-9d05-6216420ee349,Esper Sentinel,['White'],"['White', 'Red']",WR
 Season-6,20261025,298,Ivo,18,Aggro,Boros Aggro,2b73d294-6ab1-4051-9b0f-d8e335d37674,Unholy Heat,['Red'],"['White', 'Red']",WR
@@ -8608,37 +8606,36 @@ Season-6,20261025,299,Kaspar,36,Combo,Combo Mix,b90331d4-74f0-43bf-8ed2-f8616d78
 Season-6,20261025,299,Kaspar,36,Combo,Combo Mix,f1eb50a6-07e2-41de-b948-8075bba197ee,Game Over,['Black'],"['Blue', 'Black']",UB
 Season-6,20261025,299,Kaspar,36,Combo,Combo Mix,fa7b7897-36e0-415a-8bb7-602886164852,Show and Tell,['Blue'],"['Blue', 'Black']",UB
 Season-6,20261025,299,Kaspar,36,Combo,Combo Mix,88d36c32-d6f9-46e4-9cc8-08e6c0ff05d2,"Krang, Utrom Warlord",['Colorless'],"['Blue', 'Black']",UB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,1ee98955-4c47-4d45-9377-608dfa755337,Bone Shards,['Black'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,af7091c9-5f98-4078-a42b-c9e057346d9b,Hallowed Fountain,['Lands'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,fadb218d-29e2-42d1-a7a1-1066741d63ad,Mox Diamond,['Colorless'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,612b2e6e-fe8d-49ad-b845-6fa7fa59ffd1,Concealing Curtains // Revealing Eye,['Black'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,068bb15a-fc2d-42a2-859b-837b946d23c0,Underground Sea,['Lands'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,22c26e44-e129-4c4d-b552-3cc8774ce1a4,Mox Poison,['Colorless'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,825969b9-3c70-4fca-8cab-696e9ca7cdb2,Prismatic Ending,['White'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,504a69eb-3c2d-4bb1-b117-252b15acf0c2,Mana Confluence,['Lands'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,e9be371c-c688-44ad-ab71-bd4c9f242d58,Force of Negation,['Blue'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,310a1c46-8331-4a09-9fcb-d942f8102364,Thoughtseize,['Black'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,661fc907-7003-45c6-820c-9616e9a71c30,Seething Landscape,['Lands'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,1b0fe46d-08d6-48c3-be0d-650d8d3d66af,Ideas Unbound,['Blue'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,18bd50f2-c3ba-4217-a2d5-bb771e199706,Vampiric Tutor,['Black'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,e2312c49-1627-47ad-8113-78a999a97d8d,Contaminated Landscape,['Lands'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,['Colorless'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,2398892d-28e9-4009-81ec-0d544af79d2b,Ancestral Recall,['Blue'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,113f48b9-a972-4e2c-af95-05ab078e01f2,Tranquil Landscape,['Lands'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,b0c5728e-43e7-417a-ba18-5038345cec67,Arcane Denial,['Blue'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,0359f212-9564-41a9-870b-d2c57455a695,Brainstorm,['Blue'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,5ab21006-7f61-49e0-8b6a-0397c5d4c3bd,Imperial Seal,['Black'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,6ade6918-6d1d-448d-ab56-93996051e9a9,Sage of the Skies,['White'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,0a786855-6eb4-42c0-a528-4842db46809d,Stock Up,['Blue'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,f21b0fb7-91b6-403f-a81a-562665961276,Requiting Hex,['Black'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,['White'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,3a2d7cf9-dddb-4de3-b4f2-c52e3ec8fb4b,Brain Freeze,['Blue'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,52000066-a8cd-418f-98d2-30354b959b32,Turnabout,['Blue'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,13f5bcdc-70bb-4d67-99e1-282f166ee4bf,Increasing Confusion,['Blue'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,e58e681e-a069-4414-aafe-634c7987fd0d,Swords to Plowshares,['White'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,329a8738-3e17-403a-857a-0ba529ce8cd1,Walking Ballista,['Colorless'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,0ad4c472-b8ce-4ae0-a6f0-726ea74722c5,Dread Fugue,['Black'],"['Black', 'White', 'Blue']",WUB
-Season-6,20261025,300,Lüca,39,Control,Dimir Control,3faa8c5e-9e1b-4cee-b322-a033bf33dcbc,Hymn to Tourach,['Black'],"['Black', 'White', 'Blue']",WUB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,1ee98955-4c47-4d45-9377-608dfa755337,Bone Shards,['Black'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,af7091c9-5f98-4078-a42b-c9e057346d9b,Hallowed Fountain,['Lands'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,fadb218d-29e2-42d1-a7a1-1066741d63ad,Mox Diamond,['Colorless'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,612b2e6e-fe8d-49ad-b845-6fa7fa59ffd1,Concealing Curtains // Revealing Eye,['Black'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,068bb15a-fc2d-42a2-859b-837b946d23c0,Underground Sea,['Lands'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,22c26e44-e129-4c4d-b552-3cc8774ce1a4,Mox Poison,['Colorless'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,825969b9-3c70-4fca-8cab-696e9ca7cdb2,Prismatic Ending,['White'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,504a69eb-3c2d-4bb1-b117-252b15acf0c2,Mana Confluence,['Lands'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,e9be371c-c688-44ad-ab71-bd4c9f242d58,Force of Negation,['Blue'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,310a1c46-8331-4a09-9fcb-d942f8102364,Thoughtseize,['Black'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,661fc907-7003-45c6-820c-9616e9a71c30,Seething Landscape,['Lands'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,1b0fe46d-08d6-48c3-be0d-650d8d3d66af,Ideas Unbound,['Blue'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,18bd50f2-c3ba-4217-a2d5-bb771e199706,Vampiric Tutor,['Black'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,e2312c49-1627-47ad-8113-78a999a97d8d,Contaminated Landscape,['Lands'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,920cd17f-9274-443e-906f-c9904f0658d5,Chromatic Sphere,['Colorless'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,2398892d-28e9-4009-81ec-0d544af79d2b,Ancestral Recall,['Blue'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,113f48b9-a972-4e2c-af95-05ab078e01f2,Tranquil Landscape,['Lands'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,b0c5728e-43e7-417a-ba18-5038345cec67,Arcane Denial,['Blue'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,0359f212-9564-41a9-870b-d2c57455a695,Brainstorm,['Blue'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,5ab21006-7f61-49e0-8b6a-0397c5d4c3bd,Imperial Seal,['Black'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,6ade6918-6d1d-448d-ab56-93996051e9a9,Sage of the Skies,['White'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,0a786855-6eb4-42c0-a528-4842db46809d,Stock Up,['Blue'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,f21b0fb7-91b6-403f-a81a-562665961276,Requiting Hex,['Black'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,3a2d7cf9-dddb-4de3-b4f2-c52e3ec8fb4b,Brain Freeze,['Blue'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,52000066-a8cd-418f-98d2-30354b959b32,Turnabout,['Blue'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,13f5bcdc-70bb-4d67-99e1-282f166ee4bf,Increasing Confusion,['Blue'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,e58e681e-a069-4414-aafe-634c7987fd0d,Swords to Plowshares,['White'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,329a8738-3e17-403a-857a-0ba529ce8cd1,Walking Ballista,['Colorless'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,0ad4c472-b8ce-4ae0-a6f0-726ea74722c5,Dread Fugue,['Black'],"['Black', 'Blue']",UB
+Season-6,20261025,300,Lüca,39,Control,Dimir Control,3faa8c5e-9e1b-4cee-b322-a033bf33dcbc,Hymn to Tourach,['Black'],"['Black', 'Blue']",UB
 Season-6,20261025,301,Matthias,21,Aggro-Control (Tempo),Orzhov Tempo,269ddd84-fdc4-4c94-b183-32ecec56967c,Sanguine Evangelist,['White'],"['White', 'Black']",WB
 Season-6,20261025,301,Matthias,21,Aggro-Control (Tempo),Orzhov Tempo,c86b8a75-9e31-4a44-95b8-c83b9a49646f,Ocelot Pride,['White'],"['White', 'Black']",WB
 Season-6,20261025,301,Matthias,21,Aggro-Control (Tempo),Orzhov Tempo,ce648aa3-098b-4af0-a433-fd290bc85904,Balance,['White'],"['White', 'Black']",WB
@@ -8766,7 +8763,6 @@ Season-6,20261025,304,Tony,38,Aggro-Control (Tempo),Jeskai Tempo,1103da9c-300c-4
 Season-6,20261025,304,Tony,38,Aggro-Control (Tempo),Jeskai Tempo,0d16e8e0-31b2-4389-afd6-783c501f6fa0,"Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",['White'],"['Red', 'Blue', 'White']",WUR
 Season-6,20261025,304,Tony,38,Aggro-Control (Tempo),Jeskai Tempo,a55c4d47-5252-40af-961d-c08bc688028a,Goblin Engineer,['Red'],"['Red', 'Blue', 'White']",WUR
 Season-6,20261025,304,Tony,38,Aggro-Control (Tempo),Jeskai Tempo,5da578b8-19e6-4068-9336-e7cd33c585f1,Retrofitter Foundry,['Colorless'],"['Red', 'Blue', 'White']",WUR
-Season-6,20261025,304,Tony,38,Aggro-Control (Tempo),Jeskai Tempo,07313dd3-d0dc-40ca-98a3-fa4d39e5bcae,Oust,['White'],"['Red', 'Blue', 'White']",WUR
 Season-6,20261025,304,Tony,38,Aggro-Control (Tempo),Jeskai Tempo,c1e0f201-42cb-46a1-901a-65bb4fc18f6c,Urza's Saga,['Lands'],"['Red', 'Blue', 'White']",WUR
 Season-6,20261025,305,Valentin,19,Combo-Control,Nadu Combo-Control,8c2996d9-3287-4480-8c04-7a378e37e3cf,Flooded Strand,['Lands'],"['Blue', 'White', 'Green', 'Black']",WUBG
 Season-6,20261025,305,Valentin,19,Combo-Control,Nadu Combo-Control,0027e5ca-8046-40a0-bd73-79be55f28bff,Remand,['Blue'],"['Blue', 'White', 'Green', 'Black']",WUBG
@@ -9211,7 +9207,6 @@ Season-6,20261212,319,Kaspar,36,Combo,Landfall,19adde22-e5eb-4815-beb6-c520b3274
 Season-6,20261212,319,Kaspar,36,Combo,Landfall,4a706ecf-3277-40e3-871c-4ba4ead16e20,Wrenn and Six,"['Green', 'Red']","['Red', 'Green']",RG
 Season-6,20261212,319,Kaspar,36,Combo,Landfall,75fdce80-e338-4a50-bdc6-786511feaeef,Ziatora's Proving Ground,['Lands'],"['Red', 'Green']",RG
 Season-6,20261212,319,Kaspar,36,Combo,Landfall,1066a94a-8e4f-4d77-820b-7a77a18116f0,Wooded Foothills,['Lands'],"['Red', 'Green']",RG
-Season-6,20261212,319,Kaspar,36,Combo,Landfall,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,['White'],"['Red', 'Green']",RG
 Season-6,20261212,320,Lüca,39,Combo,Artifacts,64a5d494-efa1-446b-bebe-2ad36e154376,"Ugin, Eye of the Storms",['Colorless'],"['Blue', 'Red']",UR
 Season-6,20261212,320,Lüca,39,Combo,Artifacts,41ff849e-2439-4690-8aa4-769039b6da4c,Talisman of Progress,['Colorless'],"['Blue', 'Red']",UR
 Season-6,20261212,320,Lüca,39,Combo,Artifacts,175b3d28-5c74-4972-9b5c-5e39762c78f4,Relic of Sauron,['Colorless'],"['Blue', 'Red']",UR
@@ -9328,7 +9323,6 @@ Season-6,20261212,323,Thomas,26,Control,Esper Control,5b8ba842-c662-4686-bca3-93
 Season-6,20261212,323,Thomas,26,Control,Esper Control,1bd3fa8a-6c50-4f7f-9ae3-0810eec5e3db,Reprieve,['White'],"['White', 'Blue', 'Black']",WUB
 Season-6,20261212,324,Tony,38,Combo,Combo Mix,543d55cb-3a6b-4620-af25-10ae74ed32c4,Worldspine Wurm,['Green'],"['Green', 'Red', 'Blue']",URG
 Season-6,20261212,324,Tony,38,Combo,Combo Mix,ba934866-efd0-4126-b1ff-9c7e82b73bd6,Summon: Kujata,['Red'],"['Green', 'Red', 'Blue']",URG
-Season-6,20261212,324,Tony,38,Combo,Combo Mix,f9246b68-580f-4f53-883d-7900880e4b0d,Six,['Green'],"['Green', 'Red', 'Blue']",URG
 Season-6,20261212,324,Tony,38,Combo,Combo Mix,1f9fb33a-3b39-4aff-93b8-aedafe0ea694,Fanatic of Rhonas,['Green'],"['Green', 'Red', 'Blue']",URG
 Season-6,20261212,324,Tony,38,Combo,Combo Mix,784287c2-43c5-4210-93ae-cdd33b9acb1b,Commune with Beavers,['Green'],"['Green', 'Red', 'Blue']",URG
 Season-6,20261212,324,Tony,38,Combo,Combo Mix,9721f8da-39ed-4ada-a571-61e08a86032b,Broadside Bombardiers,['Red'],"['Green', 'Red', 'Blue']",URG
@@ -9378,4 +9372,3 @@ Season-6,20261212,325,Yannik,9,Aggro,Selesnya Aggro,0e9aeaa8-9a75-4719-992f-cbb3
 Season-6,20261212,325,Yannik,9,Aggro,Selesnya Aggro,2b9b0195-beda-403e-bc27-7ae3be9f318c,Temple Garden,['Lands'],"['White', 'Green']",WG
 Season-6,20261212,325,Yannik,9,Aggro,Selesnya Aggro,25b0b816-0583-44aa-9dc5-f3ff48993a51,Gaea's Cradle,['Lands'],"['White', 'Green']",WG
 Season-6,20261212,325,Yannik,9,Aggro,Selesnya Aggro,9c0433f9-8f1e-4a19-a83f-a41925f1b1a9,Abandoned Air Temple,['White'],"['White', 'Green']",WG
-Season-6,20261212,325,Yannik,9,Aggro,Selesnya Aggro,d53b20b0-67bc-4587-817b-efbf21cb2512,Land Tax,['White'],"['White', 'Green']",WG
