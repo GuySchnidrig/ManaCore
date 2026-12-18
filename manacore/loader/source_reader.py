@@ -6,6 +6,12 @@ from pathlib import Path
 from typing import List, Tuple
 
 from manacore.config.get_seasons import load_season_config, get_season_for_date
+from manacore.loader.validation import (
+    raise_if_problems,
+    validate_elo_config,
+    validate_export,
+    validate_season_config,
+)
 
 
 def extract_date_from_filename(filename: str) -> str:
@@ -56,20 +62,30 @@ def read_all_csvs_from_zips() -> Tuple[pd.DataFrame, pd.DataFrame]:
 
     drafted_dfs, matches_dfs = [], []
     season_config = load_season_config()
+    problems = validate_season_config(season_config) + validate_elo_config()
 
     for zip_path in zip_files:
-        date_str = extract_date_from_filename(os.path.basename(zip_path))
+        zip_name = os.path.basename(zip_path)
+        date_str = extract_date_from_filename(zip_name)
         season_id = get_season_for_date(date_str, season_config)
 
+        drafted, matches = None, None
         with zipfile.ZipFile(zip_path, 'r') as z:
-            for name in z.namelist():
+            csv_names = [n for n in z.namelist() if n.lower().endswith(".csv")]
+            for name in csv_names:
                 name_lower = name.lower()
                 if "drafted_decks" in name_lower:
-                    df = read_csv_from_zip(z, name)
-                    drafted_dfs.append(process_drafted_csv(df, date_str, season_id))
+                    drafted = read_csv_from_zip(z, name)
                 elif "matches" in name_lower:
-                    df = read_csv_from_zip(z, name)
-                    matches_dfs.append(process_matches_csv(df, date_str, season_id))
+                    matches = read_csv_from_zip(z, name)
+
+        problems += validate_export(zip_name, csv_names, date_str, matches, drafted, season_config)
+        if drafted is not None:
+            drafted_dfs.append(process_drafted_csv(drafted, date_str, season_id))
+        if matches is not None:
+            matches_dfs.append(process_matches_csv(matches, date_str, season_id))
+
+    raise_if_problems(problems)
 
     if not drafted_dfs:
         raise FileNotFoundError("No drafted deck CSVs found in ZIPs.")

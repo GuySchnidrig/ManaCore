@@ -36,11 +36,13 @@ Fetched automatically: the cube list, card tags and change history from **CubeCo
 
 Pushing a new zip to `data/raw/` on `main` triggers the whole chain in GitHub Actions: pipeline → card impact analysis → sync to ManaDash.
 
+Every zip is validated before processing (valid scores, one match per player per round, a card drafted only once per draft, and more). Any problem stops the pipeline with a report of every failing row. See [docs/data-model.md](docs/data-model.md) for the data model and all rules.
+
 ## Calculations
 
 The pipeline (`services/run_pipeline.py`) runs these steps in order. All outputs are CSVs in `data/processed/`.
 
-1. **Load data**: merges all zips into `matches.csv`, `drafted_decks.csv` and `drafts.csv`, tagged with draft and season.
+1. **Load data**: validates every zip, then merges them into `matches.csv`, `drafted_decks.csv` and `drafts.csv`, tagged with draft and season.
 2. **Standings**, per draft (`standings.csv`):
    - Win = 3 match points, draw = 1. Game points = 3 per game won + 1 per drawn game. A bye counts as a 2–0 win.
    - Tiebreakers in order: match points → opponents' match win % (OMP) → game win % (GWP) → opponents' game win % (OGP). Opponent percentages are floored at 33%.

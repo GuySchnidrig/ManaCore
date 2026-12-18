@@ -20,6 +20,7 @@ dependencies = [
     "polars>=1.35.2",
     "joblib>=1.5.2",
     "great_tables>=0.20.0",
+    "pandera>=0.37.1",
 ]
 
 [tool.setuptools.packages.find]

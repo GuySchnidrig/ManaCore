@@ -709,116 +709,72 @@ def calculate_decktype_game_winrate(matches_df, decks_df, decktype_column):
     return result
 
 def calculate_combined_winrates_per_season(matches_df: pd.DataFrame, decks_df: pd.DataFrame) -> pd.DataFrame:
-    results = []
+    """Match and game record per player, card and season (plus 'Season-All'),
+    counting the matches a player played in drafts where they had the card."""
     unique_decks = decks_df[['player', 'draft_id', 'scryfallId']].drop_duplicates()
-    player_card_pairs = unique_decks[['player', 'scryfallId']].drop_duplicates()
-    for _, row in player_card_pairs.iterrows():
-        player = row['player']
-        card = row['scryfallId']
-        # Drafts where player picked this card
-        player_drafts = unique_decks[
-            (unique_decks['player'] == player) &
-            (unique_decks['scryfallId'] == card)
-        ]['draft_id'].unique()
-        if len(player_drafts) == 0:
-            continue
-        # Matches in relevant drafts with this player
-        relevant_matches = matches_df[
-            (matches_df['draft_id'].isin(player_drafts)) &
-            ((matches_df['player1'] == player) | (matches_df['player2'] == player))
-        ]
-        if relevant_matches.empty:
-            continue
-        for season_id, season_matches in relevant_matches.groupby('season_id'):
-            matches_played = len(season_matches)
-            player1_is_player = season_matches['player1'] == player
-            player1_wins = season_matches['player1Wins']
-            player2_wins = season_matches['player2Wins']
-            draws = season_matches['draws']
-            matches_won = (
-                ((player1_is_player) & (player1_wins > player2_wins)) |
-                (~player1_is_player & (player2_wins > player1_wins))
-            ).sum()
-            matches_drawn = (player1_wins == player2_wins).sum()
-            matches_lost = matches_played - matches_won - matches_drawn
-            games_played = (player1_wins + player2_wins).sum()
-            games_won = (
-                season_matches.loc[player1_is_player, 'player1Wins'].sum() +
-                season_matches.loc[~player1_is_player, 'player2Wins'].sum()
-            )
-            games_drawn = draws.sum()
-            games_lost = games_played - games_won
-            match_win_rate = matches_won / matches_played if matches_played else 0.0
-            match_draw_rate = matches_drawn / matches_played if matches_played else 0.0
-            game_win_rate = games_won / games_played if games_played else 0.0
-            game_draw_rate = games_drawn / games_played if games_played else 0.0
-            results.append({
-                'player': player,
-                'scryfallId': card,
-                'season_id': season_id,
-                'num_drafts_with_card': len(player_drafts),
-                'matches_played': matches_played,
-                'matches_won': matches_won,
-                'matches_drawn': matches_drawn,
-                'matches_lost': matches_lost,
-                'match_win_rate': match_win_rate,
-                'match_draw_rate': match_draw_rate,
-                'games_played': games_played,
-                'games_won': games_won,
-                'games_drawn': games_drawn,
-                'games_lost': games_lost,
-                'game_win_rate': game_win_rate,
-                'game_draw_rate': game_draw_rate,
-            })
-        
-        # ===== ADD "SEASON-ALL" AGGREGATE =====
-        # Calculate stats across all seasons for this player-card pair
-        matches_played_all = len(relevant_matches)
-        player1_is_player_all = relevant_matches['player1'] == player
-        player1_wins_all = relevant_matches['player1Wins']
-        player2_wins_all = relevant_matches['player2Wins']
-        draws_all = relevant_matches['draws']
-        
-        matches_won_all = (
-            ((player1_is_player_all) & (player1_wins_all > player2_wins_all)) |
-            (~player1_is_player_all & (player2_wins_all > player1_wins_all))
-        ).sum()
-        matches_drawn_all = (player1_wins_all == player2_wins_all).sum()
-        matches_lost_all = matches_played_all - matches_won_all - matches_drawn_all
-        
-        games_played_all = (player1_wins_all + player2_wins_all).sum()
-        games_won_all = (
-            relevant_matches.loc[player1_is_player_all, 'player1Wins'].sum() +
-            relevant_matches.loc[~player1_is_player_all, 'player2Wins'].sum()
-        )
-        games_drawn_all = draws_all.sum()
-        games_lost_all = games_played_all - games_won_all
-        
-        match_win_rate_all = matches_won_all / matches_played_all if matches_played_all else 0.0
-        match_draw_rate_all = matches_drawn_all / matches_played_all if matches_played_all else 0.0
-        game_win_rate_all = games_won_all / games_played_all if games_played_all else 0.0
-        game_draw_rate_all = games_drawn_all / games_played_all if games_played_all else 0.0
-        
-        results.append({
-            'player': player,
-            'scryfallId': card,
-            'season_id': 'Season-All',
-            'num_drafts_with_card': len(player_drafts),
-            'matches_played': matches_played_all,
-            'matches_won': matches_won_all,
-            'matches_drawn': matches_drawn_all,
-            'matches_lost': matches_lost_all,
-            'match_win_rate': match_win_rate_all,
-            'match_draw_rate': match_draw_rate_all,
-            'games_played': games_played_all,
-            'games_won': games_won_all,
-            'games_drawn': games_drawn_all,
-            'games_lost': games_lost_all,
-            'game_win_rate': game_win_rate_all,
-            'game_draw_rate': game_draw_rate_all,
+
+    # Output order: player/card pairs in order of first appearance in the decks
+    pair_order = unique_decks[['player', 'scryfallId']].drop_duplicates().reset_index(drop=True)
+    pair_order['pair_order'] = pair_order.index
+    num_drafts = (
+        unique_decks.groupby(['player', 'scryfallId'])['draft_id'].nunique()
+        .rename('num_drafts_with_card').reset_index()
+    )
+
+    # One row per player per match, seen from that player's side
+    sides = [
+        pd.DataFrame({
+            'season_id': matches_df['season_id'],
+            'draft_id': matches_df['draft_id'],
+            'player': matches_df[f'player{me}'],
+            'own_wins': matches_df[f'player{me}Wins'],
+            'opp_wins': matches_df[f'player{opp}Wins'],
+            'draws': matches_df['draws'],
         })
-    
-    return pd.DataFrame(results)
+        for me, opp in (('1', '2'), ('2', '1'))
+    ]
+    games = unique_decks.merge(pd.concat(sides, ignore_index=True), on=['player', 'draft_id'])
+    games['won'] = games['own_wins'] > games['opp_wins']
+    games['drawn'] = games['own_wins'] == games['opp_wins']
+    games['games'] = games['own_wins'] + games['opp_wins']  # draws are not counted as games played
+
+    def summarise(keys):
+        return games.groupby(keys).agg(
+            matches_played=('won', 'size'),
+            matches_won=('won', 'sum'),
+            matches_drawn=('drawn', 'sum'),
+            games_played=('games', 'sum'),
+            games_won=('own_wins', 'sum'),
+            games_drawn=('draws', 'sum'),
+        ).reset_index()
+
+    per_season = summarise(['player', 'scryfallId', 'season_id']).assign(is_all=False)
+    all_seasons = summarise(['player', 'scryfallId']).assign(season_id='Season-All', is_all=True)
+
+    df = (
+        pd.concat([per_season, all_seasons], ignore_index=True)
+        .merge(pair_order, on=['player', 'scryfallId'])
+        .merge(num_drafts, on=['player', 'scryfallId'])
+        .sort_values(['pair_order', 'is_all', 'season_id'], kind='stable')
+    )
+
+    def rate(num, den):
+        return (df[num] / df[den]).where(df[den] > 0, 0.0)
+
+    df['matches_lost'] = df['matches_played'] - df['matches_won'] - df['matches_drawn']
+    df['games_lost'] = df['games_played'] - df['games_won']
+    df['match_win_rate'] = rate('matches_won', 'matches_played')
+    df['match_draw_rate'] = rate('matches_drawn', 'matches_played')
+    df['game_win_rate'] = rate('games_won', 'games_played')
+    df['game_draw_rate'] = rate('games_drawn', 'games_played')
+
+    return df[[
+        'player', 'scryfallId', 'season_id', 'num_drafts_with_card',
+        'matches_played', 'matches_won', 'matches_drawn', 'matches_lost',
+        'match_win_rate', 'match_draw_rate',
+        'games_played', 'games_won', 'games_drawn', 'games_lost',
+        'game_win_rate', 'game_draw_rate',
+    ]].reset_index(drop=True)
 
 def calculate_player_archetype_game_winrate(matches_df: pd.DataFrame, decks_df: pd.DataFrame) -> pd.DataFrame:
     """

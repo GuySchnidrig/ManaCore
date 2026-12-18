@@ -27,7 +27,6 @@ def test_get_season_for_date(date_input, expected):
     assert get_season_for_date(date_input, SEASONS) == expected
 
 
-@pytest.mark.xfail(reason="Season-1 (20210901-20240831) overlaps Season-2 and Season-3", strict=True)
 def test_real_season_ranges_do_not_overlap():
     config = json.loads(Path("manacore/config/seasons.json").read_text())
     ranges = sorted(tuple(map(int, s["date_range"].split("-"))) for s in config.values())
