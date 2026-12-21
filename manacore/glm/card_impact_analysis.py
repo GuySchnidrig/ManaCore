@@ -6,6 +6,11 @@ CARD IMPACT ANALYSIS: Progressive Model Complexity
 Version 0: win ~ has_card + elo_diff (baseline)
 Version 1: win ~ has_card + elo_diff + archetype
 Version 2: win ~ has_card + elo_diff + archetype + archetype_opponent
+Version 3: v2 + a random effect for player skill (one row per game,
+           Bradley-Terry form; see player_effects.py)
+
+Shrunk estimate: v3 pulled towards the card's group average, with the spread
+of true effects (tau^2) estimated by Paule-Mandel.
 
 Group analysis: runs the same v0/v1/v2 models per card group
 (Fetchlands, Shocklands, Fast Mana, etc.) using has_any_<group>
@@ -327,6 +332,37 @@ def analyze_card_with_models(
     return version_results
 
 
+def fit_v3_cards(games_df: pd.DataFrame, eligible_cards: List[str]) -> pd.DataFrame:
+    """v3 for every card: v2's controls plus a random effect for player skill."""
+    from manacore.glm.player_effects import PlayerEffectModel
+
+    model = PlayerEffectModel(games_df)
+    print(f"Player skill spread beyond Elo: sigma = {np.sqrt(model.sigma2):.3f} "
+          f"(log-odds, {len(model.players)} players)")
+    rows = []
+    for card in eligible_cards:
+        fit = model.fit_card(card)
+        if fit is None:
+            continue
+        est, se = fit['coef'], fit['se']
+        z = est / se
+        rows.append({
+            'card_id': card,
+            'v3_coef': est, 'v3_se': se, 'v3_z': z,
+            'v3_p': 2 * stats.norm.sf(abs(z)),
+            'v3_or': np.exp(est),
+            'v3_or_lower': np.exp(est - 1.96 * se),
+            'v3_or_upper': np.exp(est + 1.96 * se),
+            # Penalised fit on one row per game: no AIC comparable to v0-v2.
+            'v3_aic': np.nan,
+            'v3_separation': abs(est) > 5 or se > 3,
+            'v3_win_rate_lift_prob': fit['win_rate_lift_prob'],
+            'v3_win_rate_lift_mean_prob': fit['win_rate_lift_mean_prob'],
+        })
+    print(f"Completed: {len(rows)} cards with estimates\n")
+    return pd.DataFrame(rows)
+
+
 # ---------------------------------------------------------------------------
 # Group analysis
 # ---------------------------------------------------------------------------
@@ -569,23 +605,45 @@ def run_joint_group_model(games_df, card_groups, group_ids, output_csv) -> Optio
 # Shrinkage towards the group average (empirical Bayes)
 # ---------------------------------------------------------------------------
 
-def dersimonian_laird_tau2(y: np.ndarray, v: np.ndarray) -> float:
-    """Between-unit variance of true effects, given estimates y with sampling variances v."""
-    if len(y) < 2:
+def paule_mandel_tau2(y: np.ndarray, v: np.ndarray, tol: float = 1e-10) -> float:
+    """
+    Between-unit variance of true effects, given estimates y with sampling variances v.
+
+    Paule-Mandel: the tau^2 at which the weighted spread Q(tau^2) equals its
+    expected value k - 1. DerSimonian-Laird is a one-step shortcut to the same
+    equation and is biased with few or noisy units; Paule-Mandel is the
+    recommended default (Veroniki et al. 2016, Research Synthesis Methods 7:55).
+    Q falls as tau^2 grows, so the root is found by bisection.
+    """
+    k = len(y)
+    if k < 2:
         return 0.0
-    w = 1 / v
-    mu = np.sum(w * y) / np.sum(w)
-    q = np.sum(w * (y - mu) ** 2)
-    c = np.sum(w) - np.sum(w ** 2) / np.sum(w)
-    return max(0.0, (q - (len(y) - 1)) / c)
+
+    def q_minus_df(tau2: float) -> float:
+        w = 1 / (v + tau2)
+        mu = np.sum(w * y) / np.sum(w)
+        return np.sum(w * (y - mu) ** 2) - (k - 1)
+
+    if q_minus_df(0.0) <= 0:
+        return 0.0
+    lo, hi = 0.0, max(np.var(y), 1e-8)
+    while q_minus_df(hi) > 0:
+        hi *= 2
+    while hi - lo > tol * max(hi, 1.0):
+        mid = (lo + hi) / 2
+        if q_minus_df(mid) > 0:
+            lo = mid
+        else:
+            hi = mid
+    return (lo + hi) / 2
 
 
 def shrink_card_estimates(
     results: pd.DataFrame,
     card_groups: Optional[Dict[str, dict]],
     group_ids: Optional[Dict[str, set]],
-    coef_col: str = 'v2_coef',
-    se_col: str = 'v2_se',
+    coef_col: str = 'v3_coef',
+    se_col: str = 'v3_se',
 ) -> pd.DataFrame:
     """
     Partial pooling of the per-card estimates.
@@ -613,7 +671,7 @@ def shrink_card_estimates(
     groups = out.loc[ok, 'card_id'].map(card_to_group).to_numpy()
 
     # Spread of true card effects around the overall mean
-    tau2 = dersimonian_laird_tau2(b, v)
+    tau2 = paule_mandel_tau2(b, v)
     w = 1 / (v + tau2)
     overall = np.sum(w * b) / np.sum(w)
     overall_var = 1 / np.sum(w)
@@ -630,7 +688,7 @@ def shrink_card_estimates(
         raw_means.append(np.sum(wg * b[idx]) / np.sum(wg))
         raw_vars.append(1 / np.sum(wg))
     raw_means, raw_vars = np.array(raw_means), np.array(raw_vars)
-    tau2_group = dersimonian_laird_tau2(raw_means, raw_vars) if len(group_slugs) > 1 else 0.0
+    tau2_group = paule_mandel_tau2(raw_means, raw_vars) if len(group_slugs) > 1 else 0.0
 
     group_summary = []
     for slug, m, mv in zip(group_slugs, raw_means, raw_vars):
@@ -840,6 +898,12 @@ def main():
         if not all_results[version_id].empty:
             final_results = final_results.merge(all_results[version_id], on='card_id', how='outer')
 
+    # --- v3: v2 + player random effect (see player_effects.py) ---
+    print("=== Version 3: + Player skill (random effect) ===")
+    v3_results = fit_v3_cards(games_df, eligible_cards)
+    final_results = final_results.merge(v3_results, on='card_id', how='left')
+    versions = list(model_versions.keys()) + ['v3']
+
     card_counts = pd.Series(
         [card for cards_list in games_df['cards'] for card in cards_list]
     ).value_counts()
@@ -853,7 +917,7 @@ def main():
     # FDR
     print("\nApplying FDR correction and computing raw significance...")
     from statsmodels.stats.multitest import multipletests
-    for version_id in model_versions.keys():
+    for version_id in versions:
         p_col = f"{version_id}_p"
         if p_col in final_results.columns:
             _, p_adj, _, _ = multipletests(
@@ -875,7 +939,7 @@ def main():
     final_results['or_mean'] = final_results[['v0_or', 'v1_or', 'v2_or']].mean(axis=1)
     final_results['or_cv'] = final_results['or_range'] / final_results['or_mean']
 
-    for version_id in model_versions.keys():
+    for version_id in versions:
         prob_col = f"{version_id}_win_rate_lift_prob"
         mean_prob_col = f"{version_id}_win_rate_lift_mean_prob"
         if prob_col in final_results.columns:
@@ -944,12 +1008,12 @@ def main():
     if 'v2_win_rate_lift_pct' in final_results.columns:
         print(final_results.dropna(subset=['v2_win_rate_lift_pct']).nlargest(10, 'v2_win_rate_lift_pct')[cols_v2].to_string(index=False))
 
-    shrunk_cols = ['card_name', 'group_name', 'n_decks', 'v2_win_rate_lift_pct',
+    shrunk_cols = ['card_name', 'group_name', 'n_decks', 'v3_win_rate_lift_pct',
                    'shrunk_lift_pct', 'shrunk_or_lower', 'shrunk_or_upper', 'shrinkage_weight']
     shrunk_cols = [c for c in shrunk_cols if c in final_results.columns]
     if 'shrunk_coef' in final_results.columns:
         ranked = final_results.dropna(subset=['shrunk_coef'])
-        print("\n=== Top 10 Cards by Shrunk Estimate (V2 pulled towards group average) ===")
+        print("\n=== Top 10 Cards by Shrunk Estimate (V3 pulled towards group average) ===")
         print(ranked.nlargest(10, 'shrunk_coef')[shrunk_cols].to_string(index=False))
         print("\n=== Bottom 10 Cards by Shrunk Estimate ===")
         print(ranked.nsmallest(10, 'shrunk_coef')[shrunk_cols].to_string(index=False))
@@ -968,7 +1032,7 @@ def main():
         print(comparison.nlargest(10, 'n_games')[ridge_cols].to_string(index=False))
         if 'shrunk_coef' in comparison.columns:
             rho = comparison[['shrunk_coef', 'ridge_coef']].corr(method='spearman').iloc[0, 1]
-            print(f"Rank agreement, shrunk V2 vs ridge (Spearman): {rho:.2f}")
+            print(f"Rank agreement, shrunk V3 vs ridge (Spearman): {rho:.2f}")
 
     print(f"\nResults saved to: {output_csv}")
     print(f"Intermediate results (GLM only): {intermediate_csv}")

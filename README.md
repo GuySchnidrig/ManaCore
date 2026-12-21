@@ -77,8 +77,11 @@ Runs after the pipeline (`manacore/glm/`). For each card played in at least 6 de
 | V0 | `win ~ has_card + elo_diff` | Player skill |
 | V1 | `… + archetype` | + own archetype |
 | V2 | `… + archetype + archetype_opponent` | + opponent's archetype (no matchup interaction) |
+| V3 | V2 + random effect for player skill | + each player's skill beyond Elo (mixed model) |
 
 `elo_diff` uses each player's Elo *before* the draft, so a draft's results never feed into its own control.
+
+V0–V2 use two rows per game (one from each player's side). V3 (`manacore/glm/player_effects.py`) uses each game once, as "A vs B" with every term a difference between the sides (Bradley–Terry form): card in A's deck minus card in B's, Elo difference, archetype of A minus archetype of B, and skill of A minus skill of B, with skills drawn from Normal(0, σ²). Counting each game once matters: with both rows every result is counted twice and σ comes out too large. σ² is estimated once, by Laplace-approximate maximum likelihood on the model without cards, and each card is then fitted as a penalised logistic regression with σ² fixed. With player skill in the model, Elo's own effect is close to zero: the skills take over what Elo measured.
 
 Main outputs in `output.csv`:
 
@@ -86,7 +89,7 @@ Main outputs in `output.csv`:
 - **Win-rate lift** (`v*_win_rate_lift_pct`): change in win probability, in percentage points.
 - **p-values**, raw and FDR-corrected (Benjamini–Hochberg).
 - **`n_decks`** and **`n_games`**: how much evidence there is. Decks are the better measure: a deck plays about 9 games.
-- **Shrunk estimate** (`shrunk_*`): the V2 estimate pulled towards the card's group average (or the overall average if the card is in no group). Noisy cards are pulled hard, well-measured cards keep more of their own result (`shrinkage_weight`). This is the best single number for ranking cards. `shrunk_lift_pct` is in percentage points at a 50% baseline.
+- **Shrunk estimate** (`shrunk_*`): the V3 estimate pulled towards the card's group average (or the overall average if the card is in no group). The spread of true card effects (τ²) is estimated by Paule–Mandel, the recommended alternative to DerSimonian–Laird (Veroniki et al. 2016). Noisy cards are pulled hard, well-measured cards keep more of their own result (`shrinkage_weight`). This is the best single number for ranking cards. `shrunk_lift_pct` is in percentage points at a 50% baseline.
 - **Ridge** (`ridge_coef`, `ridge_or`, only in `output.csv`): a penalised logistic regression with all cards in one model, so each card is adjusted for the cards it is played with. A cross-check on the shrunk ranking.
 
 Card groups (e.g. Fetchlands) are analysed two ways:
